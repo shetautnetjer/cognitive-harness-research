@@ -1,0 +1,26 @@
+# Cognitive Harness Research
+
+An open research program investigating how fixed foundation models can become more capable through recurrent, heterogeneous cognitive runtimes.
+
+## Central hypothesis
+
+A foundation model's weights need not change for the combined system to improve. Predictive faculties, adaptive decisions, native computation, memory, and independently evaluated developmental feedback may improve intellectual outcomes under matched resources.
+
+This is a hypothesis, not a claim of consciousness, general intelligence improvement, or access to proprietary model internals.
+
+## Research map
+
+- [Architecture](research/architecture.md): System 0/1/2, predictor-corrector cognition and typed graphs.
+- [Recursive improvement](research/rsi.md): improving the harness versus improving its ability to improve.
+- [Experimental protocol](research/evaluation.md): controls, ablations and protected holdouts.
+- [Research bibliography](research/bibliography.md): starting literature and limitations.
+- [Roadmap](ROADMAP.md): proposed research milestones.
+
+## Principles
+
+C++ is a candidate native runtime foundation; Python and existing ML frameworks remain useful experimental instruments. Cognitive operations are optional and recurrent, not a mandatory pipeline. Predictions are not observations or permissions. Negative results are valuable.
+
+This repository contains public research notes only. Private implementations, identity documents, credentials, personal records and operational infrastructure are outside its scope.
+
+Contributions and critical review are welcome. Licensing terms have not yet been selected; public visibility alone does not grant an open-source license.
+
