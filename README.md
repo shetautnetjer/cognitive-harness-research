@@ -22,6 +22,7 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 - [Cognitive non-interference](research/non-interference.md): provider parity, intellectual freedom and evaluation integrity.
 - [Local experimental findings](findings/2026-12-16-local-experiments.md): measured results, negative findings and limitations.
 - [System 0 mathematical experiments](research/system0-mathematics.md): proposed learned and native computational mechanisms.
+- [Literature convergence](research/literature-convergence.md): predictive representations, randomized exact computation, harness scaling and stronger RSI.
 - [Roadmap](ROADMAP.md): proposed research milestones.
 
 ## Principles

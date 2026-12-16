@@ -15,3 +15,4 @@ These references motivate hypotheses; their results are not independently reprod
 
 The last four entries are drawn from prior research notes and require fresh primary-source verification before quantitative synthesis.
 
+See [literature convergence](literature-convergence.md) for the expanded annotated source map and experimental implications.
