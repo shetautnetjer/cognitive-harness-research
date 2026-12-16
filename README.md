@@ -8,12 +8,18 @@ A foundation model's weights need not change for the combined system to improve.
 
 This is a hypothesis, not a claim of consciousness, general intelligence improvement, or access to proprietary model internals.
 
+## Architectural boundaries
+
+Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Cognitive Harness coordinates recurrent cognition; the Cognitive SDK supplies reusable native computational faculties. ADI is a separate agent-native operating system and experimental environment. Neither the harness nor SDK is defined by ADI or requires it.
+
 ## Research map
 
 - [Architecture](research/architecture.md): System 0/1/2, predictor-corrector cognition and typed graphs.
 - [Recursive improvement](research/rsi.md): improving the harness versus improving its ability to improve.
 - [Experimental protocol](research/evaluation.md): controls, ablations and protected holdouts.
 - [Research bibliography](research/bibliography.md): starting literature and limitations.
+- [Mathematical cognition](research/mathematical-cognition.md): cognitive residuals, predictor-corrector computation, compilation and heterogeneous scaling.
+- [Cognitive non-interference](research/non-interference.md): provider parity, intellectual freedom and evaluation integrity.
 - [Roadmap](ROADMAP.md): proposed research milestones.
 
 ## Principles

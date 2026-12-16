@@ -2,6 +2,8 @@
 
 Status: proposed research architecture, December 2026.
 
+Aya is the integrated system of all three cognitive faculties, not System 2 alone. The harness coordinates them; the portable Cognitive SDK provides reusable operators. ADI is a separate operating system and experimental environment, not the cognitive runtime.
+
 System 0 denotes foundational observation, representation, prediction, exact computation and correction. JEPA is a candidate learned faculty, not a synonym for System 0.
 
 System 1 denotes adaptive judgment: uncertainty estimation, information needs, cognitive allocation and practiced policies. Decision models may advise, but cannot grant authority.
