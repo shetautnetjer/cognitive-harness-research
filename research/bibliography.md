@@ -25,6 +25,7 @@ See [literature convergence](literature-convergence.md) for the expanded annotat
 - [VQ-VAE](https://arxiv.org/abs/1711.00937) — learned discrete representations.
 - [EnCodec](https://arxiv.org/abs/2210.13438) — neural audio coding.
 - [Emu3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12893917/) — unified next-token modeling of text, images and video.
+- [Sinter-SSL](https://doi.org/10.5281/zenodo.25292695) (Pisoni, 2026; [preprint](https://www.pisoni.ai/Sinter-SSL.pdf), [companion article](https://www.pisoni.ai/posts/sinter-ssl/), [code](https://github.com/4rtemi5/sinter-ssl), [weights](https://huggingface.co/4rtemi5/sinter-ssl)) — Euclidean visual representations preserving radial presence; geometry-aware multimodal graph retrieval is a separate, untested transfer hypothesis.
 - [PDE-JEPA](https://arxiv.org/abs/2609.34715) — geometry-aligned predictive dynamics.
 - [NeDO](https://zhoujingyu.com/nedo/) — learned iterative physical solver.
 
