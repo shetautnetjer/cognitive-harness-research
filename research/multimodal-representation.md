@@ -59,4 +59,60 @@ Begin with R0 and small R1 fixtures using existing CPU/GPU tooling, with no requ
 
 Reject or narrow the hypothesis if encoding erases needed distinctions, faster lookup fails to improve task utility, prediction adds no value over memory/exact state, or learned correction cannot beat stable conventional baselines at comparable accuracy/cost. Preserve null and negative results. No autonomous deployment or capability promotion follows from numerical improvements alone.
 
+
+## Geometry-aware multimodal graph retrieval: Sinter-SSL (2026-12-17)
+
+**Status:** research hypothesis and proposed ablations, not a trained graph retrieval system or a finding about ADI. Primary preprint and author release were inspected on December 17, 2026.
+
+### Why this is a distinct research direction
+
+Raphael Pisoni's [Sinter-SSL preprint](https://www.pisoni.ai/Sinter-SSL.pdf) ([DOI](https://doi.org/10.5281/zenodo.25292695), [companion article](https://www.pisoni.ai/posts/sinter-ssl/), December 16, 2026) investigates self-supervised visual representations in unnormalized Euclidean space. Its single Vision Transformer uses multi-view attraction around weighted instance centers, heavy-tailed inter-instance repulsion, and a regularized attraction toward the origin to control uncertain/noisy representations. Auxiliary global and region-level objectives preserve the intended spatial saliency signal.
+
+For a nonzero representation x in R^d, retain both its direction u = x / ||x||_2 and radial energy r = ||x||_2^2 / d. Direction can support content similarity; radial energy is a candidate signal of coherent visual presence under this specific training objective. Distance to a relevant cluster center and agreement between views may supply additional distinct information. Normalizing x to unit length discards r unless it is independently stored. Neither norm nor cluster distance is a calibrated probability of correctness, relevance, epistemic certainty or action safety. An arbitrary encoder's feature norm cannot be assumed to behave like Sinter-SSL's.
+
+The authors report 71.16% ImageNet-1k augmented linear-probe top-1 and 85.33% zero-shot CUB-200 object localization (CorLoc@0.5) from radial spatial energy; the paper also reports blank/dead-frame discrimination on CIFAR-100 variants. These are author-reported visual results, not independent replication, desktop event accuracy or multimodal graph retrieval results. Larger backbones, additional dense benchmarks and broader reproducibility remain open. The author's release describes this as the first component of a broader Sinter research family, not a promise that subsequent components will implement GraphRAG.
+
+### Proposed graph contract
+
+Separate storage, representation geometry, relationship discovery, and authority. BrainFS or another existing interface can expose persistent records, while retrieval and graph operators remain reusable Cognitive SDK capabilities; they need not be implemented inside a particular operational memory service or coupled to ADI.
+
+- **Evidence nodes:** immutable source reference, event/region/time bounds, modality, schema and encoder/checkpoint version, access scope, raw evidence locator and observed/predicted/inferred status.
+- **Representation nodes or attached indexes:** modality-specific dense and sparse representations, optional patch-level features, raw norm (when meaningful), normalized direction, calibrated quality signals and transformation provenance. Keep exact identifiers and lexical lookup available.
+- **Entity and episode nodes:** stable verified identifiers for applications, objects, tasks, processes, document entities and temporal episodes. Entity proposals remain reversible; similarity alone cannot merge identities.
+- **Typed edges:** observed-in, co-occurs-with, refers-to, supported-by, contradicts, temporal-next, candidate-similar-to and predicted-transition. Distinguish exact/observed edges from learned proposals; store method, source evidence, scope and uncertainty. A prediction never becomes an observed transition merely by retrieval.
+- **Cross-modal association:** start with shared time, region, exact identifiers, verified entity matches or limited paired examples. A visual Sinter embedding is not directly comparable to a text embedding just because dimensions match; fit and evaluate an alignment or use modality-specific search and rank fusion. [Platonic representation JEPAs](https://arxiv.org/abs/2610.39302) and [Platonic Reasoning](https://arxiv.org/abs/2611.41696) motivate testing alignment separately, not assuming a universal latent geometry.
+
+A candidate retrieval pipeline is query-dependent: exact/lexical and modality-specific ANN retrieval produce candidates; calibrated feature-quality estimates and evidence-supported graph expansion may rerank them; return original evidence references, contradictory alternatives and unknown states. An illustrative learned ranker may use angular similarity, radial-quality features, cross-view agreement, time and graph support, with modality/checkpoint-specific calibration. Do not multiply all scores by norm or remove low-norm records: a blank display, silence, subtle warning or absence can itself be task-critical. Keep graph traversal costs independent of vector distance until tested; enforce authorization and provenance at retrieval boundaries, not via model scores.
+
+A concrete desktop example: a permission dialog may have a visual region, text span, accessibility event, compositor state and process event linked to one episode. Visual association can propose which records are relevant, while exact state and evidence establish the claim. A blank frame can be both weak visual content and strong evidence of malfunction; a frozen frame can be high norm but stale. Detect freezes with temporal evidence and native state, not saliency alone.
+
+### Convergence with existing research
+
+| Component | Experimental role; scope limit |
+|---|---|
+| [EmbeddingGemma 2](https://developers.googleblog.com/en/embeddinggemma-2-the-developer-guide/) and [Tokenizers v1](https://huggingface.co/blog/tokenizers-v1-release) | Independent semantic retrieval and text preprocessing baselines; tokenization, representation and indexing are distinct. Verify released model modalities and compatible preprocessing. |
+| Sinter-SSL | Candidate visual geometry, regional saliency and quality features; not a multimodal graph method by itself. |
+| LeJEPA / SADL / temporally centered SIGReg | Alternative representation objectives and diagnostics; measure collapse at the layer actually used for retrieval. |
+| Platonic JEPA / Platonic Reasoning | Candidate cross-modal alignment and grounding; test anchor, pair, modality-gap and generalization assumptions. |
+| [LeMémoire](https://arxiv.org/abs/2611.38780v1), [Short Hops, Long Plans](https://arxiv.org/abs/2612.11606v1), H-JEPA | Experience-conditioned retrieval and local/hierarchical prediction from verified transitions; compare direct search and graph traversal. |
+| PDE-JEPA / NeDO | Candidate predictive and corrective mechanisms after retrieval, with task-specific residuals and independent constraints; no evidence that a semantic graph has a physical energy law. |
+
+### Falsifiable experiment: G0–G4
+
+Use existing native observation fixtures and controlled replay, initially frozen encoders and an existing vector/graph store. No new daemon, tokenizer, training pipeline, or production Brain migration is required to test the hypothesis. Include desktop regions, brief transitions, blank/frozen render, visually similar but distinct dialogs, moving objects, conflicting text, small critical text, audio timing and nonvisual native events. Hold out entire applications, episodes and nuisance conditions; do not split correlated frames across train/test. Label relevance and exact provenance independently of model scores.
+
+| Arm | Comparison |
+|---|---|
+| G0 | Exact identifiers, full-text/lexical and native structured event retrieval. |
+| G1 | Frozen text/vision encoders with cosine-only retrieval, plus the same native baseline. |
+| G2 | Sinter-SSL features: direction-only versus raw Euclidean, direction + separately calibrated radial/region features; isolate encoder choice from scoring geometry. Include a conventional visual encoder and identical candidate count. |
+| G3 | G2 plus typed graph expansion, versus graph-only, late rank fusion and an alignment-based arm. Ablate evidence edges, temporal edges, learned similarity, norm and cross-view agreement independently. |
+| G4 | Optional experience-conditioned short-horizon predictor and residual-driven corrective retrieval versus memory-only, direct graph search and exact lookup. Compare at matched compute and latency; log additional-compute experiments separately. |
+
+Primary measures: recall@k, MRR/nDCG, exact evidence recall, critical-event recall, false entity merges, unsupported edge rate, contradiction retention, cross-modal retrieval by direction and modality, calibrated risk/coverage if a probability is claimed, p50/p95/p99 end-to-end latency, CPU/GPU memory, throughput and total inference cost. Track feature norms by modality/checkpoint/condition, effective rank and graph hubness; test norm under scale/crop/blur/domain shift. Test near-zero vectors, blank and static displays, appearance-equivalent states with distinct native evidence, stale events, and graph expansion that introduces unrelated or unauthorized records.
+
+Reject or narrow the hypothesis if radial features fail to improve held-out retrieval beyond equal-budget cosine and exact-state baselines, if they suppress rare but critical evidence, if graph expansion increases unsupported associations, or if added latency/compute outweighs utility. Report null/negative results and separate detection, retrieval, prediction, correction and task outcome metrics. A learned representation is advisory; the existing native observed/predicted authority boundary and direct evidence access remain intact.
+
+Resources: [preprint](https://www.pisoni.ai/Sinter-SSL.pdf), [author explanation](https://www.pisoni.ai/posts/sinter-ssl/), [JAX/Flax research code](https://github.com/4rtemi5/sinter-ssl), [pretrained ViT-S/16 weights](https://huggingface.co/4rtemi5/sinter-ssl). The author states AGPL-3.0-or-later/commercial dual licensing; check the applicable repository and weight licenses before reuse or distribution. Pretrained inference and held-out evaluation should precede custom training; a reported single 32 GB training GPU does not establish feasibility at the same batch size on a smaller GPU.
+
 See [System 0 mathematics](system0-mathematics.md), [literature convergence](literature-convergence.md), [non-interference](non-interference.md), [selective computation](selective-computation.md) and [recursive improvement](rsi.md).
