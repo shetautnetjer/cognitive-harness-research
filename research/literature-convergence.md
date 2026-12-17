@@ -67,3 +67,7 @@ Keep online correction, offline operator learning and independently reviewed pro
 5. Matched-resource horizontal and heterogeneous parallelism; then meta-improvement evaluation.
 
 Aya comprises Systems 0/1/2. The cognitive harness coordinates them; the portable SDK supplies reusable computational faculties. ADI is a separate OS and possible experimental environment. No new services, training runs or deployments are implied.
+
+## December 17 extension — multimodal representation
+
+[Hugging Face Tokenizers v1.0](https://huggingface.co/blog/tokenizers-v1-release) provides native text-processing precedents for SIMD, static vocabulary indexes and amortizing repeated work. [Multimodal representation](multimodal-representation.md) connects these engineering mechanisms with discrete audio/visual tokenization, continuous JEPA representations, the dynamic dictionary lower bound and NeDO-like residual correction. These mechanisms are complementary, not equivalent; the extension proposes ablations and preserves the distinction between encoding quality, prediction, correction and verified cognitive utility.

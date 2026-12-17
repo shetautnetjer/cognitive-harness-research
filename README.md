@@ -24,6 +24,7 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 - [System 0 mathematical experiments](research/system0-mathematics.md): proposed learned and native computational mechanisms.
 - [Literature convergence](research/literature-convergence.md): predictive representations, randomized exact computation, harness scaling and stronger RSI.
 - [Selective computation](research/selective-computation.md) — when to prepare work, revise a decision and commit an action under a fixed budget.
+- [Multimodal representation](research/multimodal-representation.md): text tokenization, visual/audio/video encoding, hashing, predictive dynamics and correction.
 - [Roadmap](ROADMAP.md): proposed research milestones.
 
 ## Principles

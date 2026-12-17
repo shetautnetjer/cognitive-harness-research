@@ -16,3 +16,16 @@ These references motivate hypotheses; their results are not independently reprod
 The last four entries are drawn from prior research notes and require fresh primary-source verification before quantitative synthesis.
 
 See [literature convergence](literature-convergence.md) for the expanded annotated source map and experimental implications.
+
+## Multimodal representation and native indexing (2026-12-17)
+
+- [Hugging Face Tokenizers v1.0](https://huggingface.co/blog/tokenizers-v1-release) — text encoding performance and compatibility.
+- [PtrHash](https://github.com/RagnarGrootKoerkamp/PtrHash) — fixed-key minimal perfect hashing.
+- [Constant-Time Dynamic Dictionaries Need Randomness](https://arxiv.org/abs/2612.15100v1) — model-specific dynamic dictionary lower bound.
+- [VQ-VAE](https://arxiv.org/abs/1711.00937) — learned discrete representations.
+- [EnCodec](https://arxiv.org/abs/2210.13438) — neural audio coding.
+- [Emu3](https://pmc.ncbi.nlm.nih.gov/articles/PMC12893917/) — unified next-token modeling of text, images and video.
+- [PDE-JEPA](https://arxiv.org/abs/2609.34715) — geometry-aligned predictive dynamics.
+- [NeDO](https://zhoujingyu.com/nedo/) — learned iterative physical solver.
+
+See [multimodal representation](multimodal-representation.md) for the annotated synthesis and falsifiable experimental agenda.

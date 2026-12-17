@@ -18,3 +18,7 @@ These formulas are illustrative research abstractions, not exact reproductions o
 Start with small synthetic fixtures and explicit ground truth. Test whether a correction operator generalizes to unseen problems before exposing it as an optional cognitive faculty. System 1 can advise allocation; System 2 can challenge decisions and directly invoke System 0. Independently qualify any compiled capability before promotion.
 
 See mathematical-cognition.md for candidate literature including PDE-JEPA, NeDO and energy-based reasoning.
+
+## Representation and indexing extension (2026-12-17)
+
+[Multimodal representation](multimodal-representation.md) expands this agenda to variable-resolution text, images, audio, video and grounded events. Compare exact static/dynamic indexing, discrete codes, continuous embeddings and mixed representations before testing predictive and corrective faculties. Measure critical-fact retention and task utility separately from encoding speed and compression. No universal tokenizer or learned solver is presumed.
