@@ -29,3 +29,13 @@ See [literature convergence](literature-convergence.md) for the expanded annotat
 - [NeDO](https://zhoujingyu.com/nedo/) — learned iterative physical solver.
 
 See [multimodal representation](multimodal-representation.md) for the annotated synthesis and falsifiable experimental agenda.
+
+## Cognitive dynamics and meta-learning (2026-12-17)
+
+- [LeMémoire v1](https://arxiv.org/abs/2611.38780v1) — persistent transition-conditioned JEPA prediction without test-time weight changes.
+- [Func-JEPA v1](https://arxiv.org/abs/2611.19542v1) — learned mathematical function representation and latent differentiation.
+- [Learning to select computations v3](https://arxiv.org/abs/1711.06892v3) — metalevel policy search.
+- [Learning to learn by gradient descent by gradient descent v2](https://arxiv.org/abs/1606.04474v2) — learned numerical update algorithms.
+- [Celo v2](https://arxiv.org/abs/2501.12670v2) — compute-conscious learned optimizer meta-generalization.
+
+See [cognitive dynamics](cognitive-dynamics.md) and [recursive development](rsi.md) for the proposed physical-to-computational transfer and controls.

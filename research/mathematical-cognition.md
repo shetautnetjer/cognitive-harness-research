@@ -51,3 +51,6 @@ Candidate sources from the research discussion; primary-source verification and 
 
 No quantitative results from these sources are asserted here.
 
+## December 17 extension — experience-conditioned cognitive dynamics
+
+[Experience-conditioned cognitive dynamics](cognitive-dynamics.md) develops the proposed external-state model into a conditional model of the effects of intellectual operations, with experience conditioning, causal identification, metareasoning and numeric/epistemic ablations. [Recursive development](rsi.md) separates improving an operator from improving the process that discovers it.
