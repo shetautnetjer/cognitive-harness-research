@@ -40,3 +40,11 @@ See [multimodal representation](multimodal-representation.md) for the annotated 
 - [Celo v2](https://arxiv.org/abs/2501.12670v2) — compute-conscious learned optimizer meta-generalization.
 
 See [cognitive dynamics](cognitive-dynamics.md) and [recursive development](rsi.md) for the proposed physical-to-computational transfer and controls.
+
+## Harness freedom, functional alignment and bounded model editing (2026-12-17)
+
+- [Freehand v2](https://arxiv.org/abs/2612.02442v2) ([project](https://microsoft.github.io/FreeHand/)) — matched-model comparison of minimal and first-party harnesses; capability-dependent effects, not a universal rejection of scaffolding or authority boundaries.
+- [Plato's Key](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) — closed-form activation alignment across frozen LLMs in factual recall; partial transfer is not general interchangeability or permanent weight transfer.
+- [CORTEX](https://huggingface.co/unifiedenergy11/CORTEX) — **unverified research lead** concerning structured readout edits and frozen specialist modules transferred between model families. Repository metadata was confirmed; artifact contents, test protocol, metrics and safety regressions were not independently audited. Compare against exact external operators, unmodified models and matched learned specialists; do not infer general cognitive transfer from narrow algebraic tasks. No implementation adoption.
+
+These are distinct from deterministic versus randomized dictionary bounds, Gaussian latent regularization and semantic proximity hashing. See [literature convergence](literature-convergence.md) and [multimodal representation](multimodal-representation.md) for existing experimental controls.
