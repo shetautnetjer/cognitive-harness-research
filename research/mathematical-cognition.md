@@ -82,3 +82,28 @@ Use the [manuscript catalogue](https://github.com/openai/math/blob/main/CONTENTS
 | 140, regression | Study memory and sample tradeoffs | Check the one-pass noiseless Gaussian model. |
 
 Follow the [experimental protocol](evaluation.md) for attribution. Require a separate [improver comparison](rsi.md) before crediting recursive improvement. No new operator, formal verification or benchmark result is claimed.
+
+## December 19 — Independent review: proposals and witnesses
+
+A separate ChatGPT Aya review proposed transferring the verification methods of mathematical proofs into the harness. Mufasa read the three pinned scope files and independently enumerated the finite counterexamples below. No Lean Comparator replay, new SDK test run or deployment has occurred.
+
+| Source family | Proposed operation | Independent check |
+| --- | --- | --- |
+| [125 — metric k-median](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/125.md) | Select representative experiences | Verify selection budget and exact coverage on small instances, then separately evaluate task benefit. |
+| [229 — tree reconstruction](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/229.md) | Track evidence dependence before combining reports | Check lineage and calibrated uncertainty under common-source, duplicate and independent observations. |
+| [089 — bounded-treewidth graph embeddings](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/089.md) | Compose proposed subgraphs | Check typed boundaries and global satisfiability of constraints with an independent witness. |
+
+The original Lean scope for 229 covers only supercritical reconstruction under the stated symmetric channel and tree assumptions. The 089 scope concerns weighted undirected shortest-path metrics. The 125 scope includes a finite rational metric approximation theorem with specified candidate facilities. None establishes agent performance or its counterpart under arbitrary directed, dependent or variable-cost conditions.
+
+### Three exact reference cases
+
+1. On integer positions 0 through 6 plus 30, absolute-distance costs for the eight candidate medians are 51,45,41,39,39,41,45,189. Optimal coverage selects 3 or 4, omitting the outlier at 30. Test rare high-consequence cases separately from average error.
+2. In the illustrative uniform three-state model, a single symmetric observation has likelihood proportions 8:1:1. Duplicating the same report leaves the posterior at 4/5. With genuinely conditionally independent matching reports it becomes 64/66 = 32/33. A provenance match alone does not establish complete redundancy or quantify partial dependence. In the absence of justified likelihoods, avoid multiplying arbitrary confidence scores.
+3. Three binary variables with constraints x=y, y=z and z≠x have no global satisfying assignment among eight possibilities. Each pair can have compatible uniform single-variable marginals. Even orienting the edges x→y, y→z and x→z creates a DAG with this contradiction. Check the full constraints separately from topological order. Return a counterexample or an unknown result if a checker cannot decide.
+
+### Implementation boundary
+
+An optional proposal may be produced by System 0/1/2, a learned policy or a deterministic algorithm. A qualified independent checker returns the precisely scoped property it tested, result (pass/fail/unknown), evidence or witness, assumptions, revision and cost. A valid witness for feasibility does not prove optimality or downstream utility. Reuse current SDK evaluators, Lean/Z3 or a small enumerator as appropriate. Do not require a solver on every conversational turn. Measure added checking cost, false rejection/acceptance and downstream gains against matched-budget controls, including cases where no checker applies. AEON records the evidence and Evolve independently compares outcomes. Retention remains a separate decision.
+
+Prioritize the three finite examples as regression fixtures alongside existing decision v1.1 references. Distinguish a source proof, a checked instance, a generalizable experimental improvement and an accepted production capability.
+
