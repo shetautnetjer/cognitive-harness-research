@@ -51,3 +51,40 @@ Use existing native C++ operators, available ML libraries and small CPU/GPU work
 A numerical correction is first-order improvement. Learning a reusable predictor or correction operator is second-order capability development. Improving the process that discovers such operators is the stronger RSI hypothesis. See [recursive improvement](rsi.md) for the editor-versus-target qualification design. GEPA may optimize evaluated prompt/program components; learned optimizers, native solvers and algorithm search may improve other components. A qualified operation can be reused, rejected or superseded without changing the foundation model.
 
 This is a candidate research direction alongside [multimodal representation](multimodal-representation.md), [mathematical cognition](mathematical-cognition.md), [selective computation](selective-computation.md) and [non-interference](non-interference.md). Reject claims of general cognitive improvement if observed gains are explained by memory, extra compute, favorable fixtures or evaluator artifacts.
+
+## Memory as a cognitive operation
+
+Research note · 2026-12-18 · Candidate mechanisms, no provider selection or benchmark results.
+
+A past decision can be the right answer to “why did we do that last month?” and the wrong instruction for today. Separate eligibility (scope, authority, validity at the requested time), retrieval (which eligible evidence to show), consolidation (what lesson to keep), and learning (whether later behavior improves). A high retrieval score alone cannot establish truth or authorize an action.
+
+### What Hindsight actually computes
+
+The [Hindsight paper, §4.2, equations 12–16](https://arxiv.org/html/2512.12818v1) describes TEMPR. These are paper-level formulas, not a claim that every release has the same defaults.
+
+- **Graph activation, Eq. 12.** For a destination j, take the maximum incoming product `A(i,t) × edge_weight × δ × link_type_multiplier`. Here t counts propagation steps. The decay factor attenuates a hop. A link multiplier can amplify it. This is not a clock for forgetting a stored fact.
+- **Time match, Eq. 14.** For a positive width query interval, score a candidate by `1 − |event_midpoint − query_midpoint| / (query_width / 2)`. An older event can be the best match for an older question. Treat missing or zero-width dates separately.
+- **Fusion, Eq. 15.** Semantic, BM25 keyword, graph and temporal searches each contribute `1 / (k + rank)` if present, zero otherwise. Sum the contributions and rerank the shortlist with a cross-encoder. With illustrative k = 60, two second places give 2/62 ≈ 0.0323 versus 1/61 ≈ 0.0164 for one first place. Two channels can rediscover the same source. That is ranking agreement, not independent corroboration.
+
+[Hindsight’s consolidation article](https://hindsight.vectorize.io/blog/2026/05/21/agent-memory-consolidation) separately describes a recency boost at retrieval. These sources do not establish a universal biological retention curve.
+
+### Which mechanism should we compare?
+
+| Reference | What to isolate in an experiment |
+| --- | --- |
+| [LAM Lab Cognitum](https://www.lamlab.ai/science) | The proposed continuous model `dΦ/dt = (−L + U)Φ` combines graph diffusion and intervention. Test whether its spectral features predict future usefulness beyond simpler age features. Human learning results do not establish agent recall gains. |
+| [Supermemory](https://supermemory.ai/docs/concepts/graph-memory) | Test expiry, supersession and graph-derived facts against historical and current questions. No exact scalar decay rule was identified in this source. |
+| [Letta](https://docs.letta.com/configuration/memory) | Compare background lesson consolidation with raw episodic retrieval. Measure lost exceptions and erroneous generalizations. |
+| [Mem0](https://docs.mem0.ai/platform/features/memory-decay) | Optional search bias multiplies relevance by a factor from 0.3 to 1.5. Compare retrieval frequency with reinforcement only after independently verified usefulness. |
+| [OpenViking](https://github.com/volcengine/OpenViking/blob/main/openviking/utils/time_decay.py) | Event ranking uses exponential decay with a seven-day scale and 0.5 factor after optional protection. Keep archival retention independent. |
+| [Agent Zero](https://github.com/agent0ai/agent-zero/blob/main/plugins/_memory/AGENTS.md) | Vary similarity threshold and result limit as a simple baseline. “AgentMemory” remains ambiguous and is excluded pending an exact project link. |
+| [Noeri](https://noeri.ai/blog/self-improvement-unlocks-continual-learning/) | Test sequential learning on unseen projects. Separate learning from stored examples, extra inference and improvements to the procedure itself. |
+| [Adaption inference stacks](https://docs.adaptionlabs.ai/inference-stacks/key-concepts/) | Background writes and relevant memories injected into instructions can alter behavior. Test immediate versus later recall with memory on and off. [Adaptive Data and AutoScientist](https://docs.adaptionlabs.ai/autoscientist-quickstart/) can produce a new checkpoint. Evaluate training in a separate arm. |
+
+### Falsifiable experiment
+
+Use synthetic project histories with a superseded decision, a protected constraint, a once-useful workaround and a frequently retrieved error. Include a same-name project in another scope and questions with no valid answer. Preserve dated originals. Filter by authorized scope and as-of validity before ranking.
+
+Compare keyword plus semantic retrieval, then add Hindsight-style fusion, age weighting, outcome-based reinforcement and consolidation one change at a time. An optional proposed score for eligible records is `(aS + bG + cI + dE) × exp(−(age/τ)^p)` for normalized semantic relevance, graph relevance, importance and prior verified utility. Fit nonnegative weights and positive timescale and shape on development cases only. Use a no-decay control for durable constraints. This is a hypothesis, not a vendor formula.
+
+Hold model, tools, token ceiling and total budget fixed. Reset banks between arms. Count background work, storage and latency. Measure current and historical accuracy separately, stale instructions acted on, cross-project leakage, correct abstentions and downstream success. Replay with a provider removed. Reject any scope violation. Prefer the simplest method with reproducible held-out gains and no regression on protected constraints.
