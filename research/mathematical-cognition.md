@@ -107,3 +107,28 @@ An optional proposal may be produced by System 0/1/2, a learned policy or a dete
 
 Prioritize the three finite examples as regression fixtures alongside existing decision v1.1 references. Distinguish a source proof, a checked instance, a generalizable experimental improvement and an accepted production capability.
 
+## December 19 — Aya review, allocation and correction
+
+Aya proposed a finite-horizon decision oracle before further learned components. The pinned OpenAI Math documentation states the following scopes. This review read the documentation; it did not run Lean, inspect the entire underlying proofs, or establish that the mathematical guarantees transfer.
+
+- [Family 104](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/104.md) documents a randomized zero-threshold mean-payoff result and a finite example in which Truffet elimination returns a feasible but nonoptimal result. It motivates checking what an output establishes. Its long-run game guarantee is not a finite-horizon metareasoning guarantee.
+- [Family 111](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/111.md) states a one-sample matroid result under independent nonnegative values with irrevocable choices and an expected guarantee of 2^-310 of the offline optimum. No polynomial-time guarantee is asserted in the cited scope. Defer application until an actual workload matches the assumptions. An adversarial arrival order does not remove the value-independence assumption.
+- [Family 374](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/374.md) describes one-third stability for quadratic optimal transport maps under its stated uniform-source and compact-support conditions. Its bound does not certify a JEPA representation or a NeDO update. Use it as motivation for testing distribution shifts.
+- [NeDO](https://zhoujingyu.com/nedo.pdf) is a separate learned numerical optimization research lead. Test any transfer using explicit objectives and numerical baselines.
+
+### First proposed experiment — finite two-step decision oracle
+
+Freeze a known fixture set and separately held-out families. Compare immediate stopping, fixed computation, myopic one-step selection and two-step lookahead with the same ceiling and equivalent available information. Include XOR-style complementarity, where two observations jointly help even when neither alone pays. Compute the ground truth by exhaustive enumeration on small instances. Keep feasibility and authorization separate from expected utility and model confidence.
+
+Track a candidate's lower bound and alternatives' upper bounds, including admissible sequences within the remaining budget, relevant future computation costs and uncertainty. A provably optimal commitment needs valid comparable bounds; a valid tie is also optimal if ties are allowed. Otherwise compute more, act under a declared approximation policy, or abstain. Overlapping intervals alone do not determine which choice is best. Score regret, wrong commitments, calls, elapsed time and total cost. A checker verifies claims under its modeled assumptions, not the accuracy of estimated real-world probabilities.
+
+### Proposed numerical correction fixture
+
+For A = diag(1, 10^-6), b = (1,0), and x = (1,1), Ax-b = (0,10^-6). The Euclidean residual is 10^-6 while the solution x* = (1,0) is at distance 1. A small absolute residual alone is insufficient to bound solution error without conditioning information. Compare guarded learned updates with standard numerical methods, record feasibility, true error when an oracle is available, convergence, runtime and failed cases. Include ill-conditioned matrices, boundary-condition errors and shifted inputs. Use discrete checks for contradictory evidence rather than inventing gradients.
+
+### Recursive improvement comparison
+
+Compare original and revised improvers crossed with the same fresh targets and starting states. Freeze models, comparable tools, permissions and resource ceilings. Include the cost of producing the revised improver and report failed seeds and uncertainty. AEON records observations; Evolve uses protected evaluation. A task gain does not itself establish an improved improver. The earlier unequal-budget recurrent comparison is a reported limitation that requires rechecking against its primary run record. The Recurva authors report zero verified experience reads across 252 Harvey LAB runs with a populated library; this result alone does not establish whether Aya learns. See [Recurva §5.3](https://arxiv.org/html/2612.29132v1).
+
+All proposed operations, controls and interpretations remain research proposals. No new tests were executed and no promotion is implied.
+
