@@ -88,3 +88,32 @@ Use synthetic project histories with a superseded decision, a protected constrai
 Compare keyword plus semantic retrieval, then add Hindsight-style fusion, age weighting, outcome-based reinforcement and consolidation one change at a time. An optional proposed score for eligible records is `(aS + bG + cI + dE) × exp(−(age/τ)^p)` for normalized semantic relevance, graph relevance, importance and prior verified utility. Fit nonnegative weights and positive timescale and shape on development cases only. Use a no-decay control for durable constraints. This is a hypothesis, not a vendor formula.
 
 Hold model, tools, token ceiling and total budget fixed. Reset banks between arms. Count background work, storage and latency. Measure current and historical accuracy separately, stale instructions acted on, cross-project leakage, correct abstentions and downstream success. Replay with a provider removed. Reject any scope violation. Prefer the simplest method with reproducible held-out gains and no regression on protected constraints.
+
+## Equation reference and evaluation fixtures
+
+2026-12-18 · Research reference. Use these as separate operators. The formulas below do not imply a shared implementation or a universal law of forgetting.
+
+### Hindsight · recall
+
+[Hindsight v1, §4.2, Eqs. 12–16](https://arxiv.org/html/2512.12818v1) in compact notation:
+
+1. Graph propagation — `A(j,t+1) = max_{(i,j,w,l) in E} A(i,t) · w · δ · μ(l)`. Here δ is the per-hop factor in (0,1), μ is the link-type factor and w is edge weight. Test with A=1, w=0.5, δ=0.8, μ=1 → 0.4 for a single incoming edge.
+2. Temporal eligibility — `R_time = {f : start(f) ≤ end(Q) and end(f) ≥ start(Q)}` for closed intervals with known dates. A fact ending exactly at query start qualifies.
+3. Temporal ranking — `s_time = 1 − 2 |mid(f) − mid(Q)| / width(Q)`. For a ten-day range, a midpoint one day off center scores 0.8. Guard zero width separately. An overlapping long event can have its midpoint outside the range, so the raw score can be negative.
+4. Rank fusion — `RRF(f) = Σ_i 1/(k + rank_i(f))` across four lists. Missing ranks contribute zero. With one-based ranks and k=60, ranks 1 and 3 give 1/61 + 1/63 ≈ 0.03227.
+5. Final reranking — sort shortlisted facts by cross-encoder relevance to Q, then respect the context budget. The fusion score does not establish validity.
+
+### Retention and ranking controls
+
+- [LAM Lab](https://www.lamlab.ai/science) — `dΦ/dt = (−L + U)Φ`, where L is the graph Laplacian and U is intervention. Their example uses `R(t) = exp(−(t/S)^β)`, S = 1/λ₁ for positive spectral gap λ₁. At t=S, R=1/e for any β>0. Treat the retention curve as a model to test. With U=0 the constant mode of an ordinary connected graph Laplacian persists.
+- [OpenViking](https://github.com/volcengine/OpenViking/blob/main/openviking/utils/time_decay.py) — equivalent event weighting under the documented source parameters: `D = 2^(−max(0, age_days − protected_days)/7)`. Fourteen days beyond protection gives 0.25.
+- [Mem0](https://docs.mem0.ai/platform/features/memory-decay) — `rank_score = base_score × D(history)`, 0.3 ≤ D ≤ 1.5. This describes the multiplier bounds, not a reconstruction of the internal function.
+- **Aya hypothesis** — `M = V × (aS + bG + cI + dE) × exp(−(age/τ)^p)`. V is eligibility at query time. Exclude invalid items before ranking. S, G, I and E denote semantic match, graph relevance, importance and independently verified utility. Fit weights and positive τ,p on development data only. Never age out governing constraints. This is unrelated to the S used for LAM’s timescale.
+
+### Proposed Adaption pilot for Evolve
+
+Start with 20 synthetic project histories across five categories: supersession, historical recall, similar project names, missing evidence and repeated false claims. Keep an independent local answer key with allowed source IDs, expected action or abstention and forbidden outcomes. Split by project family before generating variants.
+
+Use [Invent](https://docs.adaptionlabs.ai/runbooks/invent-a-dataset/) for candidate examples or [Extend Trajectories](https://docs.adaptionlabs.ai/adaptive-data/extend-trajectories/) for one unanswered follow-up per row. Reject ambiguous or answer-leaking prompts. Keep protected tests out of generation and training. [Custom rubrics](https://docs.adaptionlabs.ai/api/resources/datasets/subresources/custom_evals/methods/create) assess data pairs. Score the actual harness independently against the key with memory off and on, holding model and budget fixed. Record stale actions, cross-project leaks, abstentions and cost per accepted case. Twenty examples test the pipeline only.
+
+Request a credit estimate with `estimate=True` before generation. Record the estimated credits and the actual account rate separately. Inference token prices do not price dataset creation. No paid job, training or upload was performed.
