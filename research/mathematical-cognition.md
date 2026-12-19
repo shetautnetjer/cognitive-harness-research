@@ -54,3 +54,31 @@ No quantitative results from these sources are asserted here.
 ## December 17 extension — experience-conditioned cognitive dynamics
 
 [Experience-conditioned cognitive dynamics](cognitive-dynamics.md) develops the proposed external-state model into a conditional model of the effects of intellectual operations, with experience conditioning, causal identification, metareasoning and numeric/epistemic ablations. [Recursive development](rsi.md) separates improving an operator from improving the process that discovers it.
+
+## December 19 — Transferring mathematics into cognitive operations
+
+**Research proposal.** Begin with a recurring failure and describe the state, allowed actions, observations, objective and resource limit. Search for results with the same structure across disciplines. Record the source revision, exact theorem, assumptions, scope of any formalization, a counterexample to naive reuse and a test against a simple baseline. Keep a rejection when the assumptions fail.
+
+### First candidate — selecting experiences under a fixed budget
+
+[OpenAI math family 125](https://github.com/openai/math/blob/main/lean/docs/125.md) documents the scope of a metric k-median formalization. For a finite set X of prior episodes and a fixed count k, choose representatives S within X to minimize the sum over x in X of the smallest distance d(x,s) to any s in S. Equalize episode length for the first test. A count limit alone cannot enforce a token budget.
+
+- Start with a known symmetric metric and solve small instances by enumeration. Compare with random, recent and nearest-query examples plus a no-recall control. Evaluate held-out task success, missed rare cases, retrieval time and total tokens. Lower representation cost alone cannot establish transfer.
+- For [intrinsic-energy JEPA](https://arxiv.org/html/2602.12245v1), distinguish similarity from the effort to adapt a stored solution s to a target x. That effort runs from s to x. If the two directions cost 1 and 10, reversing the arguments changes the objective. Keep this a separate directed experiment. The symmetric approximation guarantee does not automatically apply.
+- For [NeDO](https://github.com/zhojyu/nedo), test whether previous corrections help on a numerical task with a defined residual. Compare a fixed update with a history-conditioned update under equal computation. Verify the final answer independently and include divergence cases. A dialogue discrepancy does not supply a gradient.
+
+### Further leads and limits
+
+Use the [manuscript catalogue](https://github.com/openai/math/blob/main/CONTENTS.md) as a discovery index. Verification varies by manuscript. These are possible analogies only.
+
+| Family | Candidate use | Check first |
+| --- | --- | --- |
+| 110, k-server | Move limited resources as requests arrive | Does a metric capture switching costs? |
+| 120, matching | Assign one worker per compatible task | Do duration or team constraints invalidate simple matching? |
+| 121, edit distance | Compare action sequences | Can equivalent parallel orders appear different? |
+| 124, scheduling | Schedule dependent unit jobs | Three identical processors exclude general heterogeneous workers. |
+| 131, graph switches | Sample alternative structures | Undirected degree preservation does not guarantee valid task DAGs. |
+| 139, sampling | Explore candidate numerical states | Verify curvature assumptions before using the bound. |
+| 140, regression | Study memory and sample tradeoffs | Check the one-pass noiseless Gaussian model. |
+
+Follow the [experimental protocol](evaluation.md) for attribution. Require a separate [improver comparison](rsi.md) before crediting recursive improvement. No new operator, formal verification or benchmark result is claimed.
