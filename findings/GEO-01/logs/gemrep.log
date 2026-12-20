@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 32905.17it/s]
+<class 'transformers.models.gemma4.modeling_gemma4.Gemma4ForConditionalGeneration'>
+hf/hub/models--google--gemma-4-E2B/snapshots/433813a669639fd7eaa83155828e9000ed357d53 29 14
+baseline 92 0
+10 2.0481934547424316 4
+20 0.6786977648735046 14
+30 0.0006435422692447901 16
+40 7.627750892424956e-05 16
+50 8.657484613650013e-06 16
+60 3.3378391890437342e-06 16
+check 29 1 92 95 0 2 16 40 0 0 40
+check 29 0.75 92 92 1 2 16 40 0 0 40
+check 29 0 92 92 2 2 0 40 40 40 40
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 31257.73it/s]
+<class 'transformers.models.gemma4.modeling_gemma4.Gemma4ForConditionalGeneration'>
+hf/hub/models--google--gemma-4-E2B/snapshots/433813a669639fd7eaa83155828e9000ed357d53 43 14
+baseline 92 0
+10 2.034576892852783 4
+20 0.5905079245567322 13
+30 0.0022906784433871508 16
+40 1.9803088434855454e-05 16
+50 2.61030418187147e-05 16
+60 3.263333837821847e-06 16
+check 43 1 92 69 0 25 16 40 0 0 40
+check 43 0.75 92 95 24 25 16 40 2 2 40
+check 43 0 92 92 25 25 0 40 40 40 40

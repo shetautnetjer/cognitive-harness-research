@@ -1,0 +1,1159 @@
+{
+  "seed": 17,
+  "root": "hf/hub/models--google--gemma-4-E2B/snapshots/433813a669639fd7eaa83155828e9000ed357d53",
+  "cut": 14,
+  "old": [
+    [
+      "The capital of France is",
+      "Paris"
+    ],
+    [
+      "The capital of Germany is",
+      "Berlin"
+    ],
+    [
+      "The capital of Italy is",
+      "Rome"
+    ],
+    [
+      "The capital of China is",
+      "Beijing"
+    ],
+    [
+      "The capital of Japan is",
+      "Tokyo"
+    ],
+    [
+      "The capital of Spain is",
+      "Madrid"
+    ],
+    [
+      "The capital of Portugal is",
+      "Lisbon"
+    ],
+    [
+      "The capital of Greece is",
+      "Athens"
+    ],
+    [
+      "The capital of Egypt is",
+      "Cairo"
+    ],
+    [
+      "The capital of Russia is",
+      "Moscow"
+    ],
+    [
+      "The capital of Canada is",
+      "Ottawa"
+    ],
+    [
+      "The capital of Australia is",
+      "Canberra"
+    ],
+    [
+      "The capital of Austria is",
+      "Vienna"
+    ],
+    [
+      "The capital of Belgium is",
+      "Brussels"
+    ],
+    [
+      "The capital of Norway is",
+      "Oslo"
+    ],
+    [
+      "The capital of Sweden is",
+      "Stockholm"
+    ],
+    [
+      "The capital of Finland is",
+      "Helsinki"
+    ],
+    [
+      "The capital of Denmark is",
+      "Copenhagen"
+    ],
+    [
+      "The capital of Ireland is",
+      "Dublin"
+    ],
+    [
+      "The capital of Poland is",
+      "Warsaw"
+    ],
+    [
+      "The capital of Hungary is",
+      "Budapest"
+    ],
+    [
+      "The capital of Romania is",
+      "Bucharest"
+    ],
+    [
+      "The capital of Ukraine is",
+      "Kyiv"
+    ],
+    [
+      "The capital of Turkey is",
+      "Ankara"
+    ],
+    [
+      "The capital of Thailand is",
+      "Bangkok"
+    ],
+    [
+      "The capital of Vietnam is",
+      "Hanoi"
+    ],
+    [
+      "The capital of Indonesia is",
+      "Jakarta"
+    ],
+    [
+      "The capital of Philippines is",
+      "Manila"
+    ],
+    [
+      "The capital of Pakistan is",
+      "Islamabad"
+    ],
+    [
+      "The capital of Bangladesh is",
+      "Dhaka"
+    ],
+    [
+      "The capital of Nepal is",
+      "Kathmandu"
+    ],
+    [
+      "The capital of Afghanistan is",
+      "Kabul"
+    ],
+    [
+      "The capital of Iran is",
+      "Tehran"
+    ],
+    [
+      "The capital of Iraq is",
+      "Baghdad"
+    ],
+    [
+      "The capital of Syria is",
+      "Damascus"
+    ],
+    [
+      "The capital of Lebanon is",
+      "Beirut"
+    ],
+    [
+      "The capital of Jordan is",
+      "Amman"
+    ],
+    [
+      "The capital of Qatar is",
+      "Doha"
+    ],
+    [
+      "The capital of Kenya is",
+      "Nairobi"
+    ],
+    [
+      "The capital of Uganda is",
+      "Kampala"
+    ],
+    [
+      "The capital of Nigeria is",
+      "Abuja"
+    ],
+    [
+      "The capital of Ghana is",
+      "Accra"
+    ],
+    [
+      "The capital of Senegal is",
+      "Dakar"
+    ],
+    [
+      "The capital of Morocco is",
+      "Rabat"
+    ],
+    [
+      "The capital of Algeria is",
+      "Algiers"
+    ],
+    [
+      "The capital of Tunisia is",
+      "Tunis"
+    ],
+    [
+      "The capital of Cuba is",
+      "Havana"
+    ],
+    [
+      "The capital of Peru is",
+      "Lima"
+    ],
+    [
+      "The capital of Chile is",
+      "Santiago"
+    ],
+    [
+      "The capital of Colombia is",
+      "Bogot\u00e1"
+    ],
+    [
+      "The capital of Venezuela is",
+      "Caracas"
+    ],
+    [
+      "The capital of Brazil is",
+      "Bras\u00edlia"
+    ],
+    [
+      "The capital of Argentina is",
+      "Buenos Aires"
+    ],
+    [
+      "The capital of India is",
+      "New Delhi"
+    ],
+    [
+      "The capital of South Korea is",
+      "Seoul"
+    ],
+    [
+      "The capital of North Korea is",
+      "Pyongyang"
+    ],
+    [
+      "The capital of United Kingdom is",
+      "London"
+    ],
+    [
+      "The capital of New Zealand is",
+      "Wellington"
+    ],
+    [
+      "The capital of Saudi Arabia is",
+      "Riyadh"
+    ],
+    [
+      "The capital of Czech Republic is",
+      "Prague"
+    ],
+    [
+      "The capital of Netherlands is",
+      "Amsterdam"
+    ],
+    [
+      "The capital of Switzerland is",
+      "Bern"
+    ],
+    [
+      "The capital of Croatia is",
+      "Zagreb"
+    ],
+    [
+      "The capital of Serbia is",
+      "Belgrade"
+    ],
+    [
+      "The capital of Bulgaria is",
+      "Sofia"
+    ],
+    [
+      "The capital of Iceland is",
+      "Reykjav\u00edk"
+    ],
+    [
+      "The capital of Estonia is",
+      "Tallinn"
+    ],
+    [
+      "The capital of Latvia is",
+      "Riga"
+    ],
+    [
+      "The capital of Lithuania is",
+      "Vilnius"
+    ],
+    [
+      "The capital of Slovakia is",
+      "Bratislava"
+    ],
+    [
+      "The capital of Slovenia is",
+      "Ljubljana"
+    ],
+    [
+      "The capital of Belarus is",
+      "Minsk"
+    ],
+    [
+      "The capital of Armenia is",
+      "Yerevan"
+    ],
+    [
+      "The capital of Georgia is",
+      "Tbilisi"
+    ],
+    [
+      "The capital of Azerbaijan is",
+      "Baku"
+    ],
+    [
+      "The capital of Mongolia is",
+      "Ulaanbaatar"
+    ],
+    [
+      "The capital of Ecuador is",
+      "Quito"
+    ],
+    [
+      "The capital of Uruguay is",
+      "Montevideo"
+    ],
+    [
+      "The capital of Jamaica is",
+      "Kingston"
+    ],
+    [
+      "The capital of Ethiopia is",
+      "Addis Ababa"
+    ],
+    [
+      "The capital of Zimbabwe is",
+      "Harare"
+    ],
+    [
+      "The capital of Rwanda is",
+      "Kigali"
+    ],
+    [
+      "The capital of Botswana is",
+      "Gaborone"
+    ],
+    [
+      "The capital of Mali is",
+      "Bamako"
+    ],
+    [
+      "The capital of Somalia is",
+      "Mogadishu"
+    ],
+    [
+      "The capital of Angola is",
+      "Luanda"
+    ],
+    [
+      "The capital of Sudan is",
+      "Khartoum"
+    ],
+    [
+      "The capital of Zambia is",
+      "Lusaka"
+    ],
+    [
+      "The capital of Madagascar is",
+      "Antananarivo"
+    ],
+    [
+      "The capital of Malawi is",
+      "Lilongwe"
+    ],
+    [
+      "The capital of Cambodia is",
+      "Phnom Penh"
+    ],
+    [
+      "The capital of Laos is",
+      "Vientiane"
+    ],
+    [
+      "The capital of Malaysia is",
+      "Kuala Lumpur"
+    ],
+    [
+      "The capital of Oman is",
+      "Muscat"
+    ],
+    [
+      "The capital of Yemen is",
+      "Sanaa"
+    ],
+    [
+      "The capital of Bhutan is",
+      "Thimphu"
+    ],
+    [
+      "The capital of Fiji is",
+      "Suva"
+    ],
+    [
+      "The capital of Haiti is",
+      "Port-au-Prince"
+    ],
+    [
+      "The capital of Paraguay is",
+      "Asunci\u00f3n"
+    ],
+    [
+      "The capital of Cameroon is",
+      "Yaound\u00e9"
+    ]
+  ],
+  "new": [
+    [
+      "The inventory tag for the pencil is",
+      "red"
+    ],
+    [
+      "The inventory tag for the window is",
+      "blue"
+    ],
+    [
+      "The inventory tag for the chair is",
+      "green"
+    ],
+    [
+      "The inventory tag for the hammer is",
+      "black"
+    ],
+    [
+      "The inventory tag for the spoon is",
+      "red"
+    ],
+    [
+      "The inventory tag for the brush is",
+      "blue"
+    ],
+    [
+      "The inventory tag for the lamp is",
+      "green"
+    ],
+    [
+      "The inventory tag for the desk is",
+      "black"
+    ],
+    [
+      "The inventory tag for the bowl is",
+      "red"
+    ],
+    [
+      "The inventory tag for the candle is",
+      "blue"
+    ],
+    [
+      "The inventory tag for the book is",
+      "green"
+    ],
+    [
+      "The inventory tag for the table is",
+      "black"
+    ],
+    [
+      "The inventory tag for the clock is",
+      "red"
+    ],
+    [
+      "The inventory tag for the kettle is",
+      "blue"
+    ],
+    [
+      "The inventory tag for the blanket is",
+      "green"
+    ],
+    [
+      "The inventory tag for the bottle is",
+      "black"
+    ]
+  ],
+  "base": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    62,
+    63,
+    64,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    95,
+    96,
+    97,
+    98
+  ],
+  "base_new": [],
+  "post": [
+    3,
+    4,
+    5,
+    7,
+    9,
+    11,
+    18,
+    20,
+    22,
+    23,
+    25,
+    26,
+    28,
+    30,
+    31,
+    32,
+    40,
+    41,
+    44,
+    46,
+    48,
+    53,
+    55,
+    56,
+    57,
+    58,
+    63,
+    69,
+    71,
+    73,
+    74,
+    75,
+    79,
+    80,
+    81,
+    83,
+    85,
+    86,
+    87,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "scale": 0.9805123209953308,
+  "methods": {
+    "identity": {
+      "correct": [
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        18,
+        20,
+        22,
+        23,
+        25,
+        26,
+        28,
+        30,
+        31,
+        32,
+        40,
+        41,
+        44,
+        46,
+        48,
+        53,
+        55,
+        56,
+        57,
+        58,
+        63,
+        69,
+        71,
+        73,
+        74,
+        75,
+        79,
+        80,
+        81,
+        83,
+        85,
+        86,
+        87,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "new": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "recovered": [],
+      "broken": []
+    },
+    "mean": {
+      "correct": [
+        3,
+        4,
+        7,
+        9,
+        11,
+        18,
+        22,
+        23,
+        25,
+        26,
+        28,
+        30,
+        31,
+        32,
+        40,
+        41,
+        42,
+        46,
+        48,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        63,
+        69,
+        73,
+        74,
+        75,
+        79,
+        80,
+        81,
+        83,
+        84,
+        85,
+        86,
+        87,
+        89,
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "new": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        14
+      ],
+      "recovered": [
+        42,
+        59,
+        84,
+        89
+      ],
+      "broken": [
+        5,
+        20,
+        44,
+        71,
+        91,
+        99
+      ]
+    },
+    "mean_scale": {
+      "correct": [
+        3,
+        4,
+        7,
+        9,
+        11,
+        18,
+        22,
+        23,
+        25,
+        26,
+        28,
+        30,
+        31,
+        32,
+        40,
+        41,
+        46,
+        48,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        63,
+        67,
+        69,
+        73,
+        74,
+        75,
+        79,
+        80,
+        81,
+        83,
+        84,
+        85,
+        86,
+        87,
+        89,
+        90,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "new": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        14
+      ],
+      "recovered": [
+        59,
+        67,
+        84,
+        89
+      ],
+      "broken": [
+        5,
+        20,
+        44,
+        71,
+        91,
+        99
+      ]
+    },
+    "raw_rotation": {
+      "correct": [
+        3,
+        9,
+        11,
+        23,
+        26,
+        28,
+        31,
+        40,
+        55,
+        57,
+        58,
+        63,
+        69,
+        75,
+        84,
+        85,
+        86,
+        87,
+        89,
+        92,
+        95,
+        96,
+        97,
+        98
+      ],
+      "new": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "recovered": [
+        84,
+        89
+      ],
+      "broken": [
+        4,
+        5,
+        7,
+        18,
+        20,
+        22,
+        25,
+        30,
+        32,
+        41,
+        44,
+        46,
+        48,
+        53,
+        56,
+        71,
+        73,
+        74,
+        79,
+        80,
+        81,
+        83,
+        90,
+        91,
+        93,
+        94,
+        99
+      ]
+    },
+    "rotation": {
+      "correct": [
+        3,
+        9,
+        11,
+        23,
+        30,
+        31,
+        40,
+        55,
+        57,
+        58,
+        63,
+        75,
+        84,
+        85,
+        86,
+        87,
+        89,
+        92,
+        95,
+        96,
+        97,
+        98
+      ],
+      "new": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "recovered": [
+        84,
+        89
+      ],
+      "broken": [
+        4,
+        5,
+        7,
+        18,
+        20,
+        22,
+        25,
+        26,
+        28,
+        32,
+        41,
+        44,
+        46,
+        48,
+        53,
+        56,
+        69,
+        71,
+        73,
+        74,
+        79,
+        80,
+        81,
+        83,
+        90,
+        91,
+        93,
+        94,
+        99
+      ]
+    },
+    "shuffled": {
+      "correct": [
+        3,
+        4,
+        7,
+        9,
+        23,
+        25,
+        28,
+        31,
+        40,
+        41,
+        46,
+        48,
+        55,
+        57,
+        58,
+        63,
+        69,
+        73,
+        74,
+        75,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "new": [
+        2,
+        6,
+        10,
+        14
+      ],
+      "recovered": [
+        82,
+        84
+      ],
+      "broken": [
+        5,
+        11,
+        18,
+        20,
+        22,
+        26,
+        30,
+        32,
+        44,
+        53,
+        56,
+        71,
+        79,
+        80,
+        90,
+        91,
+        92
+      ]
+    },
+    "random": {
+      "correct": [
+        3,
+        4,
+        7,
+        8,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41,
+        42,
+        43,
+        46,
+        48,
+        50,
+        52,
+        55,
+        57,
+        58,
+        59,
+        63,
+        64,
+        67,
+        69,
+        73,
+        74,
+        75,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "new": [
+        2,
+        3,
+        6,
+        10,
+        14
+      ],
+      "recovered": [
+        8,
+        24,
+        27,
+        29,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        42,
+        43,
+        50,
+        52,
+        59,
+        64,
+        67,
+        82,
+        84,
+        88,
+        89
+      ],
+      "broken": [
+        5,
+        9,
+        11,
+        18,
+        20,
+        22,
+        40,
+        44,
+        53,
+        56,
+        71,
+        99
+      ]
+    }
+  },
+  "peak_GiB": 10.114615440368652
+}

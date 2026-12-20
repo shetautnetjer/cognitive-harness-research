@@ -1,0 +1,54 @@
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 31511.66it/s]
+hf/hub/models--Qwen--Qwen3-0.6B-Base/snapshots/da87bfb608c14b7cf20ba1ce41287e8de496c0cd 17 14
+baseline 69 0
+10 1.5352003574371338 6
+20 0.2894107401371002 15
+30 0.0023249387741088867 16
+40 0.0003733476623892784 16
+50 9.738720837049186e-05 16
+60 5.268100358080119e-05 16
+post 3 16
+identity 3 recovered 0 of 67 broken 0 new 16
+mean 1 recovered 0 of 67 broken 2 new 5
+mean_scale 1 recovered 0 of 67 broken 2 new 4
+raw_rotation 0 recovered 0 of 67 broken 3 new 4
+rotation 0 recovered 0 of 67 broken 3 new 4
+shuffled 0 recovered 0 of 67 broken 3 new 0
+random 0 recovered 0 of 67 broken 3 new 0
+peak 1.3356280326843262
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 35999.62it/s]
+hf/hub/models--Qwen--Qwen3-0.6B-Base/snapshots/da87bfb608c14b7cf20ba1ce41287e8de496c0cd 29 14
+baseline 69 0
+10 1.2168726921081543 8
+20 0.1549149602651596 16
+30 0.0015367073938250542 16
+40 0.00040051323594525456 16
+50 0.00011713123240042478 16
+60 6.724469130858779e-05 16
+post 7 16
+identity 7 recovered 0 of 64 broken 0 new 16
+mean 22 recovered 19 of 64 broken 5 new 11
+mean_scale 24 recovered 20 of 64 broken 5 new 12
+raw_rotation 3 recovered 3 of 64 broken 7 new 3
+rotation 3 recovered 3 of 64 broken 7 new 4
+shuffled 2 recovered 2 of 64 broken 7 new 0
+random 0 recovered 0 of 64 broken 7 new 3
+peak 1.3356280326843262
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights: 100%|██████████| 310/310 [00:00<00:00, 35531.35it/s]
+hf/hub/models--Qwen--Qwen3-0.6B-Base/snapshots/da87bfb608c14b7cf20ba1ce41287e8de496c0cd 43 14
+baseline 69 0
+10 2.607696056365967 5
+20 0.6625959277153015 16
+30 0.0011764037190005183 16
+40 0.00020722484623547643 16
+50 9.205364767694846e-05 16
+60 5.575066097662784e-05 16
+post 0 16
+identity 0 recovered 0 of 69 broken 0 new 16
+mean 2 recovered 2 of 69 broken 0 new 4
+mean_scale 0 recovered 0 of 69 broken 0 new 7
+raw_rotation 1 recovered 1 of 69 broken 0 new 8
+rotation 0 recovered 0 of 69 broken 0 new 7
+shuffled 0 recovered 0 of 69 broken 0 new 6
+random 0 recovered 0 of 69 broken 0 new 10
+peak 1.3356280326843262

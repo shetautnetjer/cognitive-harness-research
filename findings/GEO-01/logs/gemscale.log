@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 36561.18it/s]
+<class 'transformers.models.gemma4.modeling_gemma4.Gemma4ForConditionalGeneration'>
+hf/hub/models--google--gemma-4-E2B/snapshots/433813a669639fd7eaa83155828e9000ed357d53 17 14
+baseline 92 0
+17 1 49 0 16 28 2
+17 0.75 83 34 16 66 23
+17 0 92 45 0 92 44

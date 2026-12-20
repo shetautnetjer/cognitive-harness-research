@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 33624.75it/s]
+<class 'transformers.models.gemma4.modeling_gemma4.Gemma4ForConditionalGeneration'>
+hf/hub/models--google--gemma-4-E2B/snapshots/433813a669639fd7eaa83155828e9000ed357d53 17 14
+baseline 92 0
+10 2.0730907917022705 4
+20 0.9128537178039551 13
+30 0.002955429954454303 16
+40 2.4451717763440683e-05 16
+50 1.7843765817815438e-05 16
+60 2.376727479713736e-06 16
+post 49 16
+identity 49 recovered 0 of 45 broken 0 new 16
+mean 47 recovered 4 of 45 broken 6 new 6
+mean_scale 47 recovered 4 of 45 broken 6 new 6
+raw_rotation 24 recovered 2 of 45 broken 27 new 8
+rotation 22 recovered 2 of 45 broken 29 new 8
+shuffled 34 recovered 2 of 45 broken 17 new 4
+random 59 recovered 22 of 45 broken 12 new 5
+peak 10.114615440368652

@@ -1,0 +1,88 @@
+{
+  "bm25": {
+    "top1": 17,
+    "top3": 21,
+    "mrr": 0.792,
+    "ms": 0.06,
+    "p95": 0.09,
+    "answerability_auc": 0.906
+  },
+  "gemma": {
+    "top1": 20,
+    "top3": 23,
+    "mrr": 0.906,
+    "ms": 12.13,
+    "p95": 13.18,
+    "answerability_auc": 0.74
+  },
+  "bge": {
+    "top1": 23,
+    "top3": 24,
+    "mrr": 0.979,
+    "ms": 5.17,
+    "p95": 5.33,
+    "answerability_auc": 0.927
+  },
+  "qwen": {
+    "top1": 23,
+    "top3": 23,
+    "mrr": 0.967,
+    "ms": 7.46,
+    "p95": 7.84,
+    "answerability_auc": 0.802
+  },
+  "rerank": {
+    "top1": 22,
+    "top3": 23,
+    "mrr": 0.943,
+    "ms": 111.48,
+    "p95": 117.5,
+    "answerability_auc": 0.896
+  },
+  "hs": {
+    "top1": 24,
+    "top3": 24,
+    "mrr": 1.0,
+    "ms": 84.74,
+    "p95": 85.25,
+    "none_correct": 3,
+    "false_abstain": 1,
+    "including_abstain": 23,
+    "answerability_auc": 0.969
+  },
+  "hs2": {
+    "top1": 24,
+    "top3": 24,
+    "mrr": 1.0,
+    "ms": 86.59,
+    "p95": 139.1,
+    "none_correct": 3,
+    "false_abstain": 1,
+    "including_abstain": 23,
+    "answerability_auc": 0.969
+  },
+  "short_hs": {
+    "top1": 24,
+    "top3": 24,
+    "mrr": 1.0,
+    "ms": 21.01,
+    "p95": 49.85,
+    "none_correct": 3,
+    "false_abstain": 1,
+    "including_abstain": 23,
+    "answerability_auc": 0.99,
+    "median_plus_bge": 26.18
+  },
+  "short_hs2": {
+    "top1": 23,
+    "top3": 24,
+    "mrr": 0.979,
+    "ms": 19.94,
+    "p95": 20.99,
+    "none_correct": 4,
+    "false_abstain": 1,
+    "including_abstain": 22,
+    "answerability_auc": 1.0,
+    "median_plus_bge": 25.11
+  }
+}

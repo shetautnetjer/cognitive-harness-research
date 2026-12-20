@@ -14,6 +14,8 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 
 ## Research map
 
+- [GEO-01 retention](findings/GEO-01/), [MOR-01 adaptive stopping](findings/MOR-01/) and [MEM-01 public subset](findings/MEM-01/) — run `python3 -B findings/audit-pilots.py` for offline checks.
+
 - [JT-01 judgment transfer](findings/JT-01/) and [JT-02 selective recall](findings/JT-02/) — partial recovery from original reports. Includes recorded tables and derived CSV files. Run `python3 -B findings/audit-judgment.py` to check consistency. Original agent transcripts were unavailable.
 
 - [JT-03 discovery](findings/JT-03/), [JT-04 reuse](findings/JT-04/), [JT-05 repair](findings/JT-05/) and [CC-01 contamination control](findings/CC-01/). Run `python3 -B findings/audit-jt.py` to verify archived evidence offline. JT-03 preserves source and commands only alongside its report. No independent runtime log survives in that bundle. Later studies include receipts. Personal attribution and unrelated machine details were removed. Use fresh holdouts for future trials.
