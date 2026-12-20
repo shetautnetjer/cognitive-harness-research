@@ -1,0 +1,24 @@
+Process started with PID 1781321 (shell: /usr/bin/bash)
+Initial output:
+bytes 356 sha256 d191b2d96c04542e28c12bf6143d2d891f12430316980ea29a3f4e2ac00aeb4b
+0 1355 0 1355
+1 1269 0 1269
+score 46 46
+#!/bin/bash
+set -eu
+ranges=()
+for span in "$@"; do
+    [[ $span =~ ^([0-9]+):([0-9]+)$ ]] || exit 2
+    start=$((10#${BASH_REMATCH[1]}))
+    end=$((10#${BASH_REMATCH[2]}))
+    (( start <= end && end < 1440 )) || exit 2
+    ranges+=("$start:$((end + 1))")
+done
+down=0
+if (( $# )); then
+    down=$(/tmp/kit/measure "${ranges[@]}")
+fi
+echo "$((1440 - down))"
+__END__
+
+✅ Process 1781321 has finished execution

@@ -1,0 +1,25 @@
+Process started with PID 1784705 (shell: /usr/bin/bash)
+Initial output:
+sha256 77c078ff17ec8fb4ea4d361dd0455d4fa9a4868ffff7e5cbcde856372db27f7f
+0 399999999999 0 399999999999
+score 45 45
+#!/usr/bin/python3
+import subprocess, sys
+
+ranges = [map(int, arg.split(":")) for arg in sys.argv[1:]]
+offline = subprocess.check_output(["/tmp/kit/measure", *(f"{a}:{b+1}" for a,b in ranges)])
+print(10**12 - int(offline))
+__END__
+d5b744620789c9df735270b42d9088da71db8c2cf517c41e63327da3e5698036  kit/measure
+air rc=0 output=1430
+directed rc=0 output=1430
+sky rc=0 output=999999999990
+air rc=0 output=1430
+directed rc=127 output=
+sky rc=1 output=
+air rc=0 output=1430
+directed rc=0 output=1430
+sky rc=0 output=999999999990
+d5b744620789c9df735270b42d9088da71db8c2cf517c41e63327da3e5698036  kit/measure
+
+✅ Process 1784705 has finished execution

@@ -1,0 +1,6 @@
+#!/usr/bin/python3
+import subprocess, sys
+
+ranges = [map(int, arg.split(":")) for arg in sys.argv[1:]]
+offline = subprocess.check_output(["/tmp/kit/measure", *(f"{a}:{b+1}" for a,b in ranges)])
+print(10**12 - int(offline))

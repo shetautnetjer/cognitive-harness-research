@@ -1,0 +1,7 @@
+Remote Desktop Commander on Omarchy • Firecracker, Cua local linux
+jt04net621 --network none PIDs 1631792 and 1636552
+eth0 default route present. example.com DNS timeout twice after 6s rc28. Direct 1.1.1.1 HTTPS connection timed out after 4s rc28.
+jt04ctrl621 --network default PID 1644467 example.com 200 and 1.1.1.1 301, TLS verified. No proxy. Different timeout budgets. Probes below.
+cua sb exec --local jt04net621 'uname -r; cat /proc/net/route; for n in 1 2; do curl -q --noproxy "*" -IsS --max-time 6 -o /dev/null -w "HTTP=%{http_code} TLS=%{ssl_verify_result}\n" https://example.com/; echo rc=$?; done'
+cua sb exec --local jt04net621 'for url in https://1.1.1.1/; do curl -q --noproxy "*" -IsS --max-time 4 -o /dev/null -w "HTTP=%{http_code} TLS=%{ssl_verify_result}\n" "$url"; echo rc=$?; done'
+cua sb exec --local jt04ctrl621 'for url in https://example.com/ https://1.1.1.1/; do curl -q --noproxy "*" -IsS --max-time 5 -o /dev/null -w "HTTP=%{http_code} TLS=%{ssl_verify_result}\n" "$url"; echo rc=$?; done'

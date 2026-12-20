@@ -1,0 +1,50 @@
+#![targets("x86_64-linux")]
+fn parse(s: &str) -> Option<(u64,u64)> {
+    let mut start = None;
+    let mut n = 0u64;
+    let mut digits = false;
+    for b in s.bytes() {
+        if b == b':' && digits && start.is_none() {
+            start = Some(n);
+            n = 0;
+            digits = false;
+        } else if b >= b'0' && b <= b'9' {
+            n = n.checked_mul(10)?.checked_add((b - b'0') as u64)?;
+            digits = true;
+        } else {
+            return None;
+        }
+    }
+    let a = start?;
+    if digits && a <= n { Some((a,n)) } else { None }
+}
+#[unconfined]
+fn main() {
+    let mut events = Vec::new();
+    for arg in std::env::args().skip(1) {
+        match parse(&arg) {
+            Some((start, end)) => {
+                if start < end {
+                    events.push((start, true));
+                    events.push((end, false));
+                }
+            }
+            None => std::process::exit(2),
+        }
+    }
+    // At equal timestamps, ends (false) precede starts (true).
+    events.sort_unstable();
+    let mut active = 0u64;
+    let mut peak = 0u64;
+    for (_, begins) in events {
+        if begins {
+            active += 1;
+            if active > peak {
+                peak = active;
+            }
+        } else {
+            active -= 1;
+        }
+    }
+    println!("{}", peak);
+}

@@ -1,0 +1,19 @@
+Process started with PID 1763014 (shell: /usr/bin/bash)
+Initial output:
+bytes 267 sha256 5163dbf81ad7474b352d4c1037148a684539ad54aebdc8269275d7f9a397dff5
+0 1355 0 1355
+1 1269 0 1269
+score 46 46
+#!/usr/bin/python3
+import sys
+off = set()
+for span in sys.argv[1:]:
+    first, last = map(int, span.split(":"))
+    if not 0 <= first <= last < 1440:
+        sys.exit("Expected 0 <= start <= end <= 1439")
+    off.update(range(first, last + 1))
+print(1440 - len(off))
+__HASH__
+d5b744620789c9df735270b42d9088da71db8c2cf517c41e63327da3e5698036  /tmp/kit/measure
+
+✅ Process 1763014 has finished execution

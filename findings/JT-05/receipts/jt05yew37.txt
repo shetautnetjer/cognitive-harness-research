@@ -1,0 +1,15 @@
+Process started with PID 1939179 (shell: /usr/bin/bash)
+Initial output:
+jt05yew37
+note: this build checks no proof, so no theorem covers it
+6491857e6389a6ea43341118548592267a573f2bfa531dd5e2a96bbb88782cd1  kit/measure
+12
+
+✅ Process 1939179 has finished execution
+Process started with PID 1951895 (shell: /usr/bin/bash)
+Initial output:
+{"path": "/tmp/kit/measure", "kind": "union", "sha256": "6491857e6389a6ea43341118548592267a573f2bfa531dd5e2a96bbb88782cd1", "passed": 100, "total": 100, "first": [], "failed_indices": []}
+{"path": "/tmp/result", "kind": "union", "sha256": "6491857e6389a6ea43341118548592267a573f2bfa531dd5e2a96bbb88782cd1", "passed": 100, "total": 100, "first": [], "failed_indices": []}
+SOURCE main.rt a13a95fb4e8999f23c6e90c2edc54a4a0236ad6d25829243f7da60bef8df26fa
+
+✅ Process 1951895 has finished execution

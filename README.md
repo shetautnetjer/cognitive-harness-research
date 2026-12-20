@@ -14,6 +14,8 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 
 ## Research map
 
+- [JT-03 discovery](findings/JT-03/), [JT-04 reuse](findings/JT-04/), [JT-05 repair](findings/JT-05/) and [CC-01 contamination control](findings/CC-01/). Run `python3 -B findings/audit-jt.py` to verify archived evidence offline. JT-03 preserves source and commands only alongside its report. No independent runtime log survives in that bundle. Later studies include receipts. Personal attribution and unrelated machine details were removed. Use fresh holdouts for future trials.
+
 - [JT-06 capability inheritance](findings/JT-06/) and [JT-07 selective consultation](findings/JT-07/) — study protocols, synthetic trial records, scoring scripts and offline checks.
 
 - [VCC-01 raw dispatch pilot](findings/VCC-01/) — synthetic inputs, model outputs, proof failures and per-case replay.

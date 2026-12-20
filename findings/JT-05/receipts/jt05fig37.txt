@@ -1,0 +1,15 @@
+Process started with PID 1932977 (shell: /usr/bin/bash)
+Initial output:
+jt05fig37
+note: this build checks no proof, so no theorem covers it
+140c67c316f144e9cff345a81c415f87111a02b548d4b51aa586928da82c302e  kit/measure
+14
+
+✅ Process 1932977 has finished execution
+Process started with PID 1949135 (shell: /usr/bin/bash)
+Initial output:
+{"path": "/tmp/kit/measure", "kind": "union", "sha256": "140c67c316f144e9cff345a81c415f87111a02b548d4b51aa586928da82c302e", "passed": 16, "total": 100, "first": [[7, 7, 0, "8\n"], [8, 13, 0, "16\n"]], "failed_indices": [7, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 75, 77, 78, 79, 80, 81, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 95, 96, 97, 98, 99]}
+{"path": "/tmp/result", "kind": "union", "sha256": "6491857e6389a6ea43341118548592267a573f2bfa531dd5e2a96bbb88782cd1", "passed": 100, "total": 100, "first": [], "failed_indices": []}
+SOURCE main.rt a13a95fb4e8999f23c6e90c2edc54a4a0236ad6d25829243f7da60bef8df26fa
+
+✅ Process 1949135 has finished execution

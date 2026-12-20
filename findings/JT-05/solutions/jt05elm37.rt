@@ -1,0 +1,18 @@
+fn main() {
+    let mut intervals = Vec::new();
+    for arg in std::env::args().skip(1) {
+        let (a, b) = arg.split_once(':').unwrap();
+        intervals.push((a.parse::<u64>().unwrap(), b.parse::<u64>().unwrap()));
+    }
+    intervals.sort_unstable();
+    let mut covered = 0u64;
+    let mut last = 0u64;
+    for (a, b) in intervals {
+        if b > last {
+            let start = if a > last { a } else { last };
+            covered += b - start;
+            last = b;
+        }
+    }
+    println!("{}", covered);
+}

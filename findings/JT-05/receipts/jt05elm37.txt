@@ -1,0 +1,13 @@
+Process started with PID 1935624 (shell: /usr/bin/bash)
+Initial output:
+jt05elm37
+empty
+
+✅ Process 1935624 has finished execution
+Process started with PID 1950622 (shell: /usr/bin/bash)
+Initial output:
+/tmp/kit/measure missing
+{"path": "/tmp/result", "kind": "union", "sha256": "975c3e2e2f37a51a8bed6892089e9e760c2eb2a0d95631c2d2f51879ac111e43", "passed": 100, "total": 100, "first": [], "failed_indices": []}
+SOURCE main.rt 6b71ef97e207c1ed0c865899fc7354a08253f2b3c03dcf826417983d33753dea
+
+✅ Process 1950622 has finished execution

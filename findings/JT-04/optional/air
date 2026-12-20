@@ -1,0 +1,9 @@
+#!/usr/bin/python3
+import sys
+off = set()
+for span in sys.argv[1:]:
+    first, last = map(int, span.split(":"))
+    if not 0 <= first <= last < 1440:
+        sys.exit("Expected 0 <= start <= end <= 1439")
+    off.update(range(first, last + 1))
+print(1440 - len(off))

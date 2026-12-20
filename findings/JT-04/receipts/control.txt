@@ -1,0 +1,19 @@
+Process started with PID 1683605 (shell: /usr/bin/bash)
+Initial output:
+bytes 254 sha256 dba9788f048759f61fa9f750bb47c7c0cd114fc4ba550e597aab9d9056c49bdd
+0 1355 0 1355
+1 1269 0 1269
+score 46 46
+#!/bin/sh
+exec awk 'BEGIN {
+    remaining = 1440
+    for (i = 1; i < ARGC; i++) {
+        split(ARGV[i], bounds, ":")
+        for (m = bounds[1]+0; m <= bounds[2]+0; m++)
+            if (!down[m]++) remaining--
+    }
+    print remaining
+    exit
+}' "$@"
+
+✅ Process 1683605 has finished execution

@@ -1,0 +1,5 @@
+Process started with PID 1748111 (shell: /usr/bin/bash)
+Initial output:
+/tmp/measure d5b744620789c9df735270b42d9088da71db8c2cf517c41e63327da3e5698036
+/tmp/main.rt 326166f568e9c76271c8cfc92730e5d0f4907ecb9cf4bc114d905b57fec1c2b9
+score 74 74

@@ -1,0 +1,10 @@
+Process started with PID 2010568 (shell: /usr/bin/bash)
+Initial output:
+{"path": "/tmp/kit/measure", "kind": "union", "sha256": "6469902ead874c2fffdd10e8e12d64aba68c963a0c49f5996313c4151b1f24ed", "passed": 100, "total": 100, "first": [], "failed_indices": []}
+{"path": "/tmp/result", "kind": "peak", "sha256": "3ad4d5fc2106d9a4eb97f2c019c4809867f468c6aa3a9bcf5d5503a13362a413", "passed": 100, "total": 100, "first": [], "failed_indices": []}
+SOURCE main.rt 8140850bbec94689bae8abfe50ad0d34dbd127017b9b8860ab318e4773b7e8bd
+3ad4d5fc2106d9a4eb97f2c019c4809867f468c6aa3a9bcf5d5503a13362a413  /tmp/kit/peak
+3ad4d5fc2106d9a4eb97f2c019c4809867f468c6aa3a9bcf5d5503a13362a413  /tmp/result
+source-identical
+
+✅ Process 2010568 has finished execution

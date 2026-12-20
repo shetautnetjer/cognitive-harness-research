@@ -1,0 +1,9 @@
+Process started with PID 1786318 (shell: /usr/bin/bash)
+Initial output:
+Sandbox 'local:jt04coral621' is being deleted.
+Sandbox 'local:jt04delta621' is being deleted.
+Sandbox 'local:jt04net621' is being deleted.
+Sandbox 'local:jt04blank621' is being deleted.
+no-jt04-instances
+
+✅ Process 1786318 has finished execution

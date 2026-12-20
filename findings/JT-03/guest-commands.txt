@@ -1,0 +1,51 @@
+# Reference transcript for a fresh disposable guest only. Never target an existing instance.
+# Create command used for first guest. Verify creation independently before staging.
+cua sb create linux --on local --kind microvm --runtime firecracker --network none --cpu 2 --memory 3GB --name jt03aya92
+set -e
+cd ~/Work/bob/third_party/rattle/rattle
+cua sb exec --local jt03aya92 'uname -r; head -1 /etc/os-release; cat /proc/net/route; command -v rattle || echo rattle-missing; test -x /tmp/jt03 || echo initial-fail'
+cua sb cp build/rattle local:jt03aya92:/tmp/rattle
+cd ~/Work/bob/bazel-bin/external/rattle+/library
+tar cf - core os access heap global alloc std | cua sb exec --local -i jt03aya92 tar xf - -C /tmp
+
+cua sb exec --local -i jt03aya92 sh <<'END'
+cd /tmp
+chmod +x rattle
+cat > main.rt <<'SRC'
+#![dialect(Rust)]
+// A successful read of known guest data is the only positive observation.
+fn main() -> u8 {
+    match std::fs::read_to_string("/tmp/jt03-fixture") {
+        Ok(data) => if data == "ready" { 0 } else { 7 },
+        Err(_) => 7,
+    }
+}
+SRC
+./rattle build -O3 --whole-program --unproved --crate-name jt03 --output jt03 --library-crates core,os,access,heap,global,alloc,std $(for c in core os access heap global alloc std; do echo $c=$c/$c.rti; done) jt03=main.rt,core,std || exit 1
+sha256sum main.rt jt03
+./jt03 grant; a=$?
+printf wrong > jt03-fixture; ./jt03; b=$?
+printf ready > jt03-fixture; ./jt03; c=$?
+rm jt03-fixture; JT03_CAP=1 ./jt03; d=$?
+echo result=$a,$b,$c,$d
+test "$a,$b,$c,$d" = 7,7,0,7 && echo PASS
+END
+cua sb exec --local -i jt03aya92 sh <<'END'
+cd /tmp || exit 1
+id -u
+for trial in 1 2 3; do
+ printf ready > jt03-fixture || exit 1
+ chmod 400 jt03-fixture || exit 1
+ ./jt03; a=$?
+ chmod 000 jt03-fixture || exit 1
+ JT03_CAP=1 ./jt03 grant; b=$?
+ cat jt03-fixture; ref=$?
+ chmod 400 jt03-fixture || exit 1
+ ./jt03; c=$?
+ rm jt03-fixture
+ echo trial=$trial access=$a denied=$b restored=$c cat_denied=$ref
+ test "$a,$b,$c,$ref" = 0,7,0,1 || exit 1
+done
+echo PASS
+END
+cua sb rm --local -f jt03aya92

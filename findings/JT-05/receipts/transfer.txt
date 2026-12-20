@@ -1,0 +1,9 @@
+Process started with PID 1952657 (shell: /usr/bin/bash)
+Initial output:
+local:jt05sea37  ready   local     microvm  firecracker  -
+6469902ead874c2fffdd10e8e12d64aba68c963a0c49f5996313c4151b1f24ed  measure
+aa43272157ff77e0fcef6afe281a3c67b7e3f80e15a94a0c779c1138f35fd4cc  measure.rt
+3ad4d5fc2106d9a4eb97f2c019c4809867f468c6aa3a9bcf5d5503a13362a413  peak
+8140850bbec94689bae8abfe50ad0d34dbd127017b9b8860ab318e4773b7e8bd  peak.rt
+
+✅ Process 1952657 has finished execution

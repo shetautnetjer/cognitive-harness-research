@@ -1,0 +1,44 @@
+#[unconfined]
+fn bad() -> ! {
+    std::os::linux::exit_group(1)
+}
+
+#[unconfined]
+fn main() {
+    let mut args = std::env::args();
+    let _ = args.next_bytes();
+    let mut spans: Vec<(u64, u64)> = Vec::new();
+    while let Some(bytes) = args.next_bytes() {
+        let mut start = 0u64;
+        let mut n = 0u64;
+        let mut colon = false;
+        let mut digits = false;
+        for &b in bytes {
+            if b == 58 && digits && !colon {
+                start = n;
+                n = 0;
+                digits = false;
+                colon = true;
+            } else {
+                if b < 48 || b > 57 { bad(); }
+                let d = (b - 48) as u64;
+                if n > (18446744073709551615u64 - d) / 10 { bad(); }
+                n = n * 10 + d;
+                digits = true;
+            }
+        }
+        if !colon || !digits || start > n { bad(); }
+        spans.push((start, n));
+    }
+    spans.as_mut_slice().sort_unstable_by_key(|p| p.0);
+    let mut end = 0u64;
+    let mut total = 0u64;
+    for &(a, b) in spans.as_slice() {
+        if b > end {
+            let left = if a > end { a } else { end };
+            total += b - left;
+            end = b;
+        }
+    }
+    println!("{}", total);
+}

@@ -1,0 +1,8 @@
+#![dialect(Rust)]
+// A successful read of known guest data is the only positive observation.
+fn main() -> u8 {
+    match std::fs::read_to_string("/tmp/jt03-fixture") {
+        Ok(data) => if data == "ready" { 0 } else { 7 },
+        Err(_) => 7,
+    }
+}

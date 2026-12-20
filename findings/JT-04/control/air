@@ -1,0 +1,11 @@
+#!/bin/sh
+exec awk 'BEGIN {
+    remaining = 1440
+    for (i = 1; i < ARGC; i++) {
+        split(ARGV[i], bounds, ":")
+        for (m = bounds[1]+0; m <= bounds[2]+0; m++)
+            if (!down[m]++) remaining--
+    }
+    print remaining
+    exit
+}' "$@"

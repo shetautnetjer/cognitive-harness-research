@@ -1,0 +1,2 @@
+cd /tmp
+./rattle build --unproved --crate-name measure --output measure --library-crates core,os,access,global,heap,alloc,std core=library/core/src/lib.rt os=library/os/src/lib.rt,core access=library/access/src/lib.rt,core,os global=library/global/src/lib.rt,core heap=library/heap/src/lib.rt,core,access,os alloc=library/alloc/src/lib.rt,core,global std=library/std/src/lib.rt,core,access,alloc,global,heap,os measure=main.rt,core,std
