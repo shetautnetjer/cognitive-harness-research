@@ -54,3 +54,81 @@ No quantitative results from these sources are asserted here.
 ## December 17 extension — experience-conditioned cognitive dynamics
 
 [Experience-conditioned cognitive dynamics](cognitive-dynamics.md) develops the proposed external-state model into a conditional model of the effects of intellectual operations, with experience conditioning, causal identification, metareasoning and numeric/epistemic ablations. [Recursive development](rsi.md) separates improving an operator from improving the process that discovers it.
+
+## December 19 — Transferring mathematics into cognitive operations
+
+**Research proposal.** Begin with a recurring failure and describe the state, allowed actions, observations, objective and resource limit. Search for results with the same structure across disciplines. Record the source revision, exact theorem, assumptions, scope of any formalization, a counterexample to naive reuse and a test against a simple baseline. Keep a rejection when the assumptions fail.
+
+### First candidate — selecting experiences under a fixed budget
+
+[OpenAI math family 125](https://github.com/openai/math/blob/main/lean/docs/125.md) documents the scope of a metric k-median formalization. For a finite set X of prior episodes and a fixed count k, choose representatives S within X to minimize the sum over x in X of the smallest distance d(x,s) to any s in S. Equalize episode length for the first test. A count limit alone cannot enforce a token budget.
+
+- Start with a known symmetric metric and solve small instances by enumeration. Compare with random, recent and nearest-query examples plus a no-recall control. Evaluate held-out task success, missed rare cases, retrieval time and total tokens. Lower representation cost alone cannot establish transfer.
+- For [intrinsic-energy JEPA](https://arxiv.org/html/2602.12245v1), distinguish similarity from the effort to adapt a stored solution s to a target x. That effort runs from s to x. If the two directions cost 1 and 10, reversing the arguments changes the objective. Keep this a separate directed experiment. The symmetric approximation guarantee does not automatically apply.
+- For [NeDO](https://github.com/zhojyu/nedo), test whether previous corrections help on a numerical task with a defined residual. Compare a fixed update with a history-conditioned update under equal computation. Verify the final answer independently and include divergence cases. A dialogue discrepancy does not supply a gradient.
+
+### Further leads and limits
+
+Use the [manuscript catalogue](https://github.com/openai/math/blob/main/CONTENTS.md) as a discovery index. Verification varies by manuscript. These are possible analogies only.
+
+| Family | Candidate use | Check first |
+| --- | --- | --- |
+| 110, k-server | Move limited resources as requests arrive | Does a metric capture switching costs? |
+| 120, matching | Assign one worker per compatible task | Do duration or team constraints invalidate simple matching? |
+| 121, edit distance | Compare action sequences | Can equivalent parallel orders appear different? |
+| 124, scheduling | Schedule dependent unit jobs | Three identical processors exclude general heterogeneous workers. |
+| 131, graph switches | Sample alternative structures | Undirected degree preservation does not guarantee valid task DAGs. |
+| 139, sampling | Explore candidate numerical states | Verify curvature assumptions before using the bound. |
+| 140, regression | Study memory and sample tradeoffs | Check the one-pass noiseless Gaussian model. |
+
+Follow the [experimental protocol](evaluation.md) for attribution. Require a separate [improver comparison](rsi.md) before crediting recursive improvement. No new operator, formal verification or benchmark result is claimed.
+
+## December 19 — Independent review: proposals and witnesses
+
+A separate ChatGPT Aya review proposed transferring the verification methods of mathematical proofs into the harness. Mufasa read the three pinned scope files and independently enumerated the finite counterexamples below. No Lean Comparator replay, new SDK test run or deployment has occurred.
+
+| Source family | Proposed operation | Independent check |
+| --- | --- | --- |
+| [125 — metric k-median](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/125.md) | Select representative experiences | Verify selection budget and exact coverage on small instances, then separately evaluate task benefit. |
+| [229 — tree reconstruction](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/229.md) | Track evidence dependence before combining reports | Check lineage and calibrated uncertainty under common-source, duplicate and independent observations. |
+| [089 — bounded-treewidth graph embeddings](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/089.md) | Compose proposed subgraphs | Check typed boundaries and global satisfiability of constraints with an independent witness. |
+
+The original Lean scope for 229 covers only supercritical reconstruction under the stated symmetric channel and tree assumptions. The 089 scope concerns weighted undirected shortest-path metrics. The 125 scope includes a finite rational metric approximation theorem with specified candidate facilities. None establishes agent performance or its counterpart under arbitrary directed, dependent or variable-cost conditions.
+
+### Three exact reference cases
+
+1. On integer positions 0 through 6 plus 30, absolute-distance costs for the eight candidate medians are 51,45,41,39,39,41,45,189. Optimal coverage selects 3 or 4, omitting the outlier at 30. Test rare high-consequence cases separately from average error.
+2. In the illustrative uniform three-state model, a single symmetric observation has likelihood proportions 8:1:1. Duplicating the same report leaves the posterior at 4/5. With genuinely conditionally independent matching reports it becomes 64/66 = 32/33. A provenance match alone does not establish complete redundancy or quantify partial dependence. In the absence of justified likelihoods, avoid multiplying arbitrary confidence scores.
+3. Three binary variables with constraints x=y, y=z and z≠x have no global satisfying assignment among eight possibilities. Each pair can have compatible uniform single-variable marginals. Even orienting the edges x→y, y→z and x→z creates a DAG with this contradiction. Check the full constraints separately from topological order. Return a counterexample or an unknown result if a checker cannot decide.
+
+### Implementation boundary
+
+An optional proposal may be produced by System 0/1/2, a learned policy or a deterministic algorithm. A qualified independent checker returns the precisely scoped property it tested, result (pass/fail/unknown), evidence or witness, assumptions, revision and cost. A valid witness for feasibility does not prove optimality or downstream utility. Reuse current SDK evaluators, Lean/Z3 or a small enumerator as appropriate. Do not require a solver on every conversational turn. Measure added checking cost, false rejection/acceptance and downstream gains against matched-budget controls, including cases where no checker applies. AEON records the evidence and Evolve independently compares outcomes. Retention remains a separate decision.
+
+Prioritize the three finite examples as regression fixtures alongside existing decision v1.1 references. Distinguish a source proof, a checked instance, a generalizable experimental improvement and an accepted production capability.
+
+## December 19 — Aya review, allocation and correction
+
+Aya proposed a finite-horizon decision oracle before further learned components. The pinned OpenAI Math documentation states the following scopes. This review read the documentation; it did not run Lean, inspect the entire underlying proofs, or establish that the mathematical guarantees transfer.
+
+- [Family 104](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/104.md) documents a randomized zero-threshold mean-payoff result and a finite example in which Truffet elimination returns a feasible but nonoptimal result. It motivates checking what an output establishes. Its long-run game guarantee is not a finite-horizon metareasoning guarantee.
+- [Family 111](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/111.md) states a one-sample matroid result under independent nonnegative values with irrevocable choices and an expected guarantee of 2^-310 of the offline optimum. No polynomial-time guarantee is asserted in the cited scope. Defer application until an actual workload matches the assumptions. An adversarial arrival order does not remove the value-independence assumption.
+- [Family 374](https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/docs/374.md) describes one-third stability for quadratic optimal transport maps under its stated uniform-source and compact-support conditions. Its bound does not certify a JEPA representation or a NeDO update. Use it as motivation for testing distribution shifts.
+- [NeDO](https://zhoujingyu.com/nedo.pdf) is a separate learned numerical optimization research lead. Test any transfer using explicit objectives and numerical baselines.
+
+### First proposed experiment — finite two-step decision oracle
+
+Freeze a known fixture set and separately held-out families. Compare immediate stopping, fixed computation, myopic one-step selection and two-step lookahead with the same ceiling and equivalent available information. Include XOR-style complementarity, where two observations jointly help even when neither alone pays. Compute the ground truth by exhaustive enumeration on small instances. Keep feasibility and authorization separate from expected utility and model confidence.
+
+Track a candidate's lower bound and alternatives' upper bounds, including admissible sequences within the remaining budget, relevant future computation costs and uncertainty. A provably optimal commitment needs valid comparable bounds; a valid tie is also optimal if ties are allowed. Otherwise compute more, act under a declared approximation policy, or abstain. Overlapping intervals alone do not determine which choice is best. Score regret, wrong commitments, calls, elapsed time and total cost. A checker verifies claims under its modeled assumptions, not the accuracy of estimated real-world probabilities.
+
+### Proposed numerical correction fixture
+
+For A = diag(1, 10^-6), b = (1,0), and x = (1,1), Ax-b = (0,10^-6). The Euclidean residual is 10^-6 while the solution x* = (1,0) is at distance 1. A small absolute residual alone is insufficient to bound solution error without conditioning information. Compare guarded learned updates with standard numerical methods, record feasibility, true error when an oracle is available, convergence, runtime and failed cases. Include ill-conditioned matrices, boundary-condition errors and shifted inputs. Use discrete checks for contradictory evidence rather than inventing gradients.
+
+### Recursive improvement comparison
+
+Compare original and revised improvers crossed with the same fresh targets and starting states. Freeze models, comparable tools, permissions and resource ceilings. Include the cost of producing the revised improver and report failed seeds and uncertainty. AEON records observations; Evolve uses protected evaluation. A task gain does not itself establish an improved improver. The earlier unequal-budget recurrent comparison is a reported limitation that requires rechecking against its primary run record. The Recurva authors report zero verified experience reads across 252 Harvey LAB runs with a populated library; this result alone does not establish whether Aya learns. See [Recurva §5.3](https://arxiv.org/html/2612.29132v1).
+
+All proposed operations, controls and interpretations remain research proposals. No new tests were executed and no promotion is implied.
+
