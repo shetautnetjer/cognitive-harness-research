@@ -1,0 +1,17 @@
+Starting local Bazel server (9.3.1) and connecting to it...
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:dispatch (5 packages loaded, 6 targets configured)
+Analyzing: target //:dispatch (5 packages loaded, 6 targets configured)
+
+INFO: Analyzed target //:dispatch (174 packages loaded, 8302 targets configured).
+[23 / 59] [Prepa] Running the bodies step of //:dispatch
+[55 / 59] Checking the theorem of //:dispatch; 0s linux-sandbox
+[56 / 59] Checking the verdict of //:dispatch; 0s linux-sandbox
+INFO: Found 1 target...
+Target //:dispatch up-to-date:
+  bazel-bin/dispatch
+INFO: Elapsed time: 5.021s, Critical Path: 2.45s
+INFO: 7 processes: 52 action cache hit, 2 internal, 5 linux-sandbox.
+INFO: Build completed successfully, 7 total actions

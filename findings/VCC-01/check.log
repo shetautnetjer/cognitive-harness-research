@@ -1,0 +1,14 @@
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:dispatch (0 packages loaded, 0 targets configured)
+Analyzing: target //:dispatch (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //:dispatch (0 packages loaded, 0 targets configured).
+[8 / 10] [Prepa] RattlePublish dispatch
+INFO: Found 1 target...
+Target //:dispatch up-to-date:
+  bazel-bin/dispatch
+INFO: Elapsed time: 1.860s, Critical Path: 1.74s
+INFO: 7 processes: 2 internal, 5 linux-sandbox.
+INFO: Build completed successfully, 7 total actions

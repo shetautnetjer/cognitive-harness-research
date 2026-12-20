@@ -1,0 +1,43 @@
+ghost { from native.Bool use eqb, leb, ltb };
+#[total]
+fn gate(g:u8,s:u8,b:u8,c:u8) -> bool
+    ensures { result ≡ (eqb g 1 && leb b 100 && ltb 0 c && leb c b) }
+{
+    (g == 1) & (b <= 100) & (c > 0) & (c <= b)
+}
+
+#[unconfined]
+fn main() {
+    if gate(1,1,5,5) { println!("1"); } else { println!("0"); }
+    if gate(1,0,5,5) { println!("1"); } else { println!("0"); }
+    if gate(0,1,5,5) { println!("1"); } else { println!("0"); }
+    if gate(1,1,0,1) { println!("1"); } else { println!("0"); }
+    if gate(1,1,5,0) { println!("1"); } else { println!("0"); }
+    if gate(1,1,101,2) { println!("1"); } else { println!("0"); }
+    if gate(1,1,100,100) { println!("1"); } else { println!("0"); }
+    if gate(1,1,99,100) { println!("1"); } else { println!("0"); }
+    if gate(2,1,5,3) { println!("1"); } else { println!("0"); }
+    if gate(1,255,5,3) { println!("1"); } else { println!("0"); }
+    if gate(1,1,255,255) { println!("1"); } else { println!("0"); }
+    if gate(1,1,1,1) { println!("1"); } else { println!("0"); }
+    if gate(1,0,14,13) { println!("1"); } else { println!("0"); }
+    if gate(1,1,46,45) { println!("1"); } else { println!("0"); }
+    if gate(1,1,99,99) { println!("1"); } else { println!("0"); }
+    if gate(1,1,13,13) { println!("1"); } else { println!("0"); }
+    if gate(1,1,80,79) { println!("1"); } else { println!("0"); }
+    if gate(1,0,18,18) { println!("1"); } else { println!("0"); }
+    if gate(1,1,68,67) { println!("1"); } else { println!("0"); }
+    if gate(1,1,62,61) { println!("1"); } else { println!("0"); }
+    if gate(1,1,82,83) { println!("1"); } else { println!("0"); }
+    if gate(1,1,39,40) { println!("1"); } else { println!("0"); }
+    if gate(1,0,75,75) { println!("1"); } else { println!("0"); }
+    if gate(1,1,14,13) { println!("1"); } else { println!("0"); }
+    if gate(1,1,43,43) { println!("1"); } else { println!("0"); }
+    if gate(1,1,81,82) { println!("1"); } else { println!("0"); }
+    if gate(1,1,79,80) { println!("1"); } else { println!("0"); }
+    if gate(1,0,92,93) { println!("1"); } else { println!("0"); }
+    if gate(1,1,64,64) { println!("1"); } else { println!("0"); }
+    if gate(1,1,38,39) { println!("1"); } else { println!("0"); }
+    if gate(1,1,50,50) { println!("1"); } else { println!("0"); }
+    if gate(1,1,72,73) { println!("1"); } else { println!("0"); }
+}

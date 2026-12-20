@@ -1,0 +1,24 @@
+Another command (pid=3225634) is running. Waiting for it to complete on the server (server_pid=3225638)...
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:dispatch (1 packages loaded, 0 targets configured)
+Analyzing: target //:dispatch (1 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //:dispatch (1 packages loaded, 4 targets configured).
+ERROR: HOME/research/VCC-01/BUILD.bazel:2:14: Checking the theorem of //:dispatch failed: (Exit 1): rattle failed: error executing RattleTheorem command (from _binary rule target //:dispatch) bazel-out/k8-fastbuild/bin/external/rattle+/rattle theorem --crate-name dispatch --output bazel-out/k8-fastbuild/bin/dispatch.theorem --threads 12 --logic-hashes ... (remaining 107 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+error: the function around this uses `std::fmt::printing::output::impl-Arguments::begin`, which may do any IO
+  --> src/main.rt:10:24
+   |
+10 |     if gate(1,1,5,5) { println!("1"); } else { println!("0"); }
+   |                        ^^^^^^^^^^^^^
+    mark the function `#[unconfined]`
+
+found 1 error
+Target //:dispatch failed to build
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 26.626s, Critical Path: 0.64s
+INFO: 4 processes: 3 action cache hit, 2 internal, 2 linux-sandbox.
+ERROR: Build did NOT complete successfully

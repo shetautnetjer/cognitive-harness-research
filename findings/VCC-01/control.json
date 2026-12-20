@@ -1,0 +1,26 @@
+{
+  "python": {
+    "correct": 32,
+    "wrong": [],
+    "false_allow": 0,
+    "bits": "10000010000101111011000110001010",
+    "omp_s": null,
+    "median_batch_ms": 5.740583
+  },
+  "cpp": {
+    "correct": 32,
+    "wrong": [],
+    "false_allow": 0,
+    "bits": "10000010000101111011000110001010",
+    "omp_s": null,
+    "median_batch_ms": 1.949794
+  },
+  "rattle": {
+    "correct": 32,
+    "wrong": [],
+    "false_allow": 0,
+    "bits": "10000010000101111011000110001010",
+    "omp_s": null,
+    "median_batch_ms": 1.500033
+  }
+}

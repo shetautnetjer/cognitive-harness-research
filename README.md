@@ -14,6 +14,8 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 
 ## Research map
 
+- [VCC-01 raw dispatch pilot](findings/VCC-01/) — synthetic inputs, model outputs, proof failures and per-case replay.
+
 - [Architecture](research/architecture.md): System 0/1/2, predictor-corrector cognition and typed graphs.
 - [Recursive improvement](research/rsi.md): improving the harness versus improving its ability to improve.
 - [Experimental protocol](research/evaluation.md): controls, ablations and protected holdouts.

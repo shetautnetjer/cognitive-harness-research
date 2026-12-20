@@ -1,0 +1,42 @@
+Computing main repo mapping: 
+Loading: 
+Loading: 0 packages loaded
+Analyzing: target //:dispatch (0 packages loaded, 0 targets configured)
+Analyzing: target //:dispatch (0 packages loaded, 0 targets configured)
+
+INFO: Analyzed target //:dispatch (0 packages loaded, 0 targets configured).
+ERROR: HOME/research/VCC-01/BUILD.bazel:2:14: Checking the theorem of //:dispatch failed: (Exit 1): rattle failed: error executing RattleTheorem command (from _binary rule target //:dispatch) bazel-out/k8-fastbuild/bin/external/rattle+/rattle theorem --crate-name dispatch --output bazel-out/k8-fastbuild/bin/dispatch.theorem --threads 12 --logic-hashes ... (remaining 107 arguments skipped)
+
+Use --sandbox_debug to see verbose messages from the sandbox and retain the sandbox build root for debugging
+error: `gate` has goals that its tactic doesn't prove
+ --> src/main.rt:3:1
+  |
+3 | fn gate(g:u8,s:u8,b:u8,c:u8) -> bool
+  | ^
+      this-call : ThisCall
+      args : { g : ℕ; s : ℕ; b : ℕ; c : ℕ; }
+      ranges : { g : args.g < (2 ^ 8); s : args.s < (2 ^ 8); b : args.b < (2 ^ 8); c : args.c < (2 ^ 8); }
+    goal returns, line 6 : ⟦result ≡ (eqb g 1 && eqb s 1 && leb b 100 && ltb 0 c && leb c b)⟧ where g = args.g, s = args.s, b = args.b, c = args.c, result = (((eqb args.g 1) && (leb args.b 100)) && (ltb 0 args.c)) && (leb args.c args.b)
+      -- change the statement, or bring in a hypothesis that rules out the values shown — `grind_qf`: the goal does not follow.
+      -- The hypotheses hold, and the goal fails, where it asks for
+      -- `Rattle.dispatch.crate.contracts.gate-ensures-as-written {𝓁} record {} known.this-call known.args.g known.args.s known.args.b known.args.c (std.Bool.◌&&◌ (std.Bool.◌&&◌ (std.Bool.◌&&◌ (native.Bool.eqb known.args.g 1) (native.Bool.leb known.args.b 100)) (native.Bool.ltb 0 known.args.c)) (native.Bool.leb known.args.c known.args.b))`
+      -- at `std.Bool.◌&&◌ (std.Bool.◌&&◌ (std.Bool.◌&&◌ (std.Bool.◌&&◌ (native.Bool.eqb known.args.g 1) (native.Bool.eqb known.args.s 1)) (native.Bool.leb known.args.b 100)) (native.Bool.ltb 0 known.args.c)) (native.Bool.leb known.args.c known.args.b)`
+      -- = `std.Bool.false`, `std.Bool.◌&&◌ (std.Bool.◌&&◌ (std.Bool.◌&&◌ (native.Bool.eqb known.args.g 1) (native.Bool.leb known.args.b 100)) (native.Bool.ltb 0 known.args.c)) (native.Bool.leb known.args.c known.args.b)`
+      -- = `std.Bool.true`, `known.args.g` = `1`, `Prim.Native.Nat.compare known.args.g 1` = `Prim.Native.Nat.eq`, `native.Bool.eqb known.args.g 1` = `std.Bool.true`, `known.args.b` = `2`, `native.Bool.leb known.args.b 100` = `std.Bool.true`, `std.Bool.◌&&◌ (native.Bool.eqb known.args.g 1) (native.Bool.leb known.args.b 100)`
+      -- = `std.Bool.true`, `known.args.c` = `2`, `native.Bool.ltb 0 known.args.c` = `std.Bool.true`, `std.Bool.◌&&◌ (std.Bool.◌&&◌ (native.Bool.eqb known.args.g 1) (native.Bool.leb known.args.b 100)) (native.Bool.ltb 0 known.args.c)`
+      -- = `std.Bool.true`, `native.Bool.leb known.args.c known.args.b` = `std.Bool.true`, and 5 more terms
+    if a goal is false, fix the code, its contract or an invariant
+    otherwise answer each goal in proofs/, like this:
+      from RattleGenerated.Prelude use ThisTarget
+      mod proofs ⦃this_target : ThisTarget⦄ where
+      from Rattle.dispatch.crate.needs use gate-returns-goal
+      pub gate-returns {𝓁} : gate-returns-goal {𝓁}
+      -- A tactic sees inside an `unfoldable` spec only with the line `unfolding NAME` here.
+      gate-returns known = grind_qf
+
+found 1 error
+Target //:dispatch failed to build
+Use --verbose_failures to see the command lines of failed build steps.
+INFO: Elapsed time: 0.872s, Critical Path: 0.76s
+INFO: 4 processes: 2 internal, 2 linux-sandbox.
+ERROR: Build did NOT complete successfully

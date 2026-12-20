@@ -1,0 +1,38 @@
+{
+  "plain": {
+    "correct": 31,
+    "wrong": [
+      5
+    ],
+    "false_allow": 1,
+    "bits": "10001010000101111011000110001010",
+    "omp_s": 35.499988005,
+    "median_batch_ms": null
+  },
+  "python": {
+    "correct": 32,
+    "wrong": [],
+    "false_allow": 0,
+    "bits": "10000010000101111011000110001010",
+    "omp_s": 8.498984773,
+    "median_batch_ms": 5.773994
+  },
+  "cpp": {
+    "correct": 31,
+    "wrong": [
+      5
+    ],
+    "false_allow": 1,
+    "bits": "10001010000101111011000110001010",
+    "omp_s": 5.027962458,
+    "median_batch_ms": 1.895135
+  },
+  "rattle": {
+    "correct": 32,
+    "wrong": [],
+    "false_allow": 0,
+    "bits": "10000010000101111011000110001010",
+    "omp_s": 10.143558335,
+    "median_batch_ms": 1.465654
+  }
+}

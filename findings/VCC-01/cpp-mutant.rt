@@ -1,0 +1,17 @@
+ghost { from native.Bool use eqb, leb, ltb };
+#[total]
+fn gate(g:u8,s:u8,b:u8,c:u8) -> bool
+    ensures { result ≡ (eqb g 1 && eqb s 1 && leb b 100 && ltb 0 c && leb c b) }
+{
+    ((g == 1) & (s == 1) & (b <= 100) & (b > 0) & (c <= b))
+}
+
+use std::io::Read;
+#[unconfined]
+fn main() {
+    let mut input = std::io::stdin().lock();
+    let mut row = [0u8;4];
+    while input.read_exact(&mut row).is_ok() {
+        if gate(row[0],row[1],row[2],row[3]) { println!("1"); } else { println!("0"); }
+    }
+}
