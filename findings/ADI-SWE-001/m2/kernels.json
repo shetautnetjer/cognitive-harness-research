@@ -1,0 +1,8 @@
+{
+  "cua": "cua 0.27.7",
+  "host_release_distinct": true,
+  "guest_releases": [
+    "6.1.155+",
+    "6.8.0-151-generic"
+  ]
+}

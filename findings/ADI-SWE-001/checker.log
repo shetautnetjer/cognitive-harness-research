@@ -1,0 +1,76 @@
+ok   folder missing
+ok   a report missing
+ok   a report without its commit line
+ok   a file not listed in SHA256SUMS
+ok   one wrong hash
+ok   repo state differing before and after
+ok   good folder passes
+ok   two folders match
+ok   no MANIFEST.tsv
+ok   MANIFEST.tsv with no rows
+ok   a row without a tab
+ok   a row pointing outside the folder
+ok   a pattern that is not a regular expression
+ok   no SHA256SUMS
+ok   a listed file is gone
+ok   a malformed SHA256SUMS line
+ok   a symlink in the folder
+ok   repos-after.txt missing
+ok   a folder for another increment passes
+ok   the number picks the folder
+ok   bad usage exits 2: ''
+ok   bad usage exits 2: '001 002'
+ok   bad usage exits 2: 'abc'
+ok   bad usage exits 2: '1'
+ok   bad usage exits 2: '--help'
+ok   default root is evidence/ under the repo
+ok   good folder passes without rg
+ok   missing commit line refused without rg
+ok   bad pattern refused without rg
+ok   a later part of the name is not the number
+ok   the same folder is found by its own number
+ok   a date part is not the number
+ok   a folder one level down is not found
+ok   a plain file with a matching name is not a folder
+ok   a symlink with a matching name is not a folder
+ok   a symlinked evidence root is followed
+ok   a relative root that starts with a dash
+ok   a folder manifest that asks for less than the pinned one
+ok   one report, no repo state and a one-row folder manifest
+ok   no pinned manifest under specs
+ok   two pinned manifests for one number
+ok   a manifest path that starts with a slash
+ok   a manifest path with .. in the middle
+ok   a manifest path that ends in ..
+ok   a manifest row with an empty path
+ok   a manifest row with an empty pattern
+ok   a - row asks only that the file exists
+ok   the last manifest row counts without a newline
+ok   a manifest row that names a symlink
+ok   a line behind a NUL byte is not a line
+ok   the same without rg
+ok   a pattern with a backslash letter is refused
+ok   the same without rg
+ok   a backslash before a dot is allowed
+ok   a hash in capital letters
+ok   a line in binary mode, with a star
+ok   a path that starts with ./
+ok   the last SHA256SUMS line counts without a newline
+ok   a SHA256SUMS line that names a symlink
+ok   a SHA256SUMS path that leaves the folder
+ok   a SHA256SUMS path that starts with a slash
+ok   a SHA256SUMS path of ./ alone
+ok   a file name with a backslash
+ok   a file name with a newline
+ok   an escaped SHA256SUMS line with no such file
+ok   MANIFEST.tsv with CRLF line endings
+ok   SHA256SUMS with CRLF line endings
+ok   a report with CRLF line endings
+ok   sort is not on PATH
+ok   a subfolder that cannot be read
+ok   a listed file that cannot be read
+ok   a report that cannot be read
+ok   an evidence root that cannot be read
+ok   an evidence root that can be entered but not listed
+ok   the good folder passes as that other user
+75 passed, 0 failed, 0 skipped

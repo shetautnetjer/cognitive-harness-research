@@ -1,0 +1,1 @@
+cua: unsupported: feature "background_input" unsupported: cua.env.v1.ComputerService: this cua-spacesd build has no desktop provider (Computer, Windows, Accessibility, Stream and Presence are unavailable) (FailedPrecondition)

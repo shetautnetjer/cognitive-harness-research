@@ -1,0 +1,12 @@
+R1	Where is Area declared?	lib.rs:11
+R2	Where is Tile declared?	lib.rs:15
+R3	Where is Disc declared?	lib.rs:19
+R4	Where are both concrete area methods?	lib.rs:24,30
+R5	Where is Tile::new defined?	lib.rs:36
+C1	Where is main defined?	main.cpp:3
+C2	Where is add_points implemented?	score.cpp:3
+C3	Where is the call to add_points?	main.cpp:5
+C4	Where is the local score variable declared?	main.cpp:4
+C5	Which files include score.h?	main.cpp:1,score.cpp:1
+R6	Calls to shapes inside macros including tests?	lib.rs:46,55 excluding declaration
+C6	Signature, declaration and definition?	int add_points(int score, int points) score.h:2 score.cpp:3

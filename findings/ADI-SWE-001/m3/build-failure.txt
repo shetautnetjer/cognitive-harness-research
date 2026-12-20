@@ -1,0 +1,2 @@
+error: no matching package named `iced-x86` found
+ModuleNotFoundError: No module named 'pydantic'

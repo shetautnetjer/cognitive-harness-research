@@ -1,0 +1,43 @@
+{
+  "verdict": "pass",
+  "languages": [
+    "rust"
+  ],
+  "new": [],
+  "fixed": [],
+  "already_failing": 0,
+  "timed_out": [],
+  "unjudged": [],
+  "steps": {
+    "base": {
+      "cargo check": {
+        "lang": "rust",
+        "ended": "ok",
+        "exit": 0,
+        "seconds": 0.1
+      },
+      "cargo test": {
+        "lang": "rust",
+        "ended": "ok",
+        "exit": 0,
+        "seconds": 0.1
+      }
+    },
+    "head": {
+      "cargo check": {
+        "lang": "rust",
+        "ended": "ok",
+        "exit": 0,
+        "seconds": 0.0
+      },
+      "cargo test": {
+        "lang": "rust",
+        "ended": "ok",
+        "exit": 0,
+        "seconds": 0.1
+      }
+    }
+  },
+  "offline": true,
+  "host_egress_applied": true
+}

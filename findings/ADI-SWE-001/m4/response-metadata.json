@@ -1,0 +1,154 @@
+{
+  "Area": [
+    [
+      {
+        "name_path": "Area",
+        "kind": "trait",
+        "relative_path": "src/lib.rs",
+        "line": 11,
+        "column": 11
+      }
+    ]
+  ],
+  "Tile": [
+    [
+      {
+        "name_path": "Tile",
+        "kind": "struct",
+        "relative_path": "src/lib.rs",
+        "line": 15,
+        "column": 12
+      }
+    ]
+  ],
+  "Disc": [
+    [
+      {
+        "name_path": "Disc",
+        "kind": "struct",
+        "relative_path": "src/lib.rs",
+        "line": 19,
+        "column": 12
+      }
+    ]
+  ],
+  "area": [
+    [
+      {
+        "name_path": "Area/area",
+        "kind": "method",
+        "relative_path": "src/lib.rs",
+        "line": 12,
+        "column": 8
+      },
+      {
+        "name_path": "Tile/area",
+        "kind": "method",
+        "relative_path": "src/lib.rs",
+        "line": 24,
+        "column": 8
+      },
+      {
+        "name_path": "Disc/area",
+        "kind": "method",
+        "relative_path": "src/lib.rs",
+        "line": 30,
+        "column": 8
+      }
+    ]
+  ],
+  "new": [
+    [
+      {
+        "name_path": "Tile/new",
+        "kind": "method",
+        "relative_path": "src/lib.rs",
+        "line": 36,
+        "column": 12
+      }
+    ]
+  ],
+  "shapes": [
+    [
+      {
+        "name_path": "shapes",
+        "kind": "function",
+        "relative_path": "src/lib.rs",
+        "line": 41,
+        "column": 8
+      }
+    ],
+    [
+      {
+        "symbol": {
+          "name_path": "shapes",
+          "kind": "function",
+          "relative_path": "src/lib.rs",
+          "line": 41,
+          "column": 8
+        },
+        "references": [
+          {
+            "relative_path": "src/lib.rs",
+            "line": 46,
+            "column": 14,
+            "by_name": true
+          },
+          {
+            "relative_path": "src/lib.rs",
+            "line": 55,
+            "column": 26,
+            "by_name": true
+          }
+        ]
+      }
+    ]
+  ],
+  "main": [
+    [
+      {
+        "name_path": "main",
+        "kind": "function",
+        "relative_path": "src/main.cpp",
+        "line": 3,
+        "column": 5
+      }
+    ]
+  ],
+  "add_points": [
+    [
+      {
+        "name_path": "add_points",
+        "kind": "function",
+        "relative_path": "src/score.cpp",
+        "line": 3,
+        "column": 5
+      }
+    ]
+  ],
+  "score": [],
+  "add_points_refs": [
+    {
+      "symbol": {
+        "name_path": "add_points",
+        "kind": "function",
+        "relative_path": "src/score.cpp",
+        "line": 3,
+        "column": 5
+      },
+      "references": [
+        {
+          "relative_path": "src/main.cpp",
+          "line": 5,
+          "column": 13
+        },
+        {
+          "relative_path": "src/score.h",
+          "line": 2,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "score.h": []
+}

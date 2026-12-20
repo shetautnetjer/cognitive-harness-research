@@ -1,0 +1,11 @@
+a443d22 001-T002 Pin manifest and observe five failing skeletons in Cua
+931f905 001-T003 Freeze ten owned fixture questions before Swan runs
+f84ceab 001-T004 Add two independently authored reviewer questions
+bf08e9d 001-T005 Record M1 local sandbox measurement and limitations
+14adc77 001-T006 Record M2 local sandbox measurement and limitations
+b2960f5 001-T007 Record M3 local sandbox measurement and limitations
+6d74eb0 001-T008 Record M4 local sandbox measurement and limitations
+47eaa1b 001-T009 Record M5 local sandbox measurement and limitations
+9fb0b08 001-T010 Seal 21 manifest rows, 40 files and identical target states
+0749e33 001-T011 Record independent readback, leave publication pending
+6faaa9c 001-T012 Record baseline findings and open follow-ups
