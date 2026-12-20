@@ -21,6 +21,7 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 - [Mathematical cognition](research/mathematical-cognition.md): cognitive residuals, predictor-corrector computation, compilation and heterogeneous scaling.
 - [Cognitive non-interference](research/non-interference.md): provider parity, intellectual freedom and evaluation integrity.
 - [Local experimental findings](findings/2026-12-16-local-experiments.md): measured results, negative findings and limitations.
+- [Retention, adaptive recursion and memory selection](findings/2026-12-20-retention-recursion-memory.md) — GEO-01, MOR-01 and MEM-01 results, controls and replication limits.
 - [System 0 mathematical experiments](research/system0-mathematics.md): proposed learned and native computational mechanisms.
 - [Literature convergence](research/literature-convergence.md): predictive representations, randomized exact computation, harness scaling and stronger RSI.
 - [Selective computation](research/selective-computation.md) — when to prepare work, revise a decision and commit an action under a fixed budget.
