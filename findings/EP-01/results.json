@@ -1,0 +1,334 @@
+{
+  "forward": [
+    {
+      "case": "first",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 1,
+        "observation": 1,
+        "hypothesis": 1,
+        "hypothesis_evidence": 1,
+        "coverage_unknown": 1
+      },
+      "positive_links": 1,
+      "db_source_pairs": 1,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 1,
+      "positive_origin_pairs": 1,
+      "contrary_origin_pairs": 0,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "repeat",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 1,
+        "observation": 1,
+        "hypothesis": 2,
+        "hypothesis_evidence": 2,
+        "coverage_unknown": 2
+      },
+      "positive_links": 2,
+      "db_source_pairs": 1,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 1,
+      "positive_origin_pairs": 1,
+      "contrary_origin_pairs": 0,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "copy",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 2,
+        "observation": 2,
+        "hypothesis": 3,
+        "hypothesis_evidence": 3,
+        "coverage_unknown": 3
+      },
+      "positive_links": 3,
+      "db_source_pairs": 1,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 1,
+      "positive_origin_pairs": 1,
+      "contrary_origin_pairs": 0,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "second origin",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 2,
+        "observation": 1,
+        "hypothesis": 4,
+        "hypothesis_evidence": 4,
+        "coverage_unknown": 4
+      },
+      "positive_links": 4,
+      "db_source_pairs": 1,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 2,
+      "positive_origin_pairs": 2,
+      "contrary_origin_pairs": 0,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 2
+    },
+    {
+      "case": "new detail same origin",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 2,
+        "observation": 2,
+        "hypothesis": 5,
+        "hypothesis_evidence": 5,
+        "coverage_unknown": 5
+      },
+      "positive_links": 5,
+      "db_source_pairs": 1,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 3,
+      "positive_origin_pairs": 2,
+      "contrary_origin_pairs": 0,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 2
+    },
+    {
+      "case": "contrary",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 2,
+        "observation": 3,
+        "hypothesis": 6,
+        "hypothesis_evidence": 6,
+        "coverage_unknown": 6
+      },
+      "positive_links": 5,
+      "db_source_pairs": 1,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 4,
+      "positive_origin_pairs": 2,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "other artifact",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 3,
+        "observation": 4,
+        "hypothesis": 7,
+        "hypothesis_evidence": 7,
+        "coverage_unknown": 7
+      },
+      "positive_links": 6,
+      "db_source_pairs": 2,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 5,
+      "positive_origin_pairs": 3,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 2
+    },
+    {
+      "case": "repeat contrary",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 3,
+        "observation": 4,
+        "hypothesis": 8,
+        "hypothesis_evidence": 8,
+        "coverage_unknown": 8
+      },
+      "positive_links": 6,
+      "db_source_pairs": 2,
+      "stored_green_sources": [
+        "lab1"
+      ],
+      "distinct_facts": 5,
+      "positive_origin_pairs": 3,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 2
+    }
+  ],
+  "reverse": [
+    {
+      "case": "repeat contrary",
+      "counts": {
+        "artifact": 1,
+        "tool_run": 1,
+        "observation": 1,
+        "hypothesis": 1,
+        "hypothesis_evidence": 1,
+        "coverage_unknown": 1
+      },
+      "positive_links": 0,
+      "db_source_pairs": 0,
+      "stored_green_sources": [],
+      "distinct_facts": 1,
+      "positive_origin_pairs": 0,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 0
+    },
+    {
+      "case": "other artifact",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 2,
+        "observation": 2,
+        "hypothesis": 2,
+        "hypothesis_evidence": 2,
+        "coverage_unknown": 2
+      },
+      "positive_links": 1,
+      "db_source_pairs": 1,
+      "stored_green_sources": [],
+      "distinct_facts": 2,
+      "positive_origin_pairs": 1,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "contrary",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 2,
+        "observation": 2,
+        "hypothesis": 3,
+        "hypothesis_evidence": 3,
+        "coverage_unknown": 3
+      },
+      "positive_links": 1,
+      "db_source_pairs": 1,
+      "stored_green_sources": [],
+      "distinct_facts": 2,
+      "positive_origin_pairs": 1,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 0,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "new detail same origin",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 2,
+        "observation": 3,
+        "hypothesis": 4,
+        "hypothesis_evidence": 4,
+        "coverage_unknown": 4
+      },
+      "positive_links": 2,
+      "db_source_pairs": 2,
+      "stored_green_sources": [],
+      "distinct_facts": 3,
+      "positive_origin_pairs": 2,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 1
+    },
+    {
+      "case": "second origin",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 2,
+        "observation": 4,
+        "hypothesis": 5,
+        "hypothesis_evidence": 5,
+        "coverage_unknown": 5
+      },
+      "positive_links": 3,
+      "db_source_pairs": 3,
+      "stored_green_sources": [
+        "lab2"
+      ],
+      "distinct_facts": 4,
+      "positive_origin_pairs": 3,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 2
+    },
+    {
+      "case": "copy",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 3,
+        "observation": 5,
+        "hypothesis": 6,
+        "hypothesis_evidence": 6,
+        "coverage_unknown": 6
+      },
+      "positive_links": 4,
+      "db_source_pairs": 3,
+      "stored_green_sources": [
+        "lab2"
+      ],
+      "distinct_facts": 5,
+      "positive_origin_pairs": 3,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 2
+    },
+    {
+      "case": "repeat",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 3,
+        "observation": 4,
+        "hypothesis": 7,
+        "hypothesis_evidence": 7,
+        "coverage_unknown": 7
+      },
+      "positive_links": 5,
+      "db_source_pairs": 3,
+      "stored_green_sources": [
+        "lab2"
+      ],
+      "distinct_facts": 5,
+      "positive_origin_pairs": 3,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 2
+    },
+    {
+      "case": "first",
+      "counts": {
+        "artifact": 2,
+        "tool_run": 3,
+        "observation": 4,
+        "hypothesis": 8,
+        "hypothesis_evidence": 8,
+        "coverage_unknown": 8
+      },
+      "positive_links": 6,
+      "db_source_pairs": 3,
+      "stored_green_sources": [
+        "lab2"
+      ],
+      "distinct_facts": 5,
+      "positive_origin_pairs": 3,
+      "contrary_origin_pairs": 1,
+      "conflict_pairs": 1,
+      "unopposed_pairs": 2
+    }
+  ]
+}

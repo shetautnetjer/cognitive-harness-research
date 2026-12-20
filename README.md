@@ -14,6 +14,8 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 
 ## Research map
 
+- [EP-01 evidence provenance](findings/EP-01/) — replay, contradictions and source attribution across 24 import orders.
+
 - [ADI-SWE Experiment 001](findings/ADI-SWE-001/) — five baseline measurements, partial results and offline receipt checks.
 
 - [GEO-01 retention](findings/GEO-01/), [MOR-01 adaptive stopping](findings/MOR-01/) and [MEM-01 public subset](findings/MEM-01/) — run `python3 -B findings/audit-pilots.py` for offline checks.

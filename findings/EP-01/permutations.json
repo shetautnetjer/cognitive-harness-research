@@ -1,0 +1,386 @@
+[
+  {
+    "order": [
+      "first",
+      "copy",
+      "second origin",
+      "new detail same origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "first",
+      "copy",
+      "new detail same origin",
+      "second origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "first",
+      "second origin",
+      "copy",
+      "new detail same origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "first",
+      "second origin",
+      "new detail same origin",
+      "copy"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "first",
+      "new detail same origin",
+      "copy",
+      "second origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "first",
+      "new detail same origin",
+      "second origin",
+      "copy"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "copy",
+      "first",
+      "second origin",
+      "new detail same origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "copy",
+      "first",
+      "new detail same origin",
+      "second origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "copy",
+      "second origin",
+      "first",
+      "new detail same origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "copy",
+      "second origin",
+      "new detail same origin",
+      "first"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "copy",
+      "new detail same origin",
+      "first",
+      "second origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "copy",
+      "new detail same origin",
+      "second origin",
+      "first"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "second origin",
+      "first",
+      "copy",
+      "new detail same origin"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "second origin",
+      "first",
+      "new detail same origin",
+      "copy"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "second origin",
+      "copy",
+      "first",
+      "new detail same origin"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "second origin",
+      "copy",
+      "new detail same origin",
+      "first"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "second origin",
+      "new detail same origin",
+      "first",
+      "copy"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "second origin",
+      "new detail same origin",
+      "copy",
+      "first"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "new detail same origin",
+      "first",
+      "copy",
+      "second origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  },
+  {
+    "order": [
+      "new detail same origin",
+      "first",
+      "second origin",
+      "copy"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "new detail same origin",
+      "copy",
+      "first",
+      "second origin"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "new detail same origin",
+      "copy",
+      "second origin",
+      "first"
+    ],
+    "green": [
+      "lab1"
+    ],
+    "db_pairs": 1,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "new detail same origin",
+      "second origin",
+      "first",
+      "copy"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 3
+  },
+  {
+    "order": [
+      "new detail same origin",
+      "second origin",
+      "copy",
+      "first"
+    ],
+    "green": [
+      "lab2"
+    ],
+    "db_pairs": 2,
+    "links": 4,
+    "origins": 2,
+    "facts": 3,
+    "observations": 2
+  }
+]
