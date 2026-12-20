@@ -1,0 +1,157 @@
+{
+ "R": [
+  [
+   "S",
+   "Fit an adapter for rare dialects without losing standard English fluency."
+  ],
+  [
+   "A",
+   "Can you fix the setup?"
+  ],
+  [
+   "N",
+   "What is a low rank adapter?"
+  ],
+  [
+   "O",
+   "Move the bar on my Hyprland computer to the bottom."
+  ],
+  [
+   "J",
+   "Find out why Swan misses Kotlin usages that IntelliJ finds."
+  ],
+  [
+   "P",
+   "Put together a verified handover of the payments repository for its incoming lead."
+  ],
+  [
+   "P",
+   "New contributors cannot tell which design notes are binding. Set up a canonical decision trail."
+  ],
+  [
+   "S",
+   "Which inputs benefit from a specialist? Train a policy that switches only on those inputs."
+  ],
+  [
+   "A",
+   "Make the references better."
+  ],
+  [
+   "N",
+   "Change the label on the project handover button."
+  ],
+  [
+   "O",
+   "Change my desktop hotkey for launching the terminal on Omarchy Linux."
+  ],
+  [
+   "J",
+   "Check our call graph against RustRover's list of callers."
+  ],
+  [
+   "J",
+   "Score the new C++ symbol linking rule using CLion as ground truth."
+  ],
+  [
+   "P",
+   "Archive this completed engineering effort with evidence, pending risks and ownership."
+  ],
+  [
+   "S",
+   "Check whether restoring a tiny neural predictor after online updates reproduces its old behavior."
+  ],
+  [
+   "A",
+   "Change the layout."
+  ],
+  [
+   "N",
+   "Install the RustRover update."
+  ],
+  [
+   "O",
+   "Set the external monitor to portrait in my Hyprland config."
+  ],
+  [
+   "O",
+   "Reduce the gaps between tiled windows on my Arch desktop."
+  ],
+  [
+   "J",
+   "Our index and the IDE disagree on references. Use the IDE as the judge and isolate discrepancies."
+  ],
+  [
+   "P",
+   "Bootstrap a project home for a new Rust workspace."
+  ],
+  [
+   "S",
+   "The sorter gets worse on yesterday's items every time it learns a new category. Test a fix."
+  ],
+  [
+   "A",
+   "Sort out that thing we discussed."
+  ],
+  [
+   "N",
+   "Write a CSS grid for a dashboard."
+  ],
+  [
+   "N",
+   "Count the parameters in this network."
+  ],
+  [
+   "O",
+   "Make my Waybar clock show seconds."
+  ],
+  [
+   "J",
+   "Measure how many JavaScript definitions our analyzer gets wrong compared with WebStorm."
+  ],
+  [
+   "P",
+   "Several teams keep contradictory progress reports. Reconcile them with the current commit and assign responsibility."
+  ],
+  [
+   "S",
+   "Can we alter our retriever's weights so it understands hospital jargon and still handles everyday searches?"
+  ],
+  [
+   "A",
+   "Should we update it or leave it alone?"
+  ],
+  [
+   "A",
+   "Set it up for the next person."
+  ],
+  [
+   "N",
+   "Explain how a monitor refresh rate works."
+  ],
+  [
+   "O",
+   "Change the default font in my local Ghostty configuration."
+  ],
+  [
+   "J",
+   "Validate Spread-Wings navigation against the editor's MCP results."
+  ],
+  [
+   "P",
+   "Audit our contributor instructions and fix duplicated project status records."
+  ],
+  [
+   "S",
+   "Compare OFT and a frozen baseline for transfer to unfamiliar speakers."
+  ]
+ ],
+ "D": {
+  "S": "Reversible model specialization, weight adaptation, learning when to use an expert, or training replay and retention tests.",
+  "P": "Establish or repair authoritative project records, ownership, handoff or closeout. Excludes routine feature edits.",
+  "J": "Validate a code intelligence engine's references or navigation against a JetBrains IDE as an independent judge.",
+  "O": "Customize an Omarchy or Hyprland desktop, display, key bindings, Waybar or terminal settings.",
+  "N": "Clear request that needs none of these procedures, including simple explanations or routine work.",
+  "A": "Intent or target is too ambiguous to decide. Ask for clarification before selecting a skill."
+ },
+ "plan": "Synthetic single author, no tuning. MEM-01 frozen. J and O absent from training and Cognitum. Jev full, BGE top two + Jev, local accepts S/P if p>=0.65 else reuse Jev full (including N for novelty). N and A always available to Jev. Primary correct skill or abstention (N,A pooled); secondary distinguish N vs A. Track false activations, known and unseen recall. Require zero false activations before considering deployment. Test Jev threshold 0.8 separately as diagnostic."
+}

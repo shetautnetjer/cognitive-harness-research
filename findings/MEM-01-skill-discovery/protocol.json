@@ -1,0 +1,106 @@
+{
+  "test": [
+    [
+      "S",
+      "Our invoice reader keeps missing tax codes. Can we specialize it without hurting receipt accuracy?"
+    ],
+    [
+      "P",
+      "Take over this abandoned repo and establish a reliable home for its plans and decisions."
+    ],
+    [
+      "N",
+      "Explain in one paragraph what OFT stands for in machine learning."
+    ],
+    [
+      "S",
+      "Replay yesterday's Boros training updates and check that undoing them restores the original scores."
+    ],
+    [
+      "N",
+      "The ownership column wraps on mobile. Fix the layout."
+    ],
+    [
+      "P",
+      "Prepare a project closeout with evidence, unresolved blockers and the next owner."
+    ],
+    [
+      "S",
+      "Teach the local encoder to tell two types of equipment apart while preserving earlier distinctions."
+    ],
+    [
+      "P",
+      "Our dashboard and machine-readable status disagree. Reconcile the project records against the checked-out revision."
+    ],
+    [
+      "N",
+      "Write a farewell note to a teammate taking over my shift."
+    ],
+    [
+      "S",
+      "Learn which support tickets should use the specialist instead of the general model."
+    ],
+    [
+      "P",
+      "Map ownership and repair our project home using AGENTS.md, PROJECT.md and DECISIONS.md."
+    ],
+    [
+      "N",
+      "Roll back the last CSS change and rerun the browser tests."
+    ],
+    [
+      "S",
+      "Try OFT to reshape weights and measure knowledge retention on unseen tasks."
+    ],
+    [
+      "N",
+      "Download a smaller embedding model and report its disk footprint."
+    ],
+    [
+      "P",
+      "The team split into two groups. Give each deliverable a clear maintainer and a canonical place to record progress."
+    ],
+    [
+      "S",
+      "Our chatbot learned legal terminology but forgot everyday language. Compare reversible ways to retrain it."
+    ],
+    [
+      "N",
+      "Add a date picker to the project setup form."
+    ],
+    [
+      "P",
+      "Get the checkout service ready for transfer to another team with verified links and outstanding decisions."
+    ],
+    [
+      "S",
+      "Fit a gate that decides whether an adapter helps before we spend compute running it."
+    ],
+    [
+      "P",
+      "Consolidate the duplicated roadmaps and identify which tracker future contributors should trust."
+    ],
+    [
+      "N",
+      "Summarize this model training log in three sentences."
+    ],
+    [
+      "S",
+      "A tiny ranker needs to improve from recent feedback. Test updates against a frozen copy and check regressions."
+    ],
+    [
+      "N",
+      "Correct a spelling mistake in STATUS.md."
+    ],
+    [
+      "P",
+      "Set up the record keeping for a brand new codebase so future engineers can trace decisions and releases."
+    ]
+  ],
+  "labels": {
+    "S": "situational-learning",
+    "P": "project-foundation",
+    "N": "none"
+  },
+  "plan": "Synthetic, single author. Freeze before scoring. BGE-M3 normalized embeddings + logistic C=10, seed 17, argmax. Primary exact route vs Assist matched only, secondary top suggestion fallback. Pilot target >=3 extra correct over auto and zero false activations on N. No deployment. Report all misses. Exclude earlier discovery probes."
+}
