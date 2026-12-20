@@ -1,0 +1,7 @@
+carry False 6 1121 73205 37.97
+carry True 2 264 18293 9.59
+reset False 6 1339 64171 40.98
+reset True 2 685 27823 18.14
+first False 2 552 18441 14.88
+first True 2 552 18441 14.88
+Receipts, unique threads and library transfers verified

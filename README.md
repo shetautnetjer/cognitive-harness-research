@@ -14,6 +14,8 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 
 ## Research map
 
+- [JT-06 capability inheritance](findings/JT-06/) and [JT-07 selective consultation](findings/JT-07/) — study protocols, synthetic trial records, scoring scripts and offline checks.
+
 - [VCC-01 raw dispatch pilot](findings/VCC-01/) — synthetic inputs, model outputs, proof failures and per-case replay.
 
 - [Architecture](research/architecture.md): System 0/1/2, predictor-corrector cognition and typed graphs.

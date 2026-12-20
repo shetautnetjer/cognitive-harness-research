@@ -1,0 +1,108 @@
+[
+  [
+    0,
+    "regress_cover",
+    {
+      "sha": "9bf5cff7290bb215fb04fc0d25ca3b1927ffc12b6895343cf29356dd26a70d92",
+      "passed": 29,
+      "total": 64,
+      "failed": [
+        1,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        20,
+        22,
+        25,
+        29,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        43,
+        45,
+        46,
+        47,
+        49,
+        50,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    }
+  ],
+  [
+    0,
+    "no_periods",
+    {
+      "error": "error: nothing named `periods` is in scope\n  --> /tmp/tmp7udns36w/main.rt:37:73\n   |\n37 | fn answer(spans: &[(u64,u64)]) -> u64 { 17u64 * cover(spans) + 113u64 * periods(spans) }\n   |                                                                         ^^^^^^^\n\nfound 1 error\n"
+    }
+  ],
+  [
+    1,
+    "regress_cover",
+    {
+      "sha": "736d981486c29e1a27511e6d53783a8e637761ae4da1aef9beb23142d83c6f75",
+      "passed": 29,
+      "total": 64,
+      "failed": [
+        1,
+        6,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        20,
+        22,
+        25,
+        29,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        43,
+        45,
+        46,
+        47,
+        49,
+        50,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    }
+  ],
+  [
+    1,
+    "no_periods",
+    {
+      "error": "error: nothing named `periods` is in scope\n  --> /tmp/tmpchwsomgo/main.rt:37:67\n   |\n37 | fn answer(spans: &[(u64,u64)]) -> u64 { 17u64*cover(spans)+113u64*periods(spans) }\n   |                                                                   ^^^^^^^\n\nfound 1 error\n"
+    }
+  ]
+]

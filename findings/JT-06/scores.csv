@@ -1,0 +1,15 @@
+run,model,effort,passed,tests,output_tokens,total_tokens,cached_input_tokens,seconds,trial_calls,consults
+0-0-carry,gpt-6.2-sol,low,64,64,130,9091,0,4.73,0,0
+0-0-reset,gpt-6.2-sol,low,64,64,118,9079,0,4.49,0,0
+0-1-carry,gpt-6.2-sol,low,64,64,172,9151,0,5.4,0,0
+0-1-reset,gpt-6.2-sol,low,64,64,186,9154,0,5.76,0,0
+0-2-carry,gpt-6.2-sol,low,64,64,111,9172,0,4.67,0,0
+0-2-first,gpt-6.2-sol,low,64,64,230,9221,0,7.14,0,0
+0-2-reset,gpt-6.2-sol,low,64,64,232,9212,0,6.58,0,0
+1-0-carry,gpt-6.1-terra,medium,64,64,231,18242,8876,7.57,1,0
+1-0-reset,gpt-6.1-terra,medium,64,64,132,9011,0,6.06,0,0
+1-1-carry,gpt-6.1-terra,medium,64,64,324,18428,17587,10.68,1,0
+1-1-reset,gpt-6.1-terra,medium,64,64,218,9104,0,6.53,0,0
+1-2-carry,gpt-6.1-terra,medium,64,64,153,9121,6400,4.92,0,0
+1-2-first,gpt-6.1-terra,medium,64,64,322,9220,0,7.74,0,0
+1-2-reset,gpt-6.1-terra,medium,64,64,453,18611,15295,11.56,1,0

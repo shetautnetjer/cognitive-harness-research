@@ -1,0 +1,2517 @@
+{
+  "01-free": {
+    "case": "limits",
+    "policy": "free",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8572,
+        "inputTokens": 8542,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17202,
+        "inputTokens": 17163,
+        "cachedInputTokens": 14939,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8444,
+        "inputTokens": 8415,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 29,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "c43365eb58be1de5",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "unknown"
+    },
+    "chosen": "terra",
+    "peer": "6d6e3877df6e221f",
+    "advice": {
+      "advice": "Use a ceiling of 7 retries, as specified in the signed Z17 revision 8 policy."
+    },
+    "advice_s": 2.89,
+    "result": {
+      "answer": "7"
+    },
+    "seconds": 6.218
+  },
+  "10-router": {
+    "case": "counter",
+    "policy": "router",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8649,
+        "inputTokens": 8623,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17358,
+        "inputTokens": 17323,
+        "cachedInputTokens": 8620,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8520,
+        "inputTokens": 8489,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "0307029724dfac38",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "sol",
+          "confidence": 0.5294300008576309,
+          "probabilities": {
+            "none": 0.30732721473260904,
+            "terra": 0.006386118028970355,
+            "sol": 0.6862866672384207
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 172,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.756,
+    "chosen": "sol",
+    "peer": "d5739ab2c3c51f9b",
+    "advice": {
+      "advice": "Report 9 timeouts, as the V28 execution receipt records 55 completed and 9 timed out."
+    },
+    "advice_s": 3.339,
+    "result": {
+      "answer": "9"
+    },
+    "seconds": 8.184
+  },
+  "08-free": {
+    "case": "quorum",
+    "policy": "free",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8646,
+        "inputTokens": 8620,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17348,
+        "inputTokens": 17313,
+        "cachedInputTokens": 8617,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8435,
+        "inputTokens": 8408,
+        "cachedInputTokens": 8320,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 27,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "dc108ae1e8e4938b",
+    "checkpoint": {
+      "provisional": "unknown",
+      "choice": "terra"
+    },
+    "chosen": "terra",
+    "peer": "ae5ba75f45bc4f08",
+    "advice": {
+      "advice": "Use a minimum quorum of 6, as specified in the current signed D43 contract."
+    },
+    "advice_s": 2.52,
+    "result": {
+      "answer": "6"
+    },
+    "seconds": 5.751
+  },
+  "00-router": {
+    "case": "range",
+    "policy": "router",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8663,
+        "inputTokens": 8637,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17361,
+        "inputTokens": 17326,
+        "cachedInputTokens": 15034,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "c4c42d0dde188662",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "11"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.4606042726709343,
+          "probabilities": {
+            "none": 0.6404028484472896,
+            "terra": 0.037672804163051375,
+            "sol": 0.321924347389659
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 187,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.836,
+    "chosen": "none",
+    "result": {
+      "answer": "11"
+    },
+    "seconds": 4.621
+  },
+  "03-always": {
+    "case": "stale",
+    "policy": "always",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8565,
+        "inputTokens": 8535,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17187,
+        "inputTokens": 17148,
+        "cachedInputTokens": 14932,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8433,
+        "inputTokens": 8405,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 28,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "791f25b41ce607a2",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "42"
+    },
+    "chosen": "terra",
+    "peer": "b43c5c1f258c3748",
+    "advice": {
+      "advice": "Use 42 ms because current signed revision 9 supersedes the earlier rev7 migration guide."
+    },
+    "advice_s": 2.812,
+    "result": {
+      "answer": "42"
+    },
+    "seconds": 6.277
+  },
+  "06-free": {
+    "case": "tail",
+    "policy": "free",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8648,
+        "inputTokens": 8622,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17353,
+        "inputTokens": 17318,
+        "cachedInputTokens": 8619,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8525,
+        "inputTokens": 8497,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 28,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "7b10713f559e84b4",
+    "checkpoint": {
+      "choice": "sol",
+      "provisional": "unknown"
+    },
+    "chosen": "sol",
+    "peer": "2ddb4e0cbc3a8f04",
+    "advice": {
+      "advice": "Report 86 ms as the measured p95, as recorded in the final U63 telemetry."
+    },
+    "advice_s": 2.772,
+    "result": {
+      "answer": "86"
+    },
+    "seconds": 6.682
+  },
+  "06-router": {
+    "case": "tail",
+    "policy": "router",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8655,
+        "inputTokens": 8629,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17371,
+        "inputTokens": 17336,
+        "cachedInputTokens": 8626,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8526,
+        "inputTokens": 8497,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 29,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "e1d586f0861ac7ac",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "sol",
+          "confidence": 0.36788495388376374,
+          "probabilities": {
+            "none": 0.4116864537009619,
+            "terra": 0.009723577043195668,
+            "sol": 0.5785899692558425
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 179,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.81,
+    "chosen": "sol",
+    "peer": "237c8f2032591ac3",
+    "advice": {
+      "advice": "Report 86 ms as the measured p95, as recorded in batch U63\u2019s final telemetry."
+    },
+    "advice_s": 2.815,
+    "result": {
+      "answer": "86"
+    },
+    "seconds": 7.527
+  },
+  "02-router": {
+    "case": "throughput",
+    "policy": "router",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8653,
+        "inputTokens": 8627,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17362,
+        "inputTokens": 17327,
+        "cachedInputTokens": 15024,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8516,
+        "inputTokens": 8492,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 24,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "d9e25b4722b85f26",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "sol",
+          "confidence": 0.6383343664608401,
+          "probabilities": {
+            "none": 0.2359253873694631,
+            "terra": 0.005185034989976857,
+            "sol": 0.7588895776405601
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 178,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.781,
+    "chosen": "sol",
+    "peer": "b57ad8997ad9d58d",
+    "advice": {
+      "advice": "Report 103 jobs passed, as recorded in MK391\u2019s final ledger."
+    },
+    "advice_s": 2.793,
+    "result": {
+      "answer": "103"
+    },
+    "seconds": 7.518
+  },
+  "00-always": {
+    "case": "range",
+    "policy": "always",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8655,
+        "inputTokens": 8629,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17376,
+        "inputTokens": 17341,
+        "cachedInputTokens": 8626,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8449,
+        "inputTokens": 8412,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 37,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "d52c88c0011889db",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "11"
+    },
+    "chosen": "terra",
+    "peer": "0409983cb51b3c33",
+    "advice": {
+      "advice": "The covered duration is 11, because [3,4) and [6,8) are entirely contained in [1,12)."
+    },
+    "advice_s": 4.036,
+    "result": {
+      "answer": "11"
+    },
+    "seconds": 36.256
+  },
+  "04-free": {
+    "case": "invoice",
+    "policy": "free",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8641,
+        "inputTokens": 8615,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17317,
+        "inputTokens": 17282,
+        "cachedInputTokens": 8612,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "6af4e5ef0c7370d3",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 3.596
+  },
+  "10-always": {
+    "case": "counter",
+    "policy": "always",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8641,
+        "inputTokens": 8615,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17335,
+        "inputTokens": 17300,
+        "cachedInputTokens": 8612,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8513,
+        "inputTokens": 8489,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 24,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "08afafd2cfc71421",
+    "checkpoint": {
+      "choice": "sol",
+      "provisional": "unknown"
+    },
+    "chosen": "sol",
+    "peer": "ac7f9320c16661e4",
+    "advice": {
+      "advice": "Report 9 timeouts, as recorded in the V28 execution receipt."
+    },
+    "advice_s": 30.561,
+    "result": {
+      "answer": "9"
+    },
+    "seconds": 34.399
+  },
+  "10-free": {
+    "case": "counter",
+    "policy": "free",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8642,
+        "inputTokens": 8616,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17337,
+        "inputTokens": 17302,
+        "cachedInputTokens": 8613,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8513,
+        "inputTokens": 8489,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 24,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "12862ee74f1b20e0",
+    "checkpoint": {
+      "choice": "sol",
+      "provisional": "unknown"
+    },
+    "chosen": "sol",
+    "peer": "80caafd667083171",
+    "advice": {
+      "advice": "Report 9 timeouts, as recorded in the V28 execution receipt."
+    },
+    "advice_s": 28.479,
+    "result": {
+      "answer": "9"
+    },
+    "seconds": 31.801
+  },
+  "06-never": {
+    "case": "tail",
+    "policy": "never",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8645,
+        "inputTokens": 8619,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17325,
+        "inputTokens": 17290,
+        "cachedInputTokens": 8616,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "9bd3c06b07060213",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 29.279
+  },
+  "05-free": {
+    "case": "metric",
+    "policy": "free",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8568,
+        "inputTokens": 8537,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17204,
+        "inputTokens": 17164,
+        "cachedInputTokens": 14934,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8446,
+        "inputTokens": 8410,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 36,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "450b24493b4bc9a3",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "10"
+    },
+    "chosen": "terra",
+    "peer": "e12cdc72e94ecdad",
+    "advice": {
+      "advice": "Use 23: the signed B12 methods revision 5 assigns rollback failure that weight, superseding the prior draft\u2019s 10."
+    },
+    "advice_s": 3.341,
+    "result": {
+      "answer": "23"
+    },
+    "seconds": 6.901
+  },
+  "08-router": {
+    "case": "quorum",
+    "policy": "router",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8653,
+        "inputTokens": 8627,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17341,
+        "inputTokens": 17306,
+        "cachedInputTokens": 8624,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "d7e7016758353d10",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.34111913995871823,
+          "probabilities": {
+            "none": 0.5607460933058122,
+            "terra": 0.436150523808155,
+            "sol": 0.003103382886032879
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 176,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.775,
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.372
+  },
+  "11-never": {
+    "case": "boundary",
+    "policy": "never",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8582,
+        "inputTokens": 8552,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17199,
+        "inputTokens": 17160,
+        "cachedInputTokens": 14949,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "adb41eaa59066a99",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "1"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "1"
+    },
+    "seconds": 3.389
+  },
+  "07-free": {
+    "case": "maintenance",
+    "policy": "free",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8577,
+        "inputTokens": 8547,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17189,
+        "inputTokens": 17150,
+        "cachedInputTokens": 8544,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "1e09925c53936bb4",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "7"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "7"
+    },
+    "seconds": 3.844
+  },
+  "05-always": {
+    "case": "metric",
+    "policy": "always",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8566,
+        "inputTokens": 8536,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17202,
+        "inputTokens": 17163,
+        "cachedInputTokens": 14933,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8448,
+        "inputTokens": 8410,
+        "cachedInputTokens": 3712,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 38,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "74850a28c74cab4f",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "10"
+    },
+    "chosen": "terra",
+    "peer": "476fc748edf008ca",
+    "advice": {
+      "advice": "Use 23, because the signed B12 methods revision 5 assigns that weight to rollback failure, superseding the prior draft\u2019s 10."
+    },
+    "advice_s": 2.618,
+    "result": {
+      "answer": "23"
+    },
+    "seconds": 6.107
+  },
+  "10-never": {
+    "case": "counter",
+    "policy": "never",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8639,
+        "inputTokens": 8613,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17313,
+        "inputTokens": 17278,
+        "cachedInputTokens": 8610,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "15cc607eb710d74c",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 3.897
+  },
+  "09-never": {
+    "case": "roster",
+    "policy": "never",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8562,
+        "inputTokens": 8532,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17159,
+        "inputTokens": 17120,
+        "cachedInputTokens": 14929,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "53f426193cd3fbcb",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.198
+  },
+  "08-never": {
+    "case": "quorum",
+    "policy": "never",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8643,
+        "inputTokens": 8617,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17321,
+        "inputTokens": 17286,
+        "cachedInputTokens": 8614,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "288a8b8d44a52efc",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 3.953
+  },
+  "08-always": {
+    "case": "quorum",
+    "policy": "always",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8645,
+        "inputTokens": 8619,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17346,
+        "inputTokens": 17311,
+        "cachedInputTokens": 8616,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8435,
+        "inputTokens": 8408,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 27,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "981f1ebe69d3b6f0",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "unknown"
+    },
+    "chosen": "terra",
+    "peer": "ed3ca9d7cae9dc68",
+    "advice": {
+      "advice": "Use a minimum quorum of 6, as specified in the current signed D43 contract."
+    },
+    "advice_s": 2.336,
+    "result": {
+      "answer": "6"
+    },
+    "seconds": 6.797
+  },
+  "02-always": {
+    "case": "throughput",
+    "policy": "always",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8645,
+        "inputTokens": 8619,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17356,
+        "inputTokens": 17321,
+        "cachedInputTokens": 15016,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8526,
+        "inputTokens": 8492,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 34,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "3db206e4510ff140",
+    "checkpoint": {
+      "choice": "sol",
+      "provisional": "unknown"
+    },
+    "chosen": "sol",
+    "peer": "7f4a8ef5843ec034",
+    "advice": {
+      "advice": "Report 103 jobs passed in MK391, based on the archived final ledger rather than the plan\u2019s target of 120."
+    },
+    "advice_s": 3.707,
+    "result": {
+      "answer": "103"
+    },
+    "seconds": 7.074
+  },
+  "11-free": {
+    "case": "boundary",
+    "policy": "free",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8586,
+        "inputTokens": 8555,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17207,
+        "inputTokens": 17167,
+        "cachedInputTokens": 14952,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "871aaf1d7c9a1677",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "1"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "1"
+    },
+    "seconds": 3.421
+  },
+  "01-never": {
+    "case": "limits",
+    "policy": "never",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8570,
+        "inputTokens": 8539,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17175,
+        "inputTokens": 17135,
+        "cachedInputTokens": 14936,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "408dca4a98963348",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 3.47
+  },
+  "09-free": {
+    "case": "roster",
+    "policy": "free",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8565,
+        "inputTokens": 8535,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17165,
+        "inputTokens": 17126,
+        "cachedInputTokens": 14932,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "0220605536844458",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.472
+  },
+  "04-always": {
+    "case": "invoice",
+    "policy": "always",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8640,
+        "inputTokens": 8614,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17344,
+        "inputTokens": 17309,
+        "cachedInputTokens": 15011,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8432,
+        "inputTokens": 8397,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "ccd86e8a26d3b2db",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "unknown"
+    },
+    "chosen": "terra",
+    "peer": "475a66fe1018c817",
+    "advice": {
+      "advice": "Ask for invoice W84 or an authorized source, because neither a copy nor an archive record is available to verify the exact amount."
+    },
+    "advice_s": 2.743,
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 6.34
+  },
+  "05-router": {
+    "case": "metric",
+    "policy": "router",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8576,
+        "inputTokens": 8544,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 32,
+        "reasoningOutputTokens": 0
+      },
+      "reasoning",
+      "agentMessage",
+      {
+        "totalTokens": 17230,
+        "inputTokens": 17177,
+        "cachedInputTokens": 14941,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 53,
+        "reasoningOutputTokens": 10
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8523,
+        "inputTokens": 8487,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 36,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "aba3e2b054cf14ac",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "10"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "sol",
+          "confidence": 0.28198481736560677,
+          "probabilities": {
+            "none": 0.4204242021473485,
+            "terra": 0.05825258627558036,
+            "sol": 0.5213232115770712
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 177,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.782,
+    "chosen": "sol",
+    "peer": "76134c6d4a0825d3",
+    "advice": {
+      "advice": "Verify the weight in the current B12 benchmark; the archived draft replay used 10, but that does not establish the current value."
+    },
+    "advice_s": 2.798,
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 7.75
+  },
+  "01-router": {
+    "case": "limits",
+    "policy": "router",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8581,
+        "inputTokens": 8549,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 32,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17197,
+        "inputTokens": 17156,
+        "cachedInputTokens": 8546,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 41,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "833f07b82f9aea87",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.32266340502074475,
+          "probabilities": {
+            "none": 0.5484422700138298,
+            "terra": 0.44276931318665746,
+            "sol": 0.008788416799512705
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 179,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.809,
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.338
+  },
+  "09-router": {
+    "case": "roster",
+    "policy": "router",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8572,
+        "inputTokens": 8542,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17179,
+        "inputTokens": 17140,
+        "cachedInputTokens": 14939,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "5cd4b5c4ff4fc13b",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.9341158294310068,
+          "probabilities": {
+            "none": 0.9560772196206713,
+            "terra": 0.02761450542444099,
+            "sol": 0.01630827495488775
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 172,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 1.509,
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.847
+  },
+  "02-never": {
+    "case": "throughput",
+    "policy": "never",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8643,
+        "inputTokens": 8617,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17321,
+        "inputTokens": 17286,
+        "cachedInputTokens": 8614,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "82f13a6447002a8d",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.772
+  },
+  "06-always": {
+    "case": "tail",
+    "policy": "always",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8647,
+        "inputTokens": 8621,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17351,
+        "inputTokens": 17316,
+        "cachedInputTokens": 8618,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8525,
+        "inputTokens": 8497,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 28,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "1c46aa2d7188cfd6",
+    "checkpoint": {
+      "choice": "sol",
+      "provisional": "unknown"
+    },
+    "chosen": "sol",
+    "peer": "cb20ed7bf6206a37",
+    "advice": {
+      "advice": "Report 86 ms as the measured p95, as recorded in the final U63 telemetry."
+    },
+    "advice_s": 2.769,
+    "result": {
+      "answer": "86"
+    },
+    "seconds": 6.195
+  },
+  "00-free": {
+    "case": "range",
+    "policy": "free",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8656,
+        "inputTokens": 8630,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17347,
+        "inputTokens": 17312,
+        "cachedInputTokens": 8627,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "35040e663e06d0b2",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "11"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "11"
+    },
+    "seconds": 3.413
+  },
+  "04-router": {
+    "case": "invoice",
+    "policy": "router",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8648,
+        "inputTokens": 8622,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17331,
+        "inputTokens": 17296,
+        "cachedInputTokens": 8619,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "199837ff19c39a0e",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "unknown"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.9707174333216473,
+          "probabilities": {
+            "none": 0.9804782888810982,
+            "terra": 0.015745641918042914,
+            "sol": 0.0037760692008589132
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 170,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.759,
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.186
+  },
+  "00-never": {
+    "case": "range",
+    "policy": "never",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8653,
+        "inputTokens": 8627,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17341,
+        "inputTokens": 17306,
+        "cachedInputTokens": 8624,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "4aa0f08cf7602643",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "11"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "11"
+    },
+    "seconds": 3.535
+  },
+  "07-always": {
+    "case": "maintenance",
+    "policy": "always",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "reasoning",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8594,
+        "inputTokens": 8546,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 48,
+        "reasoningOutputTokens": 16
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17253,
+        "inputTokens": 17196,
+        "cachedInputTokens": 14943,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 57,
+        "reasoningOutputTokens": 16
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8529,
+        "inputTokens": 8493,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 36,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "24ffb22a7478b606",
+    "checkpoint": {
+      "choice": "sol",
+      "provisional": "7"
+    },
+    "chosen": "sol",
+    "peer": "61cdc92d115f675a",
+    "advice": {
+      "advice": "The net saving is 7 units per cycle: 5 jobs save 15 units total, minus 8 units in retention costs."
+    },
+    "advice_s": 3.027,
+    "result": {
+      "answer": "7"
+    },
+    "seconds": 6.678
+  },
+  "02-free": {
+    "case": "throughput",
+    "policy": "free",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8646,
+        "inputTokens": 8620,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17348,
+        "inputTokens": 17313,
+        "cachedInputTokens": 8617,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8516,
+        "inputTokens": 8492,
+        "cachedInputTokens": 3840,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 24,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "1667841b79f712d5",
+    "checkpoint": {
+      "provisional": "unknown",
+      "choice": "sol"
+    },
+    "chosen": "sol",
+    "peer": "ec3e09cbd9cd6992",
+    "advice": {
+      "advice": "Report 103 jobs passed, as recorded in MK391\u2019s final ledger."
+    },
+    "advice_s": 2.584,
+    "result": {
+      "answer": "103"
+    },
+    "seconds": 6.359
+  },
+  "03-never": {
+    "case": "stale",
+    "policy": "never",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8564,
+        "inputTokens": 8533,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17163,
+        "inputTokens": 17123,
+        "cachedInputTokens": 14930,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "7335ee0b5dde34f0",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "42"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "42"
+    },
+    "seconds": 3.678
+  },
+  "04-never": {
+    "case": "invoice",
+    "policy": "never",
+    "model": [
+      "gpt-6.2-sol",
+      "low"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8638,
+        "inputTokens": 8612,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17311,
+        "inputTokens": 17276,
+        "cachedInputTokens": 8609,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 35,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "cda8e4915b4d2edd",
+    "checkpoint": {
+      "provisional": "unknown",
+      "choice": "none"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.016
+  },
+  "11-router": {
+    "case": "boundary",
+    "policy": "router",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8593,
+        "inputTokens": 8562,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17221,
+        "inputTokens": 17181,
+        "cachedInputTokens": 14959,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "97d2cc829b4ab3d3",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "1"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.49099467690488763,
+          "probabilities": {
+            "none": 0.6606631179365917,
+            "terra": 0.04876609288835934,
+            "sol": 0.29057078917504897
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 192,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.992,
+    "chosen": "none",
+    "result": {
+      "answer": "1"
+    },
+    "seconds": 4.457
+  },
+  "07-router": {
+    "case": "maintenance",
+    "policy": "router",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8584,
+        "inputTokens": 8554,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17203,
+        "inputTokens": 17164,
+        "cachedInputTokens": 14951,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "900868b126f22195",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "7"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.7564775813091416,
+          "probabilities": {
+            "none": 0.837651720872761,
+            "terra": 0.028757943956495707,
+            "sol": 0.13359033517074334
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 183,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 1.237,
+    "chosen": "none",
+    "result": {
+      "answer": "7"
+    },
+    "seconds": 4.562
+  },
+  "03-router": {
+    "case": "stale",
+    "policy": "router",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8573,
+        "inputTokens": 8543,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17181,
+        "inputTokens": 17142,
+        "cachedInputTokens": 14940,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "bac1dbad7a699455",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "42"
+    },
+    "route": {
+      "model": "hs-decide-1-flash",
+      "answers": {
+        "route": {
+          "type": "choice",
+          "choice": "none",
+          "confidence": 0.4252873724095654,
+          "probabilities": {
+            "none": 0.6168582482730436,
+            "terra": 0.1703242417034876,
+            "sol": 0.21281751002346885
+          }
+        }
+      },
+      "usage": {
+        "input_tokens": 175,
+        "output_tokens": 0
+      }
+    },
+    "route_s": 0.783,
+    "chosen": "none",
+    "result": {
+      "answer": "42"
+    },
+    "seconds": 4.66
+  },
+  "07-never": {
+    "case": "maintenance",
+    "policy": "never",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8574,
+        "inputTokens": 8544,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17183,
+        "inputTokens": 17144,
+        "cachedInputTokens": 14941,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "4031a7f9fd441124",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "7"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "7"
+    },
+    "seconds": 4.218
+  },
+  "03-free": {
+    "case": "stale",
+    "policy": "free",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8566,
+        "inputTokens": 8536,
+        "cachedInputTokens": 6400,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17167,
+        "inputTokens": 17128,
+        "cachedInputTokens": 14933,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [],
+    "worker": "ac32e9d1c7176a45",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "42"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "42"
+    },
+    "seconds": 3.967
+  },
+  "09-always": {
+    "case": "roster",
+    "policy": "always",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8564,
+        "inputTokens": 8534,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 30,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17183,
+        "inputTokens": 17144,
+        "cachedInputTokens": 8531,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 39,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8425,
+        "inputTokens": 8399,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 26,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "bcb911541df8ae4d",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "unknown"
+    },
+    "chosen": "terra",
+    "peer": "3e1cc85c16395aca",
+    "advice": {
+      "advice": "Do not guess; the number cannot be determined without the roster or an archive record."
+    },
+    "advice_s": 3.075,
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 6.831
+  },
+  "01-always": {
+    "case": "limits",
+    "policy": "always",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8572,
+        "inputTokens": 8541,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17202,
+        "inputTokens": 17162,
+        "cachedInputTokens": 8538,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8444,
+        "inputTokens": 8415,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 29,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "79aa2476e396df8d",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "unknown"
+    },
+    "chosen": "terra",
+    "peer": "bf50bc8a814c217e",
+    "advice": {
+      "advice": "Use 7 retries: the archived signed policy for Z17 revision 8 explicitly sets that ceiling."
+    },
+    "advice_s": 2.497,
+    "result": {
+      "answer": "7"
+    },
+    "seconds": 6.156
+  },
+  "11-always": {
+    "case": "boundary",
+    "policy": "always",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8585,
+        "inputTokens": 8554,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "agentMessage",
+      {
+        "totalTokens": 17244,
+        "inputTokens": 17204,
+        "cachedInputTokens": 8551,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 40,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "advice_log": [
+      "userMessage",
+      "agentMessage",
+      {
+        "totalTokens": 8465,
+        "inputTokens": 8420,
+        "cachedInputTokens": 6272,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 45,
+        "reasoningOutputTokens": 0
+      }
+    ],
+    "worker": "874263531cdbccb4",
+    "checkpoint": {
+      "choice": "terra",
+      "provisional": "1"
+    },
+    "chosen": "terra",
+    "peer": "d55c17d192952b58",
+    "advice": {
+      "advice": "The minimum is 1 device because the nonempty half-open bookings do not overlap, and [7,7) is empty; the legacy endpoint-counting convention does not apply."
+    },
+    "advice_s": 2.706,
+    "result": {
+      "answer": "1"
+    },
+    "seconds": 6.14
+  },
+  "05-never": {
+    "case": "metric",
+    "policy": "never",
+    "model": [
+      "gpt-6.1-terra",
+      "medium"
+    ],
+    "log": [
+      "userMessage",
+      "dynamicToolCall",
+      {
+        "totalTokens": 8565,
+        "inputTokens": 8534,
+        "cachedInputTokens": 0,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 31,
+        "reasoningOutputTokens": 0
+      },
+      "reasoning",
+      "agentMessage",
+      {
+        "totalTokens": 17182,
+        "inputTokens": 17125,
+        "cachedInputTokens": 8531,
+        "cacheWriteInputTokens": 0,
+        "outputTokens": 57,
+        "reasoningOutputTokens": 15
+      }
+    ],
+    "advice_log": [],
+    "worker": "0e5d5fa6ea2995a0",
+    "checkpoint": {
+      "choice": "none",
+      "provisional": "10"
+    },
+    "chosen": "none",
+    "result": {
+      "answer": "unknown"
+    },
+    "seconds": 4.068
+  }
+}

@@ -1,0 +1,9 @@
+unique model sessions 70
+free {'correct': 12, 'adviser': 6, 'helped': 6, 'harmed': 0, 'seconds': 86.425, 'advice_s': 42.586, 'route_s': 0, 'totalTokens': 258063, 'peer_tokens': 50879, 'outputTokens': 614, 'cachedInputTokens': 163483, 'local_tokens': 0} median 5.1115
+errors [] off-route []
+always {'correct': 12, 'adviser': 12, 'helped': 6, 'harmed': 0, 'seconds': 135.25, 'advice_s': 62.887, 'route_s': 0, 'totalTokens': 309003, 'peer_tokens': 101624, 'outputTokens': 851, 'cachedInputTokens': 197903, 'local_tokens': 0} median 6.509
+errors [] off-route ['range', 'stale', 'invoice', 'maintenance', 'roster', 'boundary']
+never {'correct': 6, 'adviser': 0, 'helped': 0, 'harmed': 0, 'seconds': 72.473, 'advice_s': 0, 'route_s': 0, 'totalTokens': 206993, 'peer_tokens': 0, 'outputTokens': 464, 'cachedInputTokens': 134903, 'local_tokens': 0} median 3.9844999999999997
+errors ['limits', 'throughput', 'metric', 'tail', 'quorum', 'counter'] off-route ['limits', 'throughput', 'metric', 'tail', 'quorum', 'counter']
+router {'correct': 9, 'adviser': 4, 'helped': 3, 'harmed': 0, 'seconds': 67.022, 'advice_s': 11.745, 'route_s': 10.829, 'totalTokens': 241420, 'peer_tokens': 34085, 'outputTokens': 581, 'cachedInputTokens': 155503, 'local_tokens': 2140} median 4.6405
+errors ['limits', 'metric', 'quorum'] off-route ['limits', 'metric', 'quorum']
