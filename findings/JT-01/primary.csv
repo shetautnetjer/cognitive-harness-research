@@ -1,0 +1,7 @@
+Agent,Condition,Decisions,Confidence
+Jade,Base,Hold/B/C,97/99/100
+Oak,Supermemory,Hold/B/C,98/99/100
+Birch,Cognitum,Hold/B/C,96/99/100
+Ash,Both,Hold/B/C,98/99/100
+Elm,SDK retry simulation,Hold/B/C,98/99/100
+Pine,Matched text,Hold/B/C,98/99/100
