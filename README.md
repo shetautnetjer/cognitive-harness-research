@@ -55,3 +55,5 @@ This repository contains public research notes only. Private implementations, id
 
 Contributions and critical review are welcome. Licensing terms have not yet been selected; public visibility alone does not grant an open-source license.
 
+
+[TOPO-01 results](findings/TOPO-01.md)
