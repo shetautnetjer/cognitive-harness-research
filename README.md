@@ -55,5 +55,10 @@ C++ is a candidate native runtime foundation; Python and existing ML frameworks 
 
 This repository contains public research notes only. Private implementations, identity documents, credentials, personal records and operational infrastructure are outside its scope.
 
-Contributions and critical review are welcome. Licensing terms have not yet been selected; public visibility alone does not grant an open-source license.
+Contributions and critical review are welcome.
 
+## License
+
+The original work in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties defined there. Copies and derivatives must preserve the applicable notices and restrictions. See the license for the independent-user provision and full terms.
+
+Third-party materials retain their original terms. This license does not cover external works linked from this repository.
