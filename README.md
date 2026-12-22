@@ -14,6 +14,8 @@ Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Co
 
 ## Research map
 
+- [Mathematics, implementations and reproduction record](research/mathematics-index.md) — SDK, harness, Ptah, LANG, crystals, MATH-01 and the limits of each check.
+
 - [MEM-01 skill discovery](findings/MEM-01-skill-discovery/) and [MEM-02 unseen skills and abstention](findings/MEM-02/) — synthetic cases, local replay and provider score checks.
 
 - [Revisable memory](research/revisable-memory.md) — BSL-07 limits, BSL-08–12 proposals and controls for COG-01 and PLASTIC-01.
