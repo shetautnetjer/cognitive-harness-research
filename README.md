@@ -2,6 +2,8 @@
 
 An open research program investigating how fixed foundation models can become more capable through recurrent, heterogeneous cognitive runtimes.
 
+[COG-CODEX-02 · When should a coding agent take a second look?](findings/COG-CODEX-02.md) Five approaches tied across four two-file changes. A simple retry rule matched learned review with one fewer turn on replay.
+
 ## Central hypothesis
 
 A foundation model's weights need not change for the combined system to improve. Predictive faculties, adaptive decisions, native computation, memory, and independently evaluated developmental feedback may improve intellectual outcomes under matched resources.
