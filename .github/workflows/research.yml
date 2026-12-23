@@ -17,8 +17,13 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -I research/check_publication.py
+      - name: Check versioned website routes and visible content
+        run: node site/check_site.mjs
       - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 -I research/check_publication.py --live
+      - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        name: Verify live website against the full manifest
+        run: node site/check_site.mjs --live
 
   publication-clean-merge:
     name: publication-clean-merge
