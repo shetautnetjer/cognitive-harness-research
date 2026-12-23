@@ -1,7 +1,7 @@
 name: Research publication checks
 on:
   push:
-    branches: [main]
+    branches: [main, "review/**"]
   pull_request:
   workflow_dispatch:
   schedule:
