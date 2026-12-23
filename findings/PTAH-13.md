@@ -1,6 +1,6 @@
 # PTAH-13 — Revision-bound debugger evidence
 
-2026-12-23 UTC. Owner Aya; maintainer acceptance pending. Reproducible owned-fixture spike in [Ptah draft #3](https://github.com/shetautnetjer/ptah/pull/3), exact e056139b08045fd393e2e744bdbdf7d35a6271ce, stacked on PTAH-12 acffc64d003176496cdee5c0c11310cc2833bf76. No production code merge, live process attachment or arbitrary third-party binary inspection.
+2026-12-23 UTC. Owner Aya; maintainer acceptance pending. Reproducible owned-fixture spike in [Ptah draft #3](https://github.com/shetautnetjer/ptah/pull/3), initial e056139b08045fd393e2e744bdbdf7d35a6271ce, reviewed privacy follow-up 661958b9e9eb823adc59c5b7bc913a15f5e850b3, stacked on PTAH-12 acffc64d003176496cdee5c0c11310cc2833bf76. No production code merge, live process attachment or arbitrary third-party binary inspection.
 
 ## Experiment
 
@@ -18,7 +18,7 @@ An owned C++ unsigned saturating subtraction function was compiled with GCC 16.2
 | Two artifact revisions | 10/10 distinct receipts |
 | Compromised collector rewrites log and value, recomputes its hash | False acceptance reproduced; explicitly not solved |
 
-Three clean captures including final public runner replay preserved the counts. Debugger logs contain process-specific values; identical capture replay is stable, not new process identity. The exact final runner binary digests were 87791b46e3e847aace255993fb03c937d4a713f6231d8acd591e292491366234 and 255446cb7ec4414d37077742db24b90157ab54307a37c7fe2a8452e5b4aba3fd. Source/tool and capture context, binary/static hashes, function and args feed the PTAH-12 native binder. Freshness is relative to the trusted controlled builder revision; no independent authentication of a live process or an entire repository state. Zword infers semantics; a hash provides identity not truth. A forged self-consistent capture is a retained counterexample, not a security success. Actual installed tools, owned fixtures, isolated capture; raw logs and binaries kept private.
+Four clean captures including the public runner replay after independent review preserved the counts. Reviewer recommended refusing output directories inside Git worktrees; implemented guard and verified exit 2 without creating a capture directory, then reran successfully externally. Hosted CI verifies Ptah baseline and C++23 but not the installed third-party debugger tools. Debugger logs contain process-specific values; identical capture replay is stable, not new process identity. The exact final runner binary digests were 7615533e4e8e1d57f5c7db4d01d6ad36aa4992b227540dc034a02ff2c3d2d27a and 89814aa9787754779b40655e549050620eac384fcdb08fdcfd86ac9786eb5848. Source/tool and capture context, binary/static hashes, function and args feed the PTAH-12 native binder. Freshness is relative to the trusted controlled builder revision; no independent authentication of a live process or an entire repository state. Zword infers semantics; a hash provides identity not truth. A forged self-consistent capture is a retained counterexample, not a security success. Actual installed tools, owned fixtures, isolated capture; raw logs and binaries kept private.
 
 ## Next capability
 
