@@ -117,5 +117,12 @@
     "heading": "What have we learned across the cognitive development pilots?",
     "summary": "The reconciled archive summarizes 18 previously local pilots spanning weight retention, specialized decision models, active evidence acquisition, learned correction and early Tiny Aya contextual understanding.",
     "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/f81e046002d2516b09b346c3db0adf8895593a9f/findings/2026-12-22-cognitive-development-pilots.md"
+  },
+  {
+    "id": "COG-CODEX-02",
+    "path": "/research/cog-codex-02",
+    "heading": "When should a coding agent take a second look?",
+    "summary": "Five approaches each completed four two-file changes, preserving all 90 baseline checks across 20 sessions. Boros used six turns instead of eight. A simpler retry rule matched its score in five turns on replay.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/190b655d472560a2c5e1cfecdfb92f80ed64af70/findings/COG-CODEX-02.md"
   }
 ]
