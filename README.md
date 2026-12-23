@@ -88,6 +88,8 @@ An explicit marker identified the final record. A simple rule could use that sig
 
 ### Publication review
 
+The [website source and test](site/README.md) preserve the original constellation and link newly archived studies. PR CI checks visible study content, direct navigation and sitemap coverage without contacting production. Scheduled/manual checks also compare the live site to the manifest.
+
 GitHub Actions checks the register on pushes to main and pull requests. Tuesday and manual runs also compare the site, sitemap, canonical links and the five pilot summaries. A new directory under findings needs an explicit decision to publish or retain in the archive.
 
 For a local or Capy review, run `python3 -I research/check_publication.py --live` in a clean public checkout. Report failures for human review. No credentials or private session data are needed. This check does not publish, rerun experiments or certify scientific claims.
