@@ -36,6 +36,65 @@ assert.ok(robots.body.includes('Sitemap: '+origin+'/sitemap.xml'));
 const navigable=removeNonContent(home.body);
 assert.equal((navigable.match(/data-id="/g)||[]).length,14,'original constellation');
 assert.ok(navigable.includes('id="latest"'),'visible latest research section');
+const latestReports=[
+  {
+    "id": "QOC-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/d949d02cfc527133ae370b231c4dde1b1d7889e2/findings/QOC-01.md",
+    "copy": "Checked routing scored 10.8066 mean simulated net utility versus 10.3975 for the adaptive graph. The fitted table matched a simple conditional rule; no generative-model comparison."
+  },
+  {
+    "id": "TINY-AYA-11",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/c955753eb539147e4a60f50f0da11a7519a03f63/findings/TINY-AYA-11.md",
+    "copy": "Depth-one growth scored 2,271/2,592 versus 2,267 for a preallocated specialist bank and 2,173 for wider single-model replay. Growth preserved earlier B/C predictions on return; the preallocated bank showed zero net B/C change. Extra recursion was not justified. Synthetic views, not live perception."
+  },
+  {
+    "id": "TINY-AYA-12",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2f18768a59ba846d56c07651875d1cd47d171518/findings/TINY-AYA-12.md",
+    "copy": "Corrective feedback scored 1,070/1,440 correct versus outcome-only 1,001, but mean simulated net utility 0.525646 trailed the simple margin rule (0.583646). Extra oracle information and training prevent an equal-cost learning claim."
+  },
+  {
+    "id": "BSL-09",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/475ccafa2e925e94d10973e2b012f771c51f6b53/findings/BSL-09-ultra-adaptation.md",
+    "copy": "On a synthetic link task, both a routed adapter bank and exact support rule scored 72/72. Pooled continuation lost earlier A/B successes. The radial vision toy performed poorly; no general retention or SSL superiority."
+  },
+  {
+    "id": "BSL-09-SEARCH",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/475ccafa2e925e94d10973e2b012f771c51f6b53/findings/BSL-09-boros-search.md",
+    "copy": "On a fresh cost-first search split Boros found 12/12 feasible candidates versus 5/12 for simple hand ordering. All finalists scored 96/96 on the test; candidate discovery efficiency, not an accuracy gain."
+  },
+  {
+    "id": "EVOLVE-ULTRA-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/475ccafa2e925e94d10973e2b012f771c51f6b53/findings/EVOLVE-ULTRA-01.md",
+    "copy": "First held-out transfer fell from 23/28 frozen to 13/28 adapted. Later guarded adaptation scored 134/218 versus 120/218 frozen, retaining prior successes on that cohort. Fresh evaluation followed earlier exposure."
+  },
+  {
+    "id": "ULTRA-SEM-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/475ccafa2e925e94d10973e2b012f771c51f6b53/findings/ULTRA-SEM-01.md",
+    "copy": "Cosine plus supplied evidence eligibility scored 10/16 versus 6/16 for cosine. Authored exploratory cases; link scores do not establish factual truth."
+  },
+  {
+    "id": "ULTRA-SEM-BOROS-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/475ccafa2e925e94d10973e2b012f771c51f6b53/findings/ULTRA-SEM-BOROS-01.md",
+    "copy": "On 160 contextual questions, Boros, random and hand search each scored 134 with 26 avoidable deferrals. Exhaustive development choice scored 142 with 11 wrong; no unique learned-search win."
+  }
+];
+function validateRecent(body) {
+  const visible=removeNonContent(body);
+  const block=visible.split('<div id="recent-reports">')[1]?.split('</div></div>')[0];
+  assert.ok(block,'visible merged reports section');
+  assert.equal((block.match(/<a href=/g)||[]).length,latestReports.length,'exactly eight merged report links');
+  for (const report of latestReports) {
+    assert.ok(block.includes('<a href="'+report.url+'"><small>'+report.id+'</small><span>'+report.copy+'</span></a>'),report.id+' pinned evidence and visible scoped result');
+  }
+}
+validateRecent(home.body);
+assert.ok(navigable.includes('https://github.com/shetautnetjer/cognitive-sdk/tree/f46536614e3ca285a7c58807fb5163f95c7f38ee') && navigable.includes('unmerged experimental draft'),'Ptah draft revision and status');
+const archive=await get('/research/cognitive-development-pilots');
+validateRecent(archive.body);
+if(!live) {
+  assert.throws(()=>validateRecent(home.body.replace(latestReports[0].copy,'')));
+  assert.throws(()=>validateRecent(archive.body.replace(latestReports[7].url,'https://example.invalid/report')));
+}
 const expected=['/',...manifest.map(x=>x.path)].map(p=>origin+p).sort();
 const actual=[...sitemap.body.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]).sort();
 assert.deepEqual(actual,expected,'sitemap coverage and uniqueness');
