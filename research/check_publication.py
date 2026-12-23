@@ -2,7 +2,7 @@
 import re
 import sys
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from concurrent.futures import ThreadPoolExecutor
 
 root = Path(__file__).resolve().parents[1]
@@ -30,7 +30,7 @@ for folder in (root / "findings").iterdir():
 print("Research register checked")
 if "--live" in sys.argv:
     def fetch(path):
-        with urlopen(home + path, timeout=20) as response:
+        with urlopen(Request(home + path, headers={"User-Agent": "ShetautResearchCI/1.0 (+https://shetautnetjer.org)"}), timeout=20) as response:
             return response.read().decode()
     index = fetch("/")
     sitemap = fetch("/sitemap.xml")
