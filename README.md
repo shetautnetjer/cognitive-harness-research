@@ -94,6 +94,8 @@ For a local or Capy review, run `python3 -I research/check_publication.py --live
 
 ## Research map
 
+- [Cognitive development pilot archive](findings/2026-12-22-cognitive-development-pilots.md) — AL, BSL, B-SPEC, NeDO and Tiny Aya 01–05 checkpoint summaries; scope and negative results retained. These archived notes are not new website articles or independent replications.
+
 - [Mathematics, implementations and reproduction record](research/mathematics-index.md) — SDK, harness, Ptah, LANG, crystals, MATH-01 and the limits of each check.
 
 - [MEM-01 skill discovery](findings/MEM-01-skill-discovery/) and [MEM-02 unseen skills and abstention](findings/MEM-02/) — synthetic cases, local replay and provider score checks.
