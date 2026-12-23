@@ -1,0 +1,31 @@
+# BSL-09 follow-up — Boros-guided ULTRA-50g adaptation search
+Date: 2026-12-23 UTC. Isolated CPU synthetic hyperparameter study. No production promotion.
+
+## Objective
+Use actual local Boros as a surrogate to choose promising ULTRA adapter fine-tuning configurations, then independently verify retention and new-link outcomes. The prior BSL-09 study established that repeatedly changing one shared orthogonal adapter can erase earlier successes. This follow-up searches for an adaptation sweet spot, not just the highest accuracy at unlimited compute.
+
+## Protocol
+Actual local ULTRA-50g and previously qualified OFTv2-style wrapper from BSL-09. Freeze the base checkpoint and prior pooled A/B adapter. Candidate combinations: shared vs separate adapter, 5 learning rates (0.0003, 0.001, 0.003, 0.01, 0.03), 1/2/4/8/16/24 gradient updates, one or two trainable final linear transformations (448 or 896 trainable stored scalars), optional 0/50/75% replay and prior-parameter anchoring in shared mode. 600 configurations, 540 shared and 60 separate. Each update uses one graph of four withheld training queries. New C is the repeated-relation path family from BSL-09, A/B use distinct relation paths. Separate mode keeps the old pooled adapter, routes by observed support path rather than final target. No real project graphs or blind domain transfer.
+
+Use 24 identical initial candidate validations followed by 12 additional candidate trials per method. Actual Boros 11→16→2 Sequential network learns validation retention and new accuracy from candidate features; its native verify and checkpoint reload pass. Original acquisition estimates new benefit minus a hard-retention-inspired risk penalty, cost penalty and a small novelty score. Compare fixed-budget random and simple deterministic cost-first candidate ordering. A validation candidate is feasible when it loses no prior correct A/B decisions and learns at least one C link; selection ranks zero lost first, then C accuracy, then fewer gradient updates, fewer trainable adapter scalars, and shared rather than extra adapter when otherwise tied. Every proposed candidate is really trained and evaluated; Boros predicts, not verifies. Cache duplicate candidate runs across policies while charging each its same logical trial budget.
+
+After the first result, define a revised acquisition before starting a second seed split. Once a candidate reaches maximum validation accuracy with no loss, restrict the next proposals to cheaper candidates where available. Run anew with different initial search seed, disjoint training/validation/test graph seeds. Freeze each policy's winning config before accessing final test outcome; 16 C validation queries, 32 C final test, 64 prior A/B test queries. All these simulated graph motifs remain structurally repetitive; this is not a large-scale benchmark. Keep the exact support path solver as an independent baseline (it also solves this constructed task).
+
+## Results
+| Search | Feasible additional candidates /12 (first) | Feasible additional candidates /12 (fresh cost-first split) | Winner on fresh split | Correct final test |
+| --- | ---: | ---: | --- | ---: |
+| Boros | 12 | 12 | separate, LR .03, 1 update, 448 trainable | 96/96 |
+| Random | 0 | 1 | separate, LR .03, 2 updates, 896 trainable | 96/96 |
+| Simple hand cost ordering | 4 | 5 | separate, LR .01, 1 update, 448 trainable | 96/96 |
+| Common initial only | n/a | n/a | separate, LR .03, 2 updates, 896 trainable | 96/96 |
+
+First split Boros selected separate LR .03, 2 updates and 448 trainable scalars, tied the common initial candidate; hand search found one update at LR .01. Boros concentrated on longer runs and found feasible settings, not the cheapest. The revised acquisition found a one-update, one-layer separate adapter (.03), matching the simple ordering's accuracy, steps and trained capacity. No evidence of unique advantage over the simpler rule in final performance or minimal training cost. Both Boros methods concentrated validation trials in the feasible region. No evaluated shared-mode configuration both retained all old successes and learned a new link. Best shared preserved old behavior and gained zero new links.
+
+The one-update result is a useful local bracket for the next study, not a recommended global fine-tuning rate. It is an adaptation of a pretrained model on repeating toy motifs, and the bank retains earlier knowledge via untouched old weights; it does not show old knowledge retained inside a single updated adapter or a generally beneficial one-step learning rule. Actual checkpoint storage contains small raw arrays including unchanged inactive slots, not a measured 50% storage reduction.
+
+## Verification
+117 unique actual candidate trainings across the two seed splits (60+57). Native Boros fit verification and exact saved checkpoint reload passed, and the separate audit recomputed predicted scores for each chosen acquisition from saved Boros checkpoints, validated candidate budgets, lexicographic selection from pre-test records, and derived all graph truths from observed support relations. Recomputed 6,384 independent prediction rows and 6,387 actual Ptah replay receipts including stale/wrong/conflicting negative controls. All selected adapter checkpoints reloaded and reproduced test results. Source ULTRA checkpoint and BSL-09 artifacts preserved. No claim of independent human/agent review, formal truth or runtime performance gains.
+
+## Learned design lesson
+Boros is useful as a low-cost candidate acquisition predictor when many real trials are expensive, but it should not maximize predicted quality without explicit resource-aware refinement. Keep the exact acceptance gate and baseline, search for a feasible region first, then actively bracket the minimal cost within it. Archive rejected configurations, use separate adapters if retention fails. Future study should qualify on varied real source-linked graph snapshots with unfamiliar relation types, project/time holdout, uncertain links excluded from negative labels, and actual measured training costs; compare smarter simple heuristics and Bayesian optimization at equal total search cost. No autonomous promotion or production changes.
+
