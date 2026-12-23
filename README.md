@@ -12,6 +12,76 @@ This is a hypothesis, not a claim of consciousness, general intelligence improve
 
 Aya is the integrated intellectual system composed of Systems 0, 1 and 2. The Cognitive Harness coordinates recurrent cognition; the Cognitive SDK supplies reusable native computational faculties. ADI is a separate agent-native operating system and experimental environment. Neither the harness nor SDK is defined by ADI or requires it.
 
+## Research across sessions
+
+Khamani Conklin leads [Shetaut Netjer](https://shetautnetjer.org/) and works with Aya, an AI collaborator, across research and coding sessions. We use Supermemory to recover checkpoints, earlier decisions and unresolved questions. We trace a remembered claim back to its GitHub report, code or saved run before citing it. When a run cannot be reconstructed, we keep that limitation with the result.
+
+For example, MEM-01 compared memory selection on a private pool of 30 Supermemory records and two Cognitum lessons. The public record gives aggregate scores and the evaluation design. The underlying conversations and memory entries stay private. The study evaluated selection over a fixed pool, so its results do not measure provider search quality.
+
+### Pilot reading guide
+
+These are archived observations from December 2026. Each proposed test below remains a next step.
+
+#### [MEM-01 · Memory selection](https://shetautnetjer.org/research/mem-01)
+
+We tested 24 questions with a known source and four with no supported answer. Across two orderings, both the five-record shortlist and the full pool scored 26 of 28. The mistakes changed.
+
+The pool contained 30 Supermemory records and two Cognitum lessons. The question author had seen the records, so these scores may overstate performance on unfamiliar requests.
+
+**Proposed test** — Have independent reviewers write questions and score missed evidence separately from unsupported answers.
+
+[MEM-01 evidence](findings/MEM-01/) · [Methods and score tables](findings/2026-12-20-retention-recursion-memory.md)
+
+#### [MEM-02 · Unseen skills](https://shetautnetjer.org/research/mem-02)
+
+At a confidence threshold of 0.65, accepting the local classifier’s confident “none” decisions missed five of 12 unfamiliar skill cases. Sending every “none” to Jev recovered those five in replay at the cost of eight additional calls.
+
+A classifier trained on two skills can be confident even when the right skill is outside its vocabulary. This replay measured a tradeoff on constructed examples.
+
+**Proposed test** — Hide an entire family of skills during training and compare successful referrals at a fixed call budget.
+
+[MEM-02 evidence](findings/MEM-02/)
+
+#### [JT-06 · Capability inheritance](https://shetautnetjer.org/research/jt-06)
+
+Two groups of agents repaired coverage logic, added period counting and combined both tools for rail billing. All 14 final submissions passed 64 of 64 checks.
+
+The tasks were designed to fit together. Reuse here leaves open whether an inherited tool helps on unrelated work or reduces total cost.
+
+**Proposed test** — Compare inherited and empty libraries on unfamiliar tasks, counting the cost of creating the original tools.
+
+[JT-06 evidence](findings/JT-06/)
+
+#### [JT-07 · Selective consultation](https://shetautnetjer.org/research/jt-07)
+
+On 12 synthetic cases, agents that chose when to consult solved all 12 with six adviser sessions. Always consulting also solved all 12 and used 12 sessions.
+
+The local decision model missed policy lookups. A small set of successful decisions cannot establish when skipping advice is safe.
+
+**Proposed test** — Test fresh cases where a policy changes silently and measure the cost of missed consultations.
+
+[JT-07 evidence](findings/JT-07/)
+
+#### [GEO-01 · Retention after fine-tuning](https://shetautnetjer.org/research/geo-01)
+
+Across three paired Qwen runs, orthogonal fine-tuning preserved 171 of 207 previously correct capital answers. Rank-8 LoRA preserved zero under the same stress test. Both learned all 16 inventory tags per run.
+
+The 207 observations repeat 69 prompts across three runs. The scoring rule required an exact answer prefix and could reject paraphrases. This comparison applies to the tested settings.
+
+**Proposed test** — Repeat with matched tuning budgets and a second scoring method that accepts valid alternative spellings.
+
+[GEO-01 evidence](findings/GEO-01/) · [Methods and score tables](findings/2026-12-20-retention-recursion-memory.md)
+
+#### [MOR-01 · Adaptive stopping](https://shetautnetjer.org/research/mor-01)
+
+On 12,288 synthetic chains, adaptive stopping averaged 4.51 neural passes instead of eight. All three methods answered every case correctly. Direct lookup was fastest at 0.286 milliseconds per batch.
+
+An explicit marker identified the final record. A simple rule could use that signal directly, which limits what this task tells us about learned stopping.
+
+**Proposed test** — Remove the marker and compare accuracy and processing time on longer chains.
+
+[MOR-01 evidence](findings/MOR-01/) · [Methods and score tables](findings/2026-12-20-retention-recursion-memory.md)
+
 ## Research map
 
 - [Mathematics, implementations and reproduction record](research/mathematics-index.md) — SDK, harness, Ptah, LANG, crystals, MATH-01 and the limits of each check.
