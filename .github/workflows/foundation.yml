@@ -2,7 +2,7 @@ name: Project Foundation
 on:
   pull_request:
   push:
-    branches: [main, 'review/**']
+    branches: [main, edge, 'review/**']
 permissions:
   contents: read
 jobs:
@@ -29,3 +29,25 @@ jobs:
               echo "::warning::Check compatibility and explain why DECISIONS.md is unchanged."
             fi
           fi
+
+  foundation-clean-merge:
+    name: foundation-clean-merge
+    if: ${{ always() }}
+    needs: [records]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require actual success from every prerequisite
+        shell: bash
+        env:
+          RECORDS_RESULT: ${{ needs.records.result }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+          PR_BASE: ${{ github.event.pull_request.base.sha || '' }}
+        run: |
+          set -- "$RECORDS_RESULT"
+          set -euo pipefail
+          for result in "$@"; do
+            [[ "$result" == success ]] || { printf '::error::Required check ended as %s\n' "${result:-missing}"; exit 1; }
+          done
+          [[ $# -gt 0 ]] || exit 1
+          printf 'All required jobs succeeded. Tested revision %s; PR head %s; PR base %s\n' "$GITHUB_SHA" "$PR_HEAD" "$PR_BASE"

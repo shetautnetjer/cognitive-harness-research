@@ -1,7 +1,7 @@
 name: Research publication checks
 on:
   push:
-    branches: [main, "review/**"]
+    branches: [main, edge, "review/**"]
   pull_request:
   workflow_dispatch:
   schedule:
@@ -19,3 +19,25 @@ jobs:
       - run: python3 -I research/check_publication.py
       - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 -I research/check_publication.py --live
+
+  publication-clean-merge:
+    name: publication-clean-merge
+    if: ${{ always() }}
+    needs: [review]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require actual success from every prerequisite
+        shell: bash
+        env:
+          REVIEW_RESULT: ${{ needs.review.result }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+          PR_BASE: ${{ github.event.pull_request.base.sha || '' }}
+        run: |
+          set -- "$REVIEW_RESULT"
+          set -euo pipefail
+          for result in "$@"; do
+            [[ "$result" == success ]] || { printf '::error::Required check ended as %s\n' "${result:-missing}"; exit 1; }
+          done
+          [[ $# -gt 0 ]] || exit 1
+          printf 'All required jobs succeeded. Tested revision %s; PR head %s; PR base %s\n' "$GITHUB_SHA" "$PR_HEAD" "$PR_BASE"
