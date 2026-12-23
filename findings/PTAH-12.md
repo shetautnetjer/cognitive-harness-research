@@ -1,0 +1,21 @@
+# PTAH-12 — Modern C++ tiers and verified reverse-engineering fixture
+
+2026-12-23 UTC. Owner Aya; maintainer acceptance. Actual reproducible owned fixture and tooling proposal in [Ptah draft PR #2](https://github.com/shetautnetjer/ptah/pull/2), head b97e26efe9c0497d437d33176a6469e48a04cdb5, base40ab50185978aedbe44412a7248f508f29b3537b. No production promotion or real third-party binary inspection.
+
+## Modern toolchain
+
+Portable public interface stays C++20; explicit CPU host mode C++23, optional C++23 expected and mdspan experiment, separate experimental GCC16 C++26 reflection. Installed CUDA13.1 NVCC supports up to C++20; newer CUDA13.3 documents C++23, no toolkit upgrade performed. ISO C++23 is published, following C++26 revision remains under development. No general speed or safety inference from language version.
+
+Host override previously ignored (red). Implemented opt-in host20/23, reject unsupported mandatory26. Native GCC16.2 C++23 7/7 (OpenMP and typed values), Clang23.1.7 ASan/UBSan C++23 6/6, rebuild GCC20 6/6; exact byte-identical receipt for same current program/contract/snapshot under both GCC modes. Installed C++23 package consumed by C++20 CMake consumer, installed CLI regressions passed. Reflection initially failed vector constant expression, static lifetime, alias/splice syntax; final experimental GCC16 reflection emitted stable explicitly mapped `count:i64` and `consent:bool`, not compiler-specific type spelling. No reflection dependency or C++26 default. Separate optional host23 CI workflow runs existing tests and owned synthetic binary fixture; existing required C++20 checks unchanged.
+
+## Owned reverse-engineering fixture
+
+Four owned synthetic unsigned functions compiled on Linux x86-64 GCC and Clang, stripped nonessential symbols (arbitrary f0–f3 remain). Independent reviewer saw only brief and disassembly, not source, binaries or test fixtures. Submitted four candidate equations with high confidence before generation of 4,096 cases per function; boundary and targeted/random cases same per two compilers. All 32,768 native executions matched. Four deliberately wrong variants (wrapped addition, floor vs ceil, omitted high-bit identity, unsigned saturated subtraction without ordering) produced 13,810 refuted comparisons out of 32,768; other inputs coincidentally match. Native Ptah legacy comparison total 51,726 verified, 13,810 refuted, three deferred for stale/wrong-source/conflicting evidence.
+
+Examples: wrapped sum (1, 4294967295) wrong accepts; ceil division (1,2) wrong gives 0 vs actual 1; flag comparison (5,256) wrong accepts; unsigned subtraction (0,1) wrong gives 255 vs actual 0. Separate Z3 5.5.0 bit-vector checks of eight manually transcribed instruction models: difference from candidate UNSAT, each deliberately wrong variant SAT; all eight witnesses replayed against actual corresponding compiled binary. This is not proof of lifting correctness, source intent, arbitrary machine-code equivalence, or speedup vs an analyst. Manually transcribed models are bound to observed operations, not arbitrary newly compiled instructions.
+
+Actual native typed receipts bound SHA-256 binary digest, disassembly digest, candidate version, function and arguments; two binaries with identical output have distinct subjects and receipts. Deterministic repeat matched receipt, wrong candidate refuted, stale revision deferred without receipt. Source/head authentication and runner truth remain caller obligations. Hashes identify exact artifacts, not semantic correctness.
+
+## Implication
+
+Rattle suitable for bounded formal obligations, while Ptah can connect Rattle/Lean/Z3 certificates and observed state, revision-bound evidence and independent replay. Orca is orchestration; disassemblers and debugger adapters provide observations, not proof. Proposed source-bound debugger receipt API, typed ABI and control-flow graph evidence, verified instruction-lifter checks and CPU SIMD/CUDA routing must be qualified separately. No actual Ghidra/Zword/Orca integration or GPU acceleration tested here, no invasive real binary/IDE access. This is a useful foundation for agent-native debugging rather than a replacement for existing tools. Public draft contains owned fixture and replay scripts; private checkpoint retains exact source/receipt and solver logs.
