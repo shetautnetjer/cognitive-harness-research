@@ -45,7 +45,7 @@ const latestReports=[
   {
     "id": "TINY-AYA-11",
     "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/c955753eb539147e4a60f50f0da11a7519a03f63/findings/TINY-AYA-11.md",
-    "copy": "Depth-one growth scored 2,271/2,592 versus 2,267 for a preallocated specialist bank and 2,173 for wider single-model replay. Both banks preserved earlier B/C predictions on return; extra recursion was not justified. Synthetic views, not live perception."
+    "copy": "Depth-one growth scored 2,271/2,592 versus 2,267 for a preallocated specialist bank and 2,173 for wider single-model replay. Growth preserved earlier B/C predictions on return; the preallocated bank showed zero net B/C change. Extra recursion was not justified. Synthetic views, not live perception."
   },
   {
     "id": "TINY-AYA-12",
