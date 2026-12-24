@@ -89,11 +89,11 @@ const currentStudies = [
     "id": "PTAH-26–29",
     "path": "/research/ptah-26-29",
     "q": "When should a coding agent fan out?",
-    "p": "In four controlled C++ client overlays, standard Codex passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
+    "p": "In four controlled C++ client overlays, the standard approach passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
     "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-26-29.md\">Read the study notes ↗</a>",
     "info": [
       "Coding and replay",
-      "In four controlled C++ client overlays, standard Codex passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
+      "In four controlled C++ client overlays, the standard approach passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
       "Prior pilots showed ties or a deterministic baseline winning. In the latest test, deterministic rules reproduced the hybrid selections on all 64 feature combinations. Input context accounted for most additional team tokens, and cached volume is not monetary cost. The replay-choice library is merged source, not part of the alpha.1 download.",
       "Evaluate genuinely different task shapes, independently authored checks, and equal evidence and compute budgets."
     ]
@@ -120,7 +120,7 @@ const currentStudies = [
     "info": [
       "Diagnostic routing",
       "On 18 controlled C++ model/package attempts, the initial patches solved 7. A trained probe specialist and a deterministic boundary strategy each reached 18/18. Learned routing reached 16/18.",
-      "Earlier synthetic rule replacement was rejected. The retry comparison reuses measured arm outcomes, and the two escalated JSON cases received better diagnostic evidence, so model and evidence effects are not isolated.",
+      "Earlier synthetic rule replacement was rejected. The routing comparison reuses measured arm outcomes, and the two escalated JSON cases received better diagnostic evidence, so model and evidence effects are not isolated.",
       "Run a fresh real-task comparison with identical evidence, token budgets and independent verification."
     ]
   },

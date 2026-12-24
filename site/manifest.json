@@ -171,7 +171,7 @@
     "id": "PTAH-26–29",
     "path": "/research/ptah-26-29",
     "heading": "When should a coding agent fan out?",
-    "summary": "In four controlled C++ client overlays, standard Codex passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
+    "summary": "In four controlled C++ client overlays, the standard approach passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
     "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-26-29.md"
   },
   {
