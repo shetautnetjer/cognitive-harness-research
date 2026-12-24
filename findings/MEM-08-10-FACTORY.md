@@ -14,6 +14,8 @@ Two scoped agent turns proposed Rust edits to Swan. A controlled merge conflict 
 
 The earlier Rust map found two of eleven inspected direct uses. A proposed syntax supplement reported the nine missing macro sites as tentative name matches and identified three inline test callers. Local Rust suite passed 67 with three ignored; selected Rattle controls passed. [Stacked draft #105](https://github.com/shetautnetjer/Swan/pull/105) [Cargo check](https://github.com/shetautnetjer/Swan/actions/runs/51603270776) passed; not merged or installed. Syntax hints do not establish symbol identity or coverage, and stale or partial evidence requires broader investigation.
 
+Across two agents and eight bounded migration tasks per agent:
+
 | Condition | Pilot migrations /16 | Reported tokens |
 |---|---:|---:|
 | Original sparse index | 8 | 57,024 |
@@ -21,7 +23,7 @@ The earlier Rust map found two of eleven inspected direct uses. A proposed synta
 | Full source | 16 | 63,191 |
 | Selective expansion (post-hoc) | 16 | 61,278 |
 
-On a subsequently authored three-file crate, a frozen selective rule matched full-source 8/8, versus 1/8 for the sparse index. Reported tokens: selective 28,911; full 29,319; sparse 28,401. The 1.39% reduction relative to full source is small; the sparse condition consumed fewer tokens but solved substantially fewer tasks. No live Astra call or measured escalation charge. These are bounded migration tasks, not a general coding benchmark.
+On a subsequently authored three-file crate, a frozen selective rule matched full-source 8/8, versus 1/8 for the sparse index. Reported tokens: selective 28,911; full 29,319; sparse 28,401. The 1.39% reduction relative to full source is small; the sparse condition consumed fewer tokens but solved substantially fewer tasks. Counts include cached input and provider overhead; they are not billed token cost. No live Astra call or measured escalation charge. These are bounded migration tasks, not a general coding benchmark.
 
 ## Factory qualification
 
