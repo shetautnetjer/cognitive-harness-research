@@ -164,3 +164,11 @@ The original work in this repository is available under the [MIT + NO CLAUDE Lic
 Third-party materials retain their original terms. This license does not cover external works linked from this repository.
 
 [TOPO-01 results](findings/TOPO-01.md) · [Tiny Aya 07–10](findings/TINY-AYA-10.md)
+
+## 24 December · Further verified research
+
+- [Ptah 18–25](findings/PTAH-18-25.md): retention, incremental checks, dependency observations and mandatory fallback.
+- [Ptah 26–29](findings/PTAH-26-29.md): controlled multi-file coding comparisons, persistent indexing and replay choice.
+- [AYA-EVOLVE-04](findings/AYA-EVOLVE-04.md): generated checks, failed promotion threshold and cross-version limits.
+- [MEM-05–07](findings/MEM-05-07.md): rejected rule replacement and matched diagnostic controls.
+- [MEM-08–10 and factory qualification](findings/MEM-08-10-FACTORY.md): integrated verification, supervised repair and tentative Rust references; Swan remains draft.
