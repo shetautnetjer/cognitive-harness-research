@@ -98,6 +98,18 @@ For a local or Capy review, run `python3 -I research/check_publication.py --live
 
 ## Research map
 
+### December 23 follow-on reports
+
+These bounded reports reconcile completed experiments without retelling private sessions or publishing raw traces. They include rejected candidates and negative findings.
+
+- [COG-CODEX-01](findings/COG-CODEX-01.md) · live matched coding baseline; [COG-CODEX-03](findings/COG-CODEX-03.md) · when to investigate; [COG-CODEX-04](findings/COG-CODEX-04.md) · discover missing tests.
+- [MEM-03/04](findings/MEM-03-04.md) · capability discovery, masked availability and wording shifts.
+- [EVOLVE-ULTRA-02/03](findings/EVOLVE-ULTRA-02-03.md) · revised relationship evidence and retention failures.
+- [Tiny Aya 13-MV–16](findings/TINY-AYA-13-MV-16.md) · computation, delayed value and reopening hypotheses.
+- [Ptah 15–17](findings/PTAH-15-17.md) · complete evidence, bounded multicore and incremental checks; [released alpha](https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.1).
+- [Software factory qualification](findings/FACTORY-RESEARCH-01.md) · packaging, composition, independent negative controls and measured local optimization.
+
+
 - [Cognitive development pilot archive](findings/2026-12-22-cognitive-development-pilots.md) — AL, BSL, B-SPEC, NeDO and Tiny Aya 01–05 checkpoint summaries; scope and negative results retained. These archived notes are not new website articles or independent replications.
 
 - [Mathematics, implementations and reproduction record](research/mathematics-index.md) — SDK, harness, Ptah, LANG, crystals, MATH-01 and the limits of each check.

@@ -5,3 +5,7 @@ Aya prepared a review branch from 1cb18f9. Check the four root records and the A
 
 ## TINY-AYA-10 · 2026-12-22
 Aya integrated the research records from 2746bf2 with publication checks from 1a7ea2a. See the [pilot report](findings/TINY-AYA-10.md) for results and limitations. Run python3 -I research/check_publication.py. The next evaluation should hide sensor quality and use unseen fault families.
+
+## Session reconciliation · 2026-12-24 UTC
+
+Prepared eight aggregate research reports and index links for COG-CODEX-01/03/04, MEM-03/04, EVOLVE-ULTRA-02/03, Tiny Aya 13-MV–16, Ptah 15–17 and factory qualification. Earlier published AL/B-SPEC and Tiny Aya 01–13 reports remain intact. This is a report reconciliation, not a rerun or model promotion. Selected source receipt checks, scoped independent review and publication/site acceptance are required before merging. The earlier held separate website package is not included in this batch. Website links to these new findings are a subsequent review against merged source.
