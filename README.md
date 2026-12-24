@@ -102,6 +102,7 @@ For a local or Capy review, run `python3 -I research/check_publication.py --live
 
 These bounded reports reconcile completed experiments without retelling private sessions or publishing raw traces. They include rejected candidates and negative findings.
 
+- AYA-EVOLVE · [01 replacement and rollback](findings/AYA-EVOLVE-01.md) · [02 the value of a second check](findings/AYA-EVOLVE-02.md) · [03 held-out behavioral tests](findings/AYA-EVOLVE-03.md).
 - [COG-CODEX-01](findings/COG-CODEX-01.md) · live matched coding baseline; [COG-CODEX-03](findings/COG-CODEX-03.md) · when to investigate; [COG-CODEX-04](findings/COG-CODEX-04.md) · discover missing tests.
 - [MEM-03/04](findings/MEM-03-04.md) · capability discovery, masked availability and wording shifts.
 - [EVOLVE-ULTRA-02/03](findings/EVOLVE-ULTRA-02-03.md) · revised relationship evidence and retention failures.
