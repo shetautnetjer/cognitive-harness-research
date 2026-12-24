@@ -17,7 +17,7 @@ Development used 471 prior controlled edits. Eight API families from Boltons, Ma
 | Coverage | 47 | 5 | 213 |
 | Boros assuming 12 uses | 26 | 4 | 142 |
 
-An unconfirmed hold means the diagnostic disagreed but the nine confirmation cases did not. The model chose two specialists and two workflows. In a separate reuse exercise the four artifacts detected 11 hidden changes across 52 edits in a fresh process. Those detections are separate from the table.
+An unconfirmed hold means the diagnostic disagreed but the nine confirmation cases did not. The model chose two specialists and two workflows. After 108 edits a fresh process rediscovered the same four artifacts. It invoked them on 52 of the remaining 105 edits and detected 11 hidden changes. These are a subset of the results above.
 
 ## Retention
 
