@@ -17,3 +17,7 @@ The primary Ptah download card points to the exact published alpha.1 release wit
 ## Session reconciliation · 24 December 2026 UTC
 
 Five approved study pages and eight follow-on reports link exact merged report revisions. Current public Ptah prerelease card, 14 original constellation entries and 18 existing study/archive routes remain; the sitemap now includes 23 study/archive routes plus home. Local and live checks require all direct links, scoped copy and evidence links, and the new negative controls. No raw experiment records are distributed.
+
+## Accuracy and resilience review · 24 December 2026 UTC
+
+Clarify denominators, utility and detector attribution, and evaluated-node vs operation count without changing any experimental result. Pin previously mutable study evidence links to the audited source revision. Guard unavailable 2D canvas initialization so the architecture, atlas previews and static/WebGL crystal path still initialize; exercise the null-context negative control in offline CI. No analytics, CSP or other infrastructure settings are changed.

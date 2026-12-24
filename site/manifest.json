@@ -4,21 +4,21 @@
     "path": "/research/jt-04",
     "heading": "Will another agent reuse a tool?",
     "summary": "One fresh agent chose a reusable Rattle executable for a different task. Another wrote its own solution. Some agents shared machine state, and the pilot established neither a speedup nor lasting learning.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/tree/main/findings/JT-04"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/tree/8fe1ffbcc35f91d0301b29444f602edb7d622b43/findings/JT-04"
   },
   {
     "id": "EP-01",
     "path": "/research/ep-01",
     "heading": "Can a correct count hide lost evidence?",
     "summary": "We reordered four synthetic events in all 24 possible ways. Every order produced four support links. In 16 orders those links showed only one of two sources. These are permutations of one example, so the fraction is not a general error rate.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/tree/main/findings/EP-01"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/tree/8fe1ffbcc35f91d0301b29444f602edb7d622b43/findings/EP-01"
   },
   {
     "id": "ADI-SWE-001",
     "path": "/research/adi-swe-001",
     "heading": "Can we check the checker?",
     "summary": "The original and repeated test suites each passed 75 cases. These cases tested the software that checks experiment records. Workload performance remains a separate question.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/tree/main/findings/ADI-SWE-001"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/tree/8fe1ffbcc35f91d0301b29444f602edb7d622b43/findings/ADI-SWE-001"
   },
   {
     "id": "MEM-01",
@@ -67,35 +67,35 @@
     "path": "/research/b-spec-05",
     "heading": "What if both reviewers trust the same stale source?",
     "summary": "Across 100 simulated draws on the same 2,048 cases, a witness reading the same mirror averaged 18.07 false approvals per draw. An independent reading averaged 0.31. Deferrals also fell from 554.27 to 290.34.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#b-spec-05"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/8fe1ffbcc35f91d0301b29444f602edb7d622b43/research/adaptive-learning.md#b-spec-05"
   },
   {
     "id": "PTAH-01",
     "path": "/research/ptah-01",
     "heading": "What does a verified claim authorize?",
     "summary": "Ptah checks a typed claim against a supplied snapshot and records a verdict. All three registered tests passed in both archived builds, GCC Release and Clang with sanitizers. The harness still decides whether to authorize an action.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#ptah-01"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/8fe1ffbcc35f91d0301b29444f602edb7d622b43/research/adaptive-learning.md#ptah-01"
   },
   {
     "id": "BSL-07",
     "path": "/research/bsl-07",
     "heading": "When can we discard event order?",
-    "summary": "Five memory policies made 43,200 decisions over 60 synthetic archives. All 10,800 decisions on familiar questions agreed with replay. The original 74 counters abstained on every novel question.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#bsl-07"
+    "summary": "Five memory policies made 43,200 decisions across 60 synthetic archives, 48 questions per archive and three repeated prices. All 10,800 familiar-question decisions agreed with replay. The original 74 counters abstained on every novel question.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/8fe1ffbcc35f91d0301b29444f602edb7d622b43/research/adaptive-learning.md#bsl-07"
   },
   {
     "id": "COG-06",
     "path": "/research/cog-06",
     "heading": "Which cache decisions survive a code change?",
     "summary": "The profiler-only session chose the best available action on 35 of 36 challenges and produced no unsafe batches. The session with Boros retrieval and LANG checks scored 33 of 36 with one unsafe batch.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#cog-06"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/8fe1ffbcc35f91d0301b29444f602edb7d622b43/research/adaptive-learning.md#cog-06"
   },
   {
     "id": "TINY-AYA-06",
     "path": "/research/tiny-aya-06",
     "heading": "When should a model reconsider its first interpretation?",
     "summary": "On 60 new synthetic examples, the baseline got 42 right. The combined policy got 53 right and requested 14 simulated cues. Always requesting a cue scored 56. On 40 earlier examples, the combined policy scored 38 against the baseline’s 35.",
-    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#tiny-aya-06"
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/8fe1ffbcc35f91d0301b29444f602edb7d622b43/research/adaptive-learning.md#tiny-aya-06"
   },
   {
     "id": "TOPO-01",
@@ -115,7 +115,7 @@
     "id": "PILOT-ARCHIVE",
     "path": "/research/cognitive-development-pilots",
     "heading": "What have we learned across the cognitive development pilots?",
-    "summary": "The reconciled archive summarizes 18 previously local pilots spanning weight retention, specialized decision models, active evidence acquisition, learned correction and early Tiny Aya contextual understanding.",
+    "summary": "The reconciled archive summarizes 18 previously local pilots spanning weight retention, specialized decision models, active evidence acquisition, learned correction and early Tiny Aya contextual understanding; additional published studies are cross-referenced separately.",
     "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/f81e046002d2516b09b346c3db0adf8895593a9f/findings/2026-12-22-cognitive-development-pilots.md"
   },
   {

@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
+import {runInNewContext} from 'node:vm';
 import worker from './worker.mjs';
 
 const origin='https://shetautnetjer.org';
@@ -109,7 +110,7 @@ const followOnReports = [
   {
     "id": "COG-CODEX-01",
     "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-01.md",
-    "copy": "Four configurations solved all four historical bugs. Native Codex and the full cognitive stack tied; no demonstrated performance advantage."
+    "copy": "All four configurations solved 4/4 historical bugs. Native Codex and the full stack tied on final correctness, not resource use; no demonstrated performance advantage."
   },
   {
     "id": "COG-CODEX-03",
@@ -119,7 +120,7 @@ const followOnReports = [
   {
     "id": "COG-CODEX-04",
     "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-04.md",
-    "copy": "A fixed novel input exposed 1/6, Codex-proposed inputs 4/6. Exploratory mutations; inference budgets differ."
+    "copy": "One novel test per edit exposed divergences on 1/6 edits with fixed inputs versus 4/6 with Codex-proposed inputs. Exploratory mutations; inference budgets differ."
   },
   {
     "id": "MEM-03/04",
@@ -187,6 +188,30 @@ if(!live) {
   const headers=new Headers(valid.headers);headers.set('x-robots-tag','noindex');
   assert.throws(()=>validateArticle(s,{...valid,headers}));
   assert.equal((await get('/not-a-study')).status,404);
-  assert.equal((await get('/universe.js')).status,200);
+  const script=await get('/universe.js');
+  assert.equal(script.status,200);
+  // A failed 2D canvas must not prevent unrelated controls from initializing.
+  const el=(text='')=>({textContent:text,style:{},attrs:{},setAttribute(k,v){this.attrs[k]=String(v);}});
+  const motion=el('Pause motion'), phase=el(), box=el(), explain=el('System 0: Verify');
+  const canvas={getContext:()=>null,nextElementSibling:{style:{}}};
+  const buttons=[el(),el(),el()];
+  const paperSmall=el(),paperTitle=el(),paperCopy=el(),paperLink=el();
+  const dots=[{...el(),dataset:{id:'ONE',result:'First'},title:'One',href:'/research/one'},
+              {...el(),dataset:{id:'TWO',result:'Second'},title:'Two',href:'/research/two'}];
+  const elements={'.cosmos canvas':canvas,'#motion':motion,'#phase':phase,'#lattice':box,
+    '#explain':explain,'#paper small':paperSmall,'#paper h3':paperTitle,'#paper p':paperCopy,'#paper a':paperLink};
+  const document={querySelector:s=>elements[s],querySelectorAll:s=>s==='#layers button'?buttons:s==='#chart a'?dots:[]};
+  runInNewContext(script.body,{document,window:{},matchMedia:()=>({matches:true})},{timeout:1000});
+  assert.equal(paperTitle.textContent,'One','atlas initializes with no 2D or WebGL');
+  buttons[1].onclick();
+  assert.equal(buttons[1].attrs['aria-pressed'],'true','layers remain interactive');
+  dots[1].onclick({preventDefault(){}});
+  assert.equal(paperTitle.textContent,'Two','atlas preview remains interactive');
+  assert.equal(paperLink.href,'/research/two');
+  assert.equal(phase.hidden,true,'SVG fallback hides unusable phase control');
+  assert.ok(box.innerHTML.includes('<svg'),'static crystal fallback');
+  assert.ok(motion.textContent.includes('Play'),'reduced motion respected without 2D');
+  motion.onclick();
+  assert.ok(motion.textContent.includes('Pause'),'motion control still operates');
 }
 console.log((live?'Live':'Local')+' site: '+manifest.length+' study/archive pages; original constellation, visible evidence and sitemap verified.');
