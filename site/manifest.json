@@ -124,5 +124,40 @@
     "heading": "When should a coding agent take a second look?",
     "summary": "Five approaches each completed four two-file changes, preserving all 90 baseline checks across 20 sessions. Boros used six turns instead of eight. A simpler retry rule matched its score in five turns on replay.",
     "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/190b655d472560a2c5e1cfecdfb92f80ed64af70/findings/COG-CODEX-02.md"
+  },
+  {
+    "id": "TINY-AYA-18",
+    "path": "/research/tiny-aya-18",
+    "heading": "When is it worth paying for another look?",
+    "summary": "Across 4,320 simulated decisions, Boros earned 0.40115 mean net utility versus 0.28263 when we shuffled the same actions within price groups. Both spent 36,015 simulated points. Disabling specialist transfer scored 0.40171.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/a1f4e3cdfc6456d08a8a01eff506e22deab6b1ba/findings/2026-12-23-revising-evidence.md#tiny-aya-18"
+  },
+  {
+    "id": "TINY-AYA-17",
+    "path": "/research/tiny-aya-17",
+    "heading": "What happens when a memory goes stale?",
+    "summary": "The learned controller got 945 of 1,440 shifted synthetic cases right. When the underlying state actually changed, it answered 207 of 561 correctly, got 216 wrong and deferred 138.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/a1f4e3cdfc6456d08a8a01eff506e22deab6b1ba/findings/2026-12-23-revising-evidence.md#tiny-aya-17"
+  },
+  {
+    "id": "EVOLVE-ULTRA-04",
+    "path": "/research/evolve-ultra-04",
+    "heading": "Which imports need another check?",
+    "summary": "Across four new Python projects, Boros chose 200 files covering 29.9% of eligible bytes. Checks caught 68 of 101 removed imports, versus 66 with a simple links-per-byte rule. The entire two-link margin came from one project.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/a1f4e3cdfc6456d08a8a01eff506e22deab6b1ba/findings/2026-12-23-revising-evidence.md#evolve-ultra-04"
+  },
+  {
+    "id": "PTAH-08",
+    "path": "/research/ptah-08",
+    "heading": "Does checking fewer steps save time?",
+    "summary": "Sharing repeated operations in a typed graph cut the number of evaluated nodes by 22.1%. The whole batch still took at least as long. On each seed, Ptah verified 963 of 963 comparisons with the reference.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/231575ebbb22521295d2cc225ca34acd4dbe449d/findings/PTAH-08.md"
+  },
+  {
+    "id": "COG-08",
+    "path": "/research/cog-08",
+    "heading": "Can a learned policy beat a simple search rule?",
+    "summary": "Boros and a simple uncertainty rule each answered 29 of 30 binary questions correctly and deferred one. A separate memory condition reused two facts and reached the same score.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/a1f4e3cdfc6456d08a8a01eff506e22deab6b1ba/findings/2026-12-23-revising-evidence.md#cog-08"
   }
 ]
