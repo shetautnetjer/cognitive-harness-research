@@ -88,7 +88,21 @@ function validateRecent(body) {
   }
 }
 validateRecent(home.body);
-assert.ok(navigable.includes('https://github.com/shetautnetjer/cognitive-sdk/tree/f46536614e3ca285a7c58807fb5163f95c7f38ee') && navigable.includes('unmerged experimental draft'),'Ptah draft revision and status');
+function validatePtah(body) {
+  const content=removeNonContent(body);
+  const block=content.split('<section id=code>')[1]?.split('</section>')[0];
+  assert.ok(block,'code section');
+  const release='https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.1';
+  assert.ok(block.includes('href="'+release+'">Ptah v0.1.0-alpha.1 ↗'),'primary Ptah release card');
+  assert.ok(block.includes('Linux x86-64') && block.includes('verified value 18') && block.includes('stale evidence returns no value'),'release demo and platform');
+  assert.ok(block.includes('https://github.com/shetautnetjer/cognitive-sdk/tree/f46536614e3ca285a7c58807fb5163f95c7f38ee') && block.includes('historical unmerged SDK draft'),'historical SDK draft and exact revision');
+  assert.ok(block.includes('experimental prerelease') && block.includes('not a production security boundary'),'scope limits');
+}
+validatePtah(home.body);
+if(!live) {
+  assert.throws(()=>validatePtah(home.body.replace('Ptah v0.1.0-alpha.1 ↗','Old SDK draft')));
+  assert.throws(()=>validatePtah(home.body.replace('historical unmerged SDK draft','current language')));
+}
 const archive=await get('/research/cognitive-development-pilots');
 validateRecent(archive.body);
 if(!live) {
