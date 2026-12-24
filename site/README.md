@@ -13,3 +13,7 @@ Reviewed base: `475ccafa2e925e94d10973e2b012f771c51f6b53`. The visible latest se
 ## Standalone Ptah release reconciliation · 23 December 2026
 
 The primary Ptah download card points to the exact published alpha.1 release with checksum and example commands. The older SDK draft remains labeled history. This draft changes no other study, sitemap or license. Release assets were previously verified from an anonymous download; the site change itself is not deployed.
+
+## Session reconciliation · 24 December 2026 UTC
+
+Five approved study pages and eight follow-on reports link exact merged report revisions. Current public Ptah prerelease card, 14 original constellation entries and 18 existing study/archive routes remain; the sitemap now includes 23 study/archive routes plus home. Local and live checks require all direct links, scoped copy and evidence links, and the new negative controls. No raw experiment records are distributed.

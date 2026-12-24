@@ -105,6 +105,68 @@ if(!live) {
 }
 const archive=await get('/research/cognitive-development-pilots');
 validateRecent(archive.body);
+const followOnReports = [
+  {
+    "id": "COG-CODEX-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-01.md",
+    "copy": "Four configurations solved all four historical bugs. Native Codex and the full cognitive stack tied; no demonstrated performance advantage."
+  },
+  {
+    "id": "COG-CODEX-03",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-03.md",
+    "copy": "One-test coverage caught 57/81 regressions, with Boros tie-breaking 59/81. All six diagnostics missed 19."
+  },
+  {
+    "id": "COG-CODEX-04",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-04.md",
+    "copy": "A fixed novel input exposed 1/6, Codex-proposed inputs 4/6. Exploratory mutations; inference budgets differ."
+  },
+  {
+    "id": "MEM-03/04",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/MEM-03-04.md",
+    "copy": "Boros scored 28/32 topic and 16/32 wording holdouts; post-hoc veto scored 20/32 wording and needs fresh tests."
+  },
+  {
+    "id": "EVOLVE-ULTRA-02/03",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/EVOLVE-ULTRA-02-03.md",
+    "copy": "Guard gained 65 correct predictions but lost 14; later retirement flagged 57/84 and left 113 valid links inactive. Both rejected."
+  },
+  {
+    "id": "TINY-AYA-13-MV–16",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/TINY-AYA-13-MV-16.md",
+    "copy": "Selective reasoning used 656 passes versus 2,284 in a prior control; simple late evidence remained a strong competing baseline. Synthetic costs."
+  },
+  {
+    "id": "PTAH-15–17",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/PTAH-15-17.md",
+    "copy": "At 2,048 claims, one changed root reevaluated four; warm 2.35 ms versus full 5.76 ms. Synthetic in-memory benchmark, not end-to-end."
+  },
+  {
+    "id": "FACTORY-RESEARCH-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/FACTORY-RESEARCH-01.md",
+    "copy": "Installed-package tests exposed SDK/Ptah overlap and a missing Jev notice. Local optimization matched receipts; not merged or released."
+  }
+];
+function validateFollowOn(body) {
+  const visible=removeNonContent(body);
+  const block=visible.split('<div id="reconciled-reports">')[1]?.split('</div></div>')[0];
+  assert.ok(block,'visible follow-on research');
+  assert.equal((block.match(/<a href=/g)||[]).length,followOnReports.length,'exactly eight follow-on links');
+  for(const r of followOnReports) assert.ok(block.includes('<a href="'+r.url+'"><small>'+r.id+'</small><span>'+r.copy+'</span></a>'),r.id+' pinned report and copy');
+  const updates=visible.match(/<section id="updates"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(updates?.includes('These are local pilots.'),'pilot scope');
+  for(const id of ['tiny-aya-18','tiny-aya-17','evolve-ultra-04','ptah-08','cog-08']) assert.ok(updates.includes('href="/research/'+id+'"'),id+' direct study link');
+}
+validateFollowOn(home.body);
+validateFollowOn(archive.body);
+const newest=removeNonContent((await get('/research/tiny-aya-18')).body);
+for(const result of ['0.40171','2,309','missed 792','694 false alarms','34,560 earlier']) assert.ok(newest.includes(result),'T18 visible result/control '+result);
+if(!live) {
+  assert.throws(()=>validateFollowOn(home.body.replace(followOnReports[0].url,'https://example.invalid/report')));
+  assert.throws(()=>validateFollowOn(archive.body.replace(followOnReports[7].copy,'')));
+  assert.throws(()=>validateFollowOn(home.body.replace('href="/research/tiny-aya-18"','href="/"')));
+}
+
 if(!live) {
   assert.throws(()=>validateRecent(home.body.replace(latestReports[0].copy,'')));
   assert.throws(()=>validateRecent(archive.body.replace(latestReports[7].url,'https://example.invalid/report')));

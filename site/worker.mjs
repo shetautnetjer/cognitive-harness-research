@@ -8,11 +8,172 @@ studies.push(...[{"id":"MEM-01","q":"Can five records replace a search through 3
 studies.push(...[{"id":"B-SPEC-05","q":"What if both reviewers trust the same stale source?","p":"Across 100 simulated draws on the same 2,048 cases, a witness reading the same mirror averaged 18.07 false approvals per draw. An independent reading averaged 0.31. Deferrals also fell from 554.27 to 290.34.","info":["Boros evidence routing","Across 100 simulated draws on the same 2,048 cases, a witness reading the same mirror averaged 18.07 false approvals per draw. An independent reading averaged 0.31. Deferrals also fell from 554.27 to 290.34.","The independent witness had a simulated 2% bit error rate. The first draw missed no errors, but later draws exposed residual risk. These are simulated witnesses, not live agent votes.","Change the underlying record between the last check and the action. Test whether binding the action to the checked revision prevents stale approvals."],"path":"/research/b-spec-05","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#b-spec-05\">Research record ↗</a>"},{"id":"PTAH-01","q":"What does a verified claim authorize?","p":"Ptah checks a typed claim against a supplied snapshot and records a verdict. All three registered tests passed in both archived builds, GCC Release and Clang with sanitizers. The harness still decides whether to authorize an action.","info":["Ptah verification","Ptah checks a typed claim against a supplied snapshot and records a verdict. All three registered tests passed in both archived builds, GCC Release and Clang with sanitizers. The harness still decides whether to authorize an action.","The verifier depends on the source of the snapshot. A passing check alone cannot establish that the snapshot is current at the moment of use.","Replace a trusted observation after verification and confirm that the harness refuses to act on the old receipt."],"path":"/research/ptah-01","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#ptah-01\">Research record ↗</a> &nbsp; <a href=\"https://github.com/shetautnetjer/cognitive-sdk/blob/911d597a80200547acb2dbdc88bb0f66d3dc1ad3/docs/ptah.md\">Source ↗</a>"},{"id":"BSL-07","q":"When can we discard event order?","p":"Five memory policies made 43,200 decisions over 60 synthetic archives. All 10,800 decisions on familiar questions agreed with replay. The original 74 counters abstained on every novel question.","info":["Boros memory retention","Five memory policies made 43,200 decisions over 60 synthetic archives. All 10,800 decisions on familiar questions agreed with replay. The original 74 counters abstained on every novel question.","For eight-bit inputs and binary labels, counting each input and label pair preserves the error total for any deterministic binary rule on those inputs. The counts cannot tell us when an error occurred. All archives were kept.","Ask questions about event order and test whether the system reopens the archive before answering."],"path":"/research/bsl-07","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#bsl-07\">Research record ↗</a>"},{"id":"COG-06","q":"Which cache decisions survive a code change?","p":"The profiler-only session chose the best available action on 35 of 36 challenges and produced no unsafe batches. The session with Boros retrieval and LANG checks scored 33 of 36 with one unsafe batch.","info":["Cognitive reuse","The profiler-only session chose the best available action on 35 of 36 challenges and produced no unsafe batches. The session with Boros retrieval and LANG checks scored 33 of 36 with one unsafe batch.","Six sessions each tested a different support strategy on a shared host. With one agent per strategy, unequal context budgets and synthetic cache wrappers, we cannot rank the strategies reliably.","Repeat each strategy with independent agents and matched budgets on unseen revisions. Keep Boros advisory during evaluation."],"path":"/research/cog-06","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#cog-06\">Research record ↗</a> &nbsp; <a href=\"https://github.com/shetautnetjer/LANG-01/blob/5c1c1bfd00c1ccea2ba6cea6a4b4e1cd48d5f6ac/cog06/README.md\">Source ↗</a>"},{"id":"TINY-AYA-06","q":"When should a model reconsider its first interpretation?","p":"On 60 new synthetic examples, the baseline got 42 right. The combined policy got 53 right and requested 14 simulated cues. Always requesting a cue scored 56. On 40 earlier examples, the combined policy scored 38 against the baseline’s 35.","info":["Tiny Aya intent recognition","On 60 new synthetic examples, the baseline got 42 right. The combined policy got 53 right and requested 14 simulated cues. Always requesting a cue scored 56. On 40 earlier examples, the combined policy scored 38 against the baseline’s 35.","The new models received extra supervision. Cues were generated from labels, with some irrelevant substitutions. One training seed and synthetic dialogue cannot establish real-world language understanding. Independent evaluation remains unconfirmed.","Use independently authored examples with ambiguous intent. Compare the cost of asking for clarification with the cost of changing a correct answer."],"path":"/research/tiny-aya-06","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/main/research/adaptive-learning.md#tiny-aya-06\">Research record ↗</a>"}])
 studies.push(...[{"id":"TOPO-01","q":"Can Aya choose which witnesses should work together?","p":"In a synthetic directed-routing study, the legal-edge rule and a learned scorer paired with the programmed legal product each found 1,185 of 3,072 held-out solutions. A learned graph alone found 1,095.","info":["Directed cognitive routing","A synthetic directed-routing pilot comparing legal edge selection and learned scorers.","The generator exposed true probabilities; compute was not matched, and the comparison does not establish autonomous architecture invention or meaningful advantage.","Compare noisy estimates, common-source corruption and temporal holdouts."],"path":"/research/topo-01","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/f81e046002d2516b09b346c3db0adf8895593a9f/findings/TOPO-01.md\">Methods and records ↗</a>"},{"id":"TINY-AYA-10","q":"Can Aya notice failures that passed the old tests?","p":"Four deliberately faulty variants passed all 485 earlier checks. On the same budget of 108 investigations, a learned detector located 83 upcoming error bursts versus 73 for a recent-disagreement ranking.","info":["Tiny Aya regression detection","A synthetic regression-detection and constrained-repair pilot with a matched investigation budget.","The comparison was retrospective and the learned detector received extra inputs. Astra was given known symptoms and bounded repair choices; local fixes passed 256 targeted cases and retained 485 earlier answers. No autonomous or production repair is established.","Hide the noise rate and defect family; evaluate continuous independent streams with measured investigation and repair costs."],"path":"/research/tiny-aya-10","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/f81e046002d2516b09b346c3db0adf8895593a9f/findings/TINY-AYA-10.md\">Methods, results and earlier Tiny Aya 07–09 checkpoints ↗</a>"},{"id":"PILOT-ARCHIVE","q":"What have we learned across the cognitive development pilots?","p":"The reconciled archive summarizes 18 previously local pilots spanning weight retention, specialized decision models, active evidence acquisition, learned correction and early Tiny Aya contextual understanding.","info":["Cognitive development research archive","A dated research archive summarizing local experiment checkpoints and their limitations.","This is archive reconciliation, not a new experiment or independent replication. Raw traces, private records and model weights are not included. Negative results and deterministic baselines remain visible.","Follow each study's proposed control, reproduce candidate results from pinned evidence and keep publication separate from production promotion."],"path":"/research/cognitive-development-pilots","link":"<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/f81e046002d2516b09b346c3db0adf8895593a9f/findings/2026-12-22-cognitive-development-pilots.md\">Read the complete archive ↗</a>"}])
 studies.push({"id": "COG-CODEX-02", "q": "When should a coding agent take a second look?", "p": "Five approaches each completed four two-file changes, preserving all 90 baseline checks across 20 sessions. Boros used six turns instead of eight. A simpler retry rule matched its score in five turns on replay.", "info": ["Selective code review", "Five approaches tackled four changes across three Python projects. We checked each patch against existing behavior and hidden cases.", "The only review requested by the learned score added 18,273 tokens without fixing a measured failure. All three first-pass misses came from edits that could not be applied. This small pilot used constrained patches and a shared Codex backend, including for the native OMP client.", "Repeat on more repositories and compare Boros with a rule that reviews only when a visible test fails or an edit cannot be applied. Run both decisions on copies of the same first patch."], "path": "/research/cog-codex-02", "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/190b655d472560a2c5e1cfecdfb92f80ed64af70/findings/COG-CODEX-02.md\">Read the results and methods ↗</a>"})
+const pinnedFindings = "https://github.com/shetautnetjer/cognitive-harness-research/blob/231575ebbb22521295d2cc225ca34acd4dbe449d/findings/";
+const localReport = "https://github.com/shetautnetjer/cognitive-harness-research/blob/a1f4e3cdfc6456d08a8a01eff506e22deab6b1ba/findings/2026-12-23-revising-evidence.md";
+const fieldNotes = [
+  {
+    "id": "TINY-AYA-18",
+    "topic": "Specialist transfer",
+    "question": "When is it worth paying for another look?",
+    "label": "Boros scored 0.40115 versus 0.28263 for the same work assigned at random within price groups. It still missed 792 of 1,358 changes.",
+    "summary": "Across 4,320 simulated decisions, Boros earned 0.40115 mean net utility versus 0.28263 when we shuffled the same actions within price groups. Both spent 36,015 simulated points. Disabling specialist transfer scored 0.40171.",
+    "why": "A map inspired by Plato’s Key let a specialist trained in stable conditions read the internal state of one trained in volatile conditions. Its correct answers rose from 2,042 to 2,271. The volatile specialist alone scored 2,309. The routing policy could buy only the reverse transfer, which hurt the volatile receiver when used on every case.",
+    "next": "On new streams, let Boros choose either direction or ask the strongest specialist directly. Track missed changes as well as the cost of each choice.",
+    "anchor": "tiny-aya-18"
+  },
+  {
+    "id": "TINY-AYA-17",
+    "topic": "Revisable memory",
+    "question": "What happens when a memory goes stale?",
+    "label": "207 of 561 answers were right after the hidden state changed.",
+    "summary": "The learned controller got 945 of 1,440 shifted synthetic cases right. When the underlying state actually changed, it answered 207 of 561 correctly, got 216 wrong and deferred 138.",
+    "why": "Reopening archived evidence helped overall. Compressing every working record and learning when to revise scored 0.4542 in simulated utility. Learning when to compress as well scored 0.4539. Blocking access to the archive for revision scored 0.4258. All three approaches kept the original records.",
+    "next": "Track repeated changes over time. Measure false alarms, missed changes and the delay before the agent revises a stale answer.",
+    "anchor": "tiny-aya-17"
+  },
+  {
+    "id": "EVOLVE-ULTRA-04",
+    "topic": "Changing code",
+    "question": "Which imports need another check?",
+    "label": "Boros found 68 of 101 removals. A simple rule found 66.",
+    "summary": "Across four new Python projects, Boros chose 200 files covering 29.9% of eligible bytes. Checks caught 68 of 101 removed imports, versus 66 with a simple links-per-byte rule. The entire two-link margin came from one project.",
+    "why": "A versioned archive kept all 1,191 valid links accessible across strategies. Another 33 obsolete links still appeared in the historical view with their last verified versions. Availability alone cannot tell an agent which imports work today.",
+    "next": "Freeze both selectors and repeat the comparison on other projects. Count how often an agent actually uses stale information.",
+    "anchor": "evolve-ultra-04"
+  },
+  {
+    "id": "PTAH-08",
+    "topic": "Verification",
+    "question": "Does checking fewer steps save time?",
+    "label": "22.1% fewer operations brought no speedup for the batch.",
+    "summary": "Sharing repeated operations in a typed graph cut the number of evaluated nodes by 22.1%. The whole batch still took at least as long. On each seed, Ptah verified 963 of 963 comparisons with the reference.",
+    "why": "Counting operations misses the cost of finding and sharing duplicate work. Matching a reference result also leaves a separate question about the source of the evidence.",
+    "next": "Build the graph once, reuse it for many different inputs and measure elapsed time including setup. Check that each output still depends on the right observations.",
+    "anchor": "ptah-08"
+  },
+  {
+    "id": "COG-08",
+    "topic": "Information search",
+    "question": "Can a learned policy beat a simple search rule?",
+    "label": "Two strategies achieved the same score on 30 questions.",
+    "summary": "Boros and a simple uncertainty rule each answered 29 of 30 binary questions correctly and deferred one. A separate memory condition reused two facts and reached the same score.",
+    "why": "Each arm had one run per round on a shared machine. Questions overlapped, rewards were simulated, and the pilot showed no measured cost advantage or independently established per-case route identity.",
+    "next": "Repeat independent runs on new topics, change some source facts between rounds and record the time and cost of every lookup.",
+    "anchor": "cog-08"
+  }
+];
+for (const note of fieldNotes) {
+  const {id, topic, question, summary, label, why, next, anchor} = note;
+  const source = id === 'PTAH-08' ? pinnedFindings + id + '.md' : localReport + '#' + anchor;
+  studies.push({
+    id, path: '/research/' + anchor, q: question, p: summary,
+    info: [topic, label, why, next],
+    link: '<a href="' + source + '">Read the study notes ↗</a>'
+  });
+}
+const detectorNote = `<h2>Did it notice the change?</h2>
+  <p>The detector caught 566 of 1,358 changes, missed 792 and raised 694 false alarms. It spotted 41.7% of changes, and 44.9% of its alarms were correct.</p>
+  <h2>What stayed intact?</h2>
+  <p>Ptah checked 129,600 comparisons per run. Replaying the frozen models reproduced all 34,560 earlier TINY-AYA-17 decisions. This tests access to old models. Retention after modifying their weights remains an open question.</p>`;
+const archiveLinks = [
+  ['TINY-AYA-13', 'Which extra capacity helped?'],
+  ['PTAH-02', 'Indexing evidence'],
+  ['PTAH-03', 'Rechecking after edits'],
+  ['PTAH-05', 'Authoring and repair'],
+  ['PTAH-06', 'Contracts and hardware choice'],
+  ['PTAH-07', 'Comparing proof methods'],
+  ['PTAH-08', 'The cost of sharing work']
+];
+const evidenceIndex = `<details class="evidence-index">
+  <summary>Seven more published reports on model growth and verification</summary>
+  <div class="links">${archiveLinks.map(([id, title]) =>
+    `<a href="${pinnedFindings}${id}.md"><small>${id}</small><span>${title} ↗</span></a>`
+  ).join('')}</div>
+</details>`;
+const [lead, ...otherNotes] = fieldNotes;
+const updates = `<section id="updates" aria-labelledby="updates-title">
+  <small>Latest research &nbsp; / &nbsp; 23 December 2026</small>
+  <h2 id="updates-title">When the evidence changes</h2>
+  <a class="lead-study" href="/research/${lead.anchor}">
+    <div><small>${lead.id} &nbsp; / &nbsp; ${lead.topic}</small><h3>${lead.question}</h3></div>
+    <div><p>${lead.label}</p><span>Read the experiment →</span></div>
+  </a>
+  <div class="study-grid">${otherNotes.map(note =>
+    `<a href="/research/${note.anchor}"><small>${note.id} ↗</small><h3>${note.question}</h3><p>${note.label}</p></a>`
+  ).join('')}</div>
+  <p>These are local pilots. Each study describes its controls and limits.
+  <a href="${localReport}">Compare the studies ↗</a></p>
+  ${evidenceIndex}
+</section>`;
+const updateStyles = `#updates{padding-bottom:0;scroll-margin-top:1rem}
+#updates small,.lead-study span,#updates p a,.evidence-index summary{color:#ffca83}
+.lead-study,.study-grid a{display:block;color:#ffedda;text-decoration:none;border-top:1px solid #71422d}
+.lead-study{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;padding:clamp(20px,3vw,40px);background:radial-gradient(ellipse at top left,#451c10,#1c1010 72%);border-left:3px solid #ff773b}
+.lead-study h3{font-size:clamp(30px,3vw,42px);margin:12px 0 0}
+.lead-study p{margin:0 0 14px}.lead-study span{font-weight:600}
+.study-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem;margin:30px 0}
+.study-grid a{padding:15px 0 8px}.study-grid h3{font-size:26px;margin:12px 0}
+.study-grid p,#updates>p{font-size:16px;color:#e6d5c6;margin-bottom:0}
+.lead-study:hover,.study-grid a:hover{border-color:#ffb55e;text-decoration:none}
+.lead-study:hover h3,.study-grid a:hover h3{text-decoration:underline;text-decoration-thickness:1px}
+.evidence-index{margin-top:20px}.evidence-index .links{margin-top:20px}
+@media(max-width:1000px){.study-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.lead-study,.study-grid{grid-template-columns:1fr;gap:1rem}}
+`;
+const followOnReports = [
+  {
+    "id": "COG-CODEX-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-01.md",
+    "copy": "Four configurations solved all four historical bugs. Native Codex and the full cognitive stack tied; no demonstrated performance advantage."
+  },
+  {
+    "id": "COG-CODEX-03",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-03.md",
+    "copy": "One-test coverage caught 57/81 regressions, with Boros tie-breaking 59/81. All six diagnostics missed 19."
+  },
+  {
+    "id": "COG-CODEX-04",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/COG-CODEX-04.md",
+    "copy": "A fixed novel input exposed 1/6, Codex-proposed inputs 4/6. Exploratory mutations; inference budgets differ."
+  },
+  {
+    "id": "MEM-03/04",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/MEM-03-04.md",
+    "copy": "Boros scored 28/32 topic and 16/32 wording holdouts; post-hoc veto scored 20/32 wording and needs fresh tests."
+  },
+  {
+    "id": "EVOLVE-ULTRA-02/03",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/EVOLVE-ULTRA-02-03.md",
+    "copy": "Guard gained 65 correct predictions but lost 14; later retirement flagged 57/84 and left 113 valid links inactive. Both rejected."
+  },
+  {
+    "id": "TINY-AYA-13-MV–16",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/TINY-AYA-13-MV-16.md",
+    "copy": "Selective reasoning used 656 passes versus 2,284 in a prior control; simple late evidence remained a strong competing baseline. Synthetic costs."
+  },
+  {
+    "id": "PTAH-15–17",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/PTAH-15-17.md",
+    "copy": "At 2,048 claims, one changed root reevaluated four; warm 2.35 ms versus full 5.76 ms. Synthetic in-memory benchmark, not end-to-end."
+  },
+  {
+    "id": "FACTORY-RESEARCH-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/e4074bcb1a127fd63b15d2729688ae1eca0b4141/findings/FACTORY-RESEARCH-01.md",
+    "copy": "Installed-package tests exposed SDK/Ptah overlap and a missing Jev notice. Local optimization matched receipts; not merged or released."
+  }
+];
+const reconciledReports = `<div id="reconciled-reports"><h3>Eight follow-on research reports</h3><p>Aggregate findings, including rejected candidates and limits.</p><div class="links">${followOnReports.map(r=>`<a href="${r.url}"><small>${r.id}</small><span>${r.copy}</span></a>`).join('')}</div></div>`;
+const siteHtml = html
+  .replace('</style>', updateStyles + '</style>')
+  .replace('<nav>', '<nav><a href="#updates">Latest</a>')
+  .replace('What we learned next', 'Earlier research reports')
+  .replace('<section id="architecture"', updates + reconciledReports + '<section id="architecture"');
+
 function page(path){if(path==="/universe.js")return ["(()=>{const c=document.querySelector('.cosmos canvas'),g=c.getContext('2d'),b=document.querySelector('#motion'),logo=c.nextElementSibling,reduce=matchMedia('(prefers-reduced-motion: reduce)');\nlet seed=96,rand=()=>((seed=seed*16807%2147483647)/2147483647),stars=Array.from({length:360},()=>[rand()*480,rand()*480,rand()**4,rand()*6.28]),dust=Array.from({length:250},()=>[rand()*6.28,rand(),rand(),rand()]),t=9,last=0,on=!reduce.matches,visible=true,id;\nc.width=c.height=960;g.scale(2,2);\nconst clamp=x=>Math.min(1,Math.max(0,x)),smooth=x=>clamp(x)**2*(3-2*clamp(x));\nfunction glow(x,y,r,colors){let a=g.createRadialGradient(x,y,0,x,y,r);colors.forEach(([p,k])=>a.addColorStop(p,k));g.fillStyle=a;g.fillRect(x-r,y-r,2*r,2*r)}\nfunction draw(){\ng.clearRect(0,0,480,480);let u=t-5,m=smooth((u-.2)/1.2)*(1-smooth((t-13)/2));logo.style.opacity=m;\nfor(let [x,y,r,a] of stars){g.globalAlpha=(.62+.32*Math.sin(t*1.2+a))*(.35+.65*r);g.fillStyle='#ffe5bb';g.fillRect((x+t*r*.8)%480,y,.55+1.6*r,.55+1.6*r)}\ng.save();g.translate(240,240);g.rotate(-.43);g.globalCompositeOperation='lighter';\nfunction pos(q,i){let f=clamp(q/5),a=2.6+3*f+1.3*f**4+i*Math.PI,R=193*(1-f)**.74;return [Math.cos(a)*R,Math.sin(a)*R*.78]}\nif(u<.45)for(let i=0;i<2;i++){let [x,y]=pos(t,i),r=i?27:34;g.globalAlpha=smooth(t*2)*(1-smooth(u/.45));for(let j=1;j<70;j++){let [a,h]=pos(t-j*.014,i);g.fillStyle='rgba(255,95,12,'+(.026*(1-j/70))+')';g.beginPath();g.arc(a,h,r*(1-j/74),0,7);g.fill()}\nglow(x,y,r*3.1,[[0,'#fff7c4'],[.2,'#ffcf66'],[.31,i?'#ff5214':'#ffb020'],[.34,'#ed38047a'],[.7,'#ef380019'],[1,'#ed380000']]);\nfor(let [a,v,k] of dust){let q=a+t*(i?1:-1),z=Math.sqrt(v)*r;g.fillStyle='rgba(255,228,125,.55)';g.fillRect(x+z*Math.cos(q),y+z*Math.sin(q),1+k*2,1+k)}}\nif(u>0){g.globalAlpha=(1-smooth((u-0.12)/1.1)) *smooth(u/.14);glow(0,0,202,[[0,'#fffdea'],[.21,'#ffb447'],[.6,'#f83c003d'],[1,'#ee220000']]);g.globalAlpha=(1-smooth(u/2.1))*smooth(u/.2);g.strokeStyle='#ffb45c';g.lineWidth=2;g.beginPath();g.arc(0,0,205*(1-Math.exp(-u*1.7)),0,7);g.stroke();\nfor(let [a,v,k,j] of dust){let w=1-Math.exp(-u*2),q=a+u*(1.5-v),r=w*(40+v*191);g.globalAlpha=smooth(u/.3)*(1-smooth((u-5)/4))*(.5+.45*Math.sin(q+j));g.strokeStyle=j>.5?'#ffe89a':'#ff6317';g.lineWidth=.5+j;g.beginPath();g.ellipse(0,0,r,r*(1-smooth(u/2)*(.63+k*.24)),0,q,q+.04+k*.13);g.stroke()}}\ng.restore();g.globalAlpha=1}\nfunction frame(n){if(!on||!visible||document.hidden)return;if(n-last>=32){t=(t+(last?Math.min(70,n-last):0)/1000)%15;draw();last=n}id=requestAnimationFrame(frame)}\nfunction sync(){cancelAnimationFrame(id);last=0;b.textContent=on?'Ⅱ  Pause motion':'▶  Play motion';if(on)id=requestAnimationFrame(frame)}\nb.onclick=()=>{on=!on;sync()};reduce.onchange=()=>{on=!reduce.matches;if(!on){t=10;draw()}sync()};new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(c);document.addEventListener('visibilitychange',sync);if(!on)t=10;draw();sync()})();;\n(()=>{\nconst $=s=>document.querySelector(s),reduce=matchMedia('(prefers-reduced-motion: reduce)'),motion=$('#motion'),box=$('#lattice'),phase=$('#phase')\nlet active=()=>!motion.textContent.includes('Play'),layer=0,solid=true,render=()=>{}\nfunction reveal(el){if(active()&&window.gsap)gsap.fromTo(el,{opacity:.5,y:10},{opacity:1,y:0,duration:.45,overwrite:true})}\nconst copy=[$('#explain').textContent,'System 1 estimates what to check next. A small model might flag an unfamiliar request and suggest retrieving more evidence.','System 2 weighs conflicting explanations. A language model can propose a new test, then send its claim back for verification.']\ndocument.querySelectorAll('#layers button').forEach((b,i,all)=>b.onclick=()=>{layer=i;all.forEach(a=>a.setAttribute('aria-pressed',a===b));$('#explain').textContent=copy[i];reveal($('#explain'));render()})\nphase.onclick=()=>{solid=!solid;phase.setAttribute('aria-pressed',solid);phase.textContent=solid?'Release particles ↗':'Form crystal ↙';render()}\nlet dots=document.querySelectorAll('#chart a')\nfunction select(a){dots.forEach(d=>d.setAttribute('aria-current',d===a));$('#paper small').textContent=a.dataset.id;$('#paper h3').textContent=a.title;$('#paper p').textContent=a.dataset.result;$('#paper a').href=a.href;reveal($('#paper'))}\ndots.forEach(a=>a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();select(a)})\nselect(dots[0])\nif(active()&&window.gsap){gsap.from('.hero h1',{y:22,opacity:.35,duration:1,ease:'power3.out'});let observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){reveal(e.target);observer.unobserve(e.target)}}));document.querySelectorAll('section h2').forEach(h=>observer.observe(h))}\nfunction fallback(){box.innerHTML='<svg viewBox=\"0 0 300 260\" style=\"height:100%\" aria-hidden=\"true\"><g fill=\"#ff77241a\" stroke=\"#ffbd67\"><path d=\"M150 20 245 95 215 195 150 245 80 195 55 95Z M150 20 80 195 245 95 55 95 215 195Z M55 95 150 245 245 95M80 195H215\"/></g></svg>';phase.hidden=true}\nif(!window.THREE)return fallback()\nconst T=THREE,scene=new T.Scene(),camera=new T.PerspectiveCamera(43,1,.1,50)\nlet renderer\ntry{renderer=new T.WebGLRenderer({alpha:true,antialias:true})}catch{return fallback()}\ncamera.position.z=5.8\nrenderer.setPixelRatio(Math.min(devicePixelRatio,1.6));box.replaceChildren(renderer.domElement)\nlet group=new T.Group();scene.add(group)\nconst geo=new T.IcosahedronGeometry(1.55,0),mesh=new T.LineSegments(new T.EdgesGeometry(geo),new T.LineBasicMaterial({color:0xffc879,transparent:true}))\ngroup.add(mesh)\nconst shell=new T.Mesh(geo,new T.MeshNormalMaterial({transparent:true,opacity:.1,flatShading:true,depthWrite:false}));group.add(shell)\nconst core=new T.Mesh(new T.OctahedronGeometry(.64),new T.MeshBasicMaterial({color:0xff983d,wireframe:true,transparent:true}));group.add(core)\nconst N=1600,pts=new Float32Array(N*3),free=pts.slice(),target=pts.slice(),vertices=geo.attributes.position\nfor(let i=0;i<N;i++){let k=i%20*3,r=Math.random(),q=Math.random()**3\nfor(let j=0;j<3;j++){let idx=i*3+j;free[idx]=(Math.random()-.5)*4.2;target[idx]=(1-q)*((1-r)*vertices.array[k*3+j]+r*vertices.array[k*3+3+j])+q*vertices.array[k*3+6+j]}}\nconst shape=new T.BufferGeometry();shape.setAttribute('position',new T.BufferAttribute(pts,3));let dust=new T.Points(shape,new T.PointsMaterial({size:.032,color:0xffbf69,transparent:true,opacity:.87,blending:T.AdditiveBlending}));dust.frustumCulled=false;group.add(dust)\nlet state={f:1,x:.27,y:0},angle=0,last=0,visible=false,id\nfunction paint(){for(let k=0;k<pts.length;k++)pts[k]=free[k]+state.f*(target[k]-free[k]);shape.attributes.position.needsUpdate=true;shell.material.opacity=.095*state.f;core.material.opacity=.85*state.f;core.rotation.y=-angle*2+state.x;mesh.material.opacity=.83*state.f;group.rotation.set(state.x,angle+state.y,.18);renderer.render(scene,camera)}\nfunction animate(props){if(active()&&window.gsap)gsap.to(state,{...props,duration:.85,ease:'power2.out',overwrite:'auto',onUpdate:paint});else{Object.assign(state,props);paint()}}\nrender=()=>{dust.material.color.set([0xffab54,0xff6644,0xffdfac][layer]);animate({f:solid?1:0,x:.27+layer*.57,y:layer*1.2})}\nbox.onpointermove=e=>{if(active()&&e.pointerType==='mouse'){let r=box.getBoundingClientRect();animate({x:(e.clientY-r.top)/r.height-.3,y:(e.clientX-r.left)/r.width*1.5})}}\nfunction tick(t){if(t-last>33){angle+=Math.min(55,t-last)*.00022;last=t;paint()}id=requestAnimationFrame(tick)}\nfunction sync(){cancelAnimationFrame(id);if(!active()){window.gsap?.killTweensOf(state);render()}else if(visible&&!document.hidden)id=requestAnimationFrame(tick)}\nnew ResizeObserver(()=>{camera.aspect=box.clientWidth/box.clientHeight;camera.updateProjectionMatrix();renderer.setSize(box.clientWidth,box.clientHeight,false);paint()}).observe(box)\nnew IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(box)\nnew MutationObserver(sync).observe(motion,{childList:true});document.addEventListener('visibilitychange',sync);paint()\n})()","application/javascript"];
 if(path==='/robots.txt')return ['User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml','text/plain']
 if(path==='/sitemap.xml')return ['<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+['/',...studies.map(s=>s.path)].map(u=>'<url><loc>'+base+u+'</loc></url>').join('')+'</urlset>','application/xml']
 if(path==='/icon.svg')return ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#110a09"/><g fill="none" stroke-width="4"><circle cx="32" cy="32" r="20" stroke="#ff7734"/><ellipse cx="32" cy="32" rx="31" ry="9" transform="rotate(-30 32 32)" stroke="#ffda82"/></g></svg>','image/svg+xml']
-let title='Shetaut Netjer | Verified Continuous Learning for AI Agents',desc='Explore independent AI research on how coding agents reuse tools, verify evidence and adapt to changing code. Read experiments, limitations and C++ source code.',out=html
+let title='Shetaut Netjer | Verified Continuous Learning for AI Agents',desc='Explore independent AI research on how coding agents reuse tools, verify evidence and adapt to changing code. Read experiments, limitations and C++ source code.',out=siteHtml
 if(path==='/'){
 const xy=[[51,38],[137,24],[215,52],[314,35],[357,122],[290,147],[190,128],[98,113],[38,192],[128,206],[76,286],[173,319],[251,247],[344,287]]
 const esc=x=>x.replaceAll('&','&amp;').replaceAll('"','&quot;')
@@ -21,7 +182,7 @@ for(let s of studies)if(s.raw)out=out.replace(s.raw,s.raw.replace(s.link,'<a hre
 else{
 let s=studies.find(x=>x.path===path);if(!s)return ['Page not found','text/plain',404]
 let [name,d,why,test]=s.info;title=name+' · '+s.id+' | Shetaut Netjer';desc=d
-out=html.slice(0,html.indexOf('<main'))+'<main class="wrap paper"><small>'+s.id+' / '+name+'</small><h1>'+s.q+'</h1><p>'+s.p+'</p>'+s.link+'<hr><h2>Why it matters</h2><p>'+why+'</p><h2>Proposed follow-up</h2><p>'+test+'</p>'+(s.id==='PILOT-ARCHIVE'?recentReports:'')+'<hr><a href="#studies">← All findings</a></main>'+html.slice(html.indexOf('<footer'),html.indexOf('<script defer'))+'</body></html>'
+out=siteHtml.slice(0,siteHtml.indexOf('<main'))+'<main class="wrap paper"><small>'+s.id+' / '+name+'</small><h1>'+s.q+'</h1><p>'+s.p+'</p>'+s.link+'<hr><h2>Why it matters</h2><p>'+why+'</p>'+(s.id==='TINY-AYA-18'?detectorNote:'')+'<h2>Proposed follow-up</h2><p>'+test+'</p>'+(s.id==='PILOT-ARCHIVE'?updates+recentReports+reconciledReports:'')+'<hr><a href="#studies">← All findings</a></main>'+html.slice(html.indexOf('<footer'),html.indexOf('<script defer'))+'</body></html>'
 out=out.replaceAll('href="#','href="/#')}
 return [out.replace('<!--meta-->',`<title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${base+path}"><link rel="icon" href="/icon.svg"><meta property="og:type" content="${path==='/'?'website':'article'}"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${base+path}"><meta property="og:site_name" content="Shetaut Netjer"><meta name="twitter:card" content="summary">`),'text/html']}
 export default {fetch(r){let [body,type,status=200]=page(new URL(r.url).pathname);return new Response(r.method==='HEAD'?null:body,{status,headers:{'content-type':type+';charset=utf-8','content-security-policy':"default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'",'referrer-policy':'no-referrer'}})}}
