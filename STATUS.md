@@ -12,3 +12,6 @@ Prepared eight aggregate research reports and index links for COG-CODEX-01/03/04
 
 ## AYA-EVOLVE-01 through 03 · 2026-12-23
 Aya prepared three aggregate reports against 887e388. The publication register and site checks passed with `python3 -I research/check_publication.py` and `node site/check_site.mjs`. Coverage remains the baseline. The independent budget rule was exploratory. Freeze it before evaluating newly generated tests on fresh cases.
+
+## Research reconciliation · 2026-12-24 UTC
+Reconciled completed PTAH-18–29, AYA-EVOLVE-04, MEM-05–10 and factory checkpoints with ChatGPT conversation evidence and live GitHub revisions. Archived integrity manifests passed on the source host. Five sanitized aggregate reports retain negative results and distinguish verified merged source from private experiments, drafts, releases and deployments. No replay rerun or model promotion. Review exact report claims, privacy and public links before integration; website links follow the merged revision.
