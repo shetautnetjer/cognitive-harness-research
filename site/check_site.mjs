@@ -190,7 +190,26 @@ if(!live) {
   assert.throws(()=>validateCurrent(archive.body.replace(priorEvolveLinks[0].url,'https://example.invalid/report')));
 }
 
-const expected=['/',...manifest.map(x=>x.path)].map(p=>origin+p).sort();
+const ptahRoute='/engineering/ptah/';
+const developer=await get(ptahRoute);
+const releaseUrl='https://github.com/shetautnetjer/ptah/releases/download/v0.1.0-alpha.1/';
+function validateDeveloper(res) {
+  assert.equal(res.status,200,'Get Ptah route');
+  const body=removeNonContent(res.body);
+  assert.ok(body.includes('rel="canonical" href="'+origin+ptahRoute+'"'));
+  assert.ok(!/noindex/i.test(res.headers.get('x-robots-tag')||''));
+  assert.ok(body.includes('<h1>Get Ptah</h1>'));
+  for(const name of ['ptah-0.1.0-Linux.tar.gz','SHA256SUMS.txt']) assert.ok(body.includes('href="'+releaseUrl+name+'"'),name);
+  for(const text of ['Linux x86-64','GLIBC_2.34','GLIBCXX_3.4.32','sha256sum -c SHA256SUMS.txt','./bin/ptah --check share/ptah/examples/budget.ptah','./bin/ptah --run share/ptah/examples/budget.ptah share/ptah/examples/current.snapshot --contract share/ptah/examples/host.contract','./bin/ptah --run share/ptah/examples/budget.ptah share/ptah/examples/stale.snapshot --contract share/ptah/examples/host.contract','value 18','null','exit 2','find_package(Ptah REQUIRED)','Ptah::core Ptah::parallel','MITNC-1.0','not a production security boundary','not included in alpha.1','d621e97b63da8227f6ed6edd4db15de430df6ed0','94c480c3e51a437881c97c24888e61e266dc192b']) assert.ok(body.includes(text),text);
+}
+validateDeveloper(developer);
+validateDeveloper(await get('/engineering/ptah'));
+assert.ok(navigable.includes('href="'+ptahRoute+'">Get Ptah</a>'),'homepage Get Ptah navigation');
+if(!live) {
+  assert.throws(()=>validateDeveloper({...developer,body:developer.body.replace(releaseUrl+'SHA256SUMS.txt','https://example.invalid/checksum')}));
+  assert.throws(()=>validateDeveloper({...developer,body:developer.body.replace('not included in alpha.1','included in alpha.1')}));
+}
+const expected=['/',ptahRoute,...manifest.map(x=>x.path)].map(p=>origin+p).sort();
 const actual=[...sitemap.body.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]).sort();
 assert.deepEqual(actual,expected,'sitemap coverage and uniqueness');
 for(let i=0;i<manifest.length;i+=4) {
