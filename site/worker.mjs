@@ -71,6 +71,99 @@ for (const note of fieldNotes) {
     link: '<a href="' + source + '">Read the study notes ↗</a>'
   });
 }
+const currentStudies = [
+  {
+    "id": "PTAH-18–25",
+    "path": "/research/ptah-18-25",
+    "q": "When is incremental checking worthwhile?",
+    "p": "On 5,761 protected records, one changed fault took 8.919 ms incrementally versus 17.150 ms with a fresh index and 40.770 ms with scalar replay. A full replacement favored the fresh index.",
+    "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-18-25.md\">Read the study notes ↗</a>",
+    "info": [
+      "Verification and change",
+      "On 5,761 protected records, one changed fault took 8.919 ms incrementally versus 17.150 ms with a fresh index and 40.770 ms with scalar replay. A full replacement favored the fresh index.",
+      "A separate controlled study found all 49 observed failures with guarded fallback using 537 of 1,265 test runs. Positive reads alone caught 35. Missing observations and untested dependencies require fallback; neither benchmark establishes general safety or end-to-end speed.",
+      "Test new projects and configuration changes with frozen policies. Count full discovery, build and replay costs."
+    ]
+  },
+  {
+    "id": "PTAH-26–29",
+    "path": "/research/ptah-26-29",
+    "q": "When should a coding agent fan out?",
+    "p": "In four controlled C++ client overlays, standard Codex passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
+    "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-26-29.md\">Read the study notes ↗</a>",
+    "info": [
+      "Coding and replay",
+      "In four controlled C++ client overlays, standard Codex passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
+      "Prior pilots showed ties or a deterministic baseline winning. In the latest test, deterministic rules reproduced the hybrid selections on all 64 feature combinations. Input context accounted for most additional team tokens, and cached volume is not monetary cost. The replay-choice library is merged source, not part of the alpha.1 download.",
+      "Evaluate genuinely different task shapes, independently authored checks, and equal evidence and compute budgets."
+    ]
+  },
+  {
+    "id": "AYA-EVOLVE-04",
+    "path": "/research/aya-evolve-04",
+    "q": "Can code generate checks the fixed menu misses?",
+    "p": "Guided generation added 25 confirmed catches on 197 calls, including 21 invisible to the fixed menu. At 99 calls the fixed menu won 13 to 10. The candidate failed its positive threshold.",
+    "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/AYA-EVOLVE-04.md\">Read the study notes ↗</a>",
+    "info": [
+      "Generated checks",
+      "Guided generation added 25 confirmed catches on 197 calls, including 21 invisible to the fixed menu. At 99 calls the fixed menu won 13 to 10. The candidate failed its positive threshold.",
+      "Of 329 planned cases, 304 remained after incomplete or unstable observations were excluded. One exported test behaved differently across Python versions. Prior coverage was retained and the baseline restored; no learned model was promoted.",
+      "Freeze the generation strategy and independently corroborate alerts, including version and acquisition costs."
+    ]
+  },
+  {
+    "id": "MEM-05–07",
+    "path": "/research/mem-05-07",
+    "q": "Can better evidence beat another model call?",
+    "p": "On 18 controlled C++ model/package attempts, the initial patches solved 7. A trained probe specialist and a deterministic boundary strategy each reached 18/18. Learned routing reached 16/18.",
+    "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-05-07.md\">Read the study notes ↗</a>",
+    "info": [
+      "Diagnostic routing",
+      "On 18 controlled C++ model/package attempts, the initial patches solved 7. A trained probe specialist and a deterministic boundary strategy each reached 18/18. Learned routing reached 16/18.",
+      "Earlier synthetic rule replacement was rejected. The retry comparison reuses measured arm outcomes, and the two escalated JSON cases received better diagnostic evidence, so model and evidence effects are not isolated.",
+      "Run a fresh real-task comparison with identical evidence, token budgets and independent verification."
+    ]
+  },
+  {
+    "id": "MEM-08–10",
+    "path": "/research/mem-08-10",
+    "q": "Can a factory verify work that agents agree is done?",
+    "p": "Two isolated repair cycles each matched 65,536 finite integrated inputs. A deliberately weakened condition passed both component suites yet failed 6,350 combined outcomes. The factory withheld acceptance and restored the controlled mutation.",
+    "link": "<a href=\"https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-08-10-FACTORY.md\">Read the study notes ↗</a>",
+    "info": [
+      "Independent software factory",
+      "Two isolated repair cycles each matched 65,536 finite integrated inputs. A deliberately weakened condition passed both component suites yet failed 6,350 combined outcomes. The factory withheld acceptance and restored the controlled mutation.",
+      "A separate Swan draft pilot recovered nine tentative macro call sites. On a small new crate, selective context matched full source at 8/8 with 28,911 vs 29,319 reported tokens. Neither Swan draft has merged; full multi-language qualification is outstanding. The enabled intake is shadow-only.",
+      "Measure real bug repairs, actual escalation costs and end-to-end integration across new repositories."
+    ]
+  }
+];
+for (const s of currentStudies) studies.push(s);
+const priorEvolve = [
+  {
+    "id": "AYA-EVOLVE-01",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2ce94e0879209b5700e3b2a9fc71a69eba85471e/findings/AYA-EVOLVE-01.md",
+    "label": "Replacement lost 22 catches that coverage retained."
+  },
+  {
+    "id": "AYA-EVOLVE-02",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2ce94e0879209b5700e3b2a9fc71a69eba85471e/findings/AYA-EVOLVE-02.md",
+    "label": "A second learned check added seven catches; matched coverage added eight."
+  },
+  {
+    "id": "AYA-EVOLVE-03",
+    "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2ce94e0879209b5700e3b2a9fc71a69eba85471e/findings/AYA-EVOLVE-03.md",
+    "label": "Boros and matched coverage each added 20 catches on 95 calls."
+  }
+];
+const currentResearch = `<section id="current-research" aria-labelledby="current-research-title">
+  <small>Latest research &nbsp; / &nbsp; 24 December 2026</small>
+  <h2 id="current-research-title">Verifying how agents improve</h2>
+  <p>Newly reconciled experiments, including rejected candidates and limits. Merged source, private experiments and draft changes remain distinct.</p>
+  <div class="study-grid">${currentStudies.map(s=>`<a href="${s.path}"><small>${s.id} ↗</small><h3>${s.q}</h3><p>${s.p}</p></a>`).join('')}</div>
+  <div class="links">${priorEvolve.map(r=>`<a href="${r.url}"><small>${r.id}</small><span>${r.label}</span></a>`).join('')}</div>
+  <p><a href="https://github.com/shetautnetjer/ptah/tree/94c480c3e51a437881c97c24888e61e266dc192b">Ptah current source at the reviewed promotion ↗</a> · <a href="https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.1">Earlier experimental alpha.1 download ↗</a></p>
+</section>`;
 const detectorNote = `<h2>Did it notice the change?</h2>
   <p>The detector caught 566 of 1,358 changes, missed 792 and raised 694 false alarms. It spotted 41.7% of changes, and 44.9% of its alarms were correct.</p>
   <h2>What stayed intact?</h2>
@@ -165,9 +258,9 @@ const followOnReports = [
 const reconciledReports = `<div id="reconciled-reports"><h3>Eight follow-on research reports</h3><p>Aggregate findings, including rejected candidates and limits.</p><div class="links">${followOnReports.map(r=>`<a href="${r.url}"><small>${r.id}</small><span>${r.copy}</span></a>`).join('')}</div></div>`;
 const siteHtml = html
   .replace('</style>', updateStyles + '</style>')
-  .replace('<nav>', '<nav><a href="#updates">Latest</a>')
+  .replace('<nav>', '<nav><a href="#current-research">Latest</a>')
   .replace('What we learned next', 'Earlier research reports')
-  .replace('<section id="architecture"', updates + reconciledReports + '<section id="architecture"');
+  .replace('<section id="architecture"', currentResearch + updates + reconciledReports + '<section id="architecture"');
 
 function page(path){if(path==="/universe.js")return ["(()=>{const c=document.querySelector('.cosmos canvas'),g=c?.getContext('2d'),b=document.querySelector('#motion'),logo=c?.nextElementSibling,reduce=matchMedia('(prefers-reduced-motion: reduce)');\nif(!g){if(c)c.hidden=true;let on=!reduce.matches;const sync=()=>{b.textContent=on?'Ⅱ  Pause motion':'▶  Play motion'};b.onclick=()=>{on=!on;sync()};reduce.onchange=()=>{on=!reduce.matches;sync()};sync();return}\nlet seed=96,rand=()=>((seed=seed*16807%2147483647)/2147483647),stars=Array.from({length:360},()=>[rand()*480,rand()*480,rand()**4,rand()*6.28]),dust=Array.from({length:250},()=>[rand()*6.28,rand(),rand(),rand()]),t=9,last=0,on=!reduce.matches,visible=true,id;\nc.width=c.height=960;g.scale(2,2);\nconst clamp=x=>Math.min(1,Math.max(0,x)),smooth=x=>clamp(x)**2*(3-2*clamp(x));\nfunction glow(x,y,r,colors){let a=g.createRadialGradient(x,y,0,x,y,r);colors.forEach(([p,k])=>a.addColorStop(p,k));g.fillStyle=a;g.fillRect(x-r,y-r,2*r,2*r)}\nfunction draw(){\ng.clearRect(0,0,480,480);let u=t-5,m=smooth((u-.2)/1.2)*(1-smooth((t-13)/2));logo.style.opacity=m;\nfor(let [x,y,r,a] of stars){g.globalAlpha=(.62+.32*Math.sin(t*1.2+a))*(.35+.65*r);g.fillStyle='#ffe5bb';g.fillRect((x+t*r*.8)%480,y,.55+1.6*r,.55+1.6*r)}\ng.save();g.translate(240,240);g.rotate(-.43);g.globalCompositeOperation='lighter';\nfunction pos(q,i){let f=clamp(q/5),a=2.6+3*f+1.3*f**4+i*Math.PI,R=193*(1-f)**.74;return [Math.cos(a)*R,Math.sin(a)*R*.78]}\nif(u<.45)for(let i=0;i<2;i++){let [x,y]=pos(t,i),r=i?27:34;g.globalAlpha=smooth(t*2)*(1-smooth(u/.45));for(let j=1;j<70;j++){let [a,h]=pos(t-j*.014,i);g.fillStyle='rgba(255,95,12,'+(.026*(1-j/70))+')';g.beginPath();g.arc(a,h,r*(1-j/74),0,7);g.fill()}\nglow(x,y,r*3.1,[[0,'#fff7c4'],[.2,'#ffcf66'],[.31,i?'#ff5214':'#ffb020'],[.34,'#ed38047a'],[.7,'#ef380019'],[1,'#ed380000']]);\nfor(let [a,v,k] of dust){let q=a+t*(i?1:-1),z=Math.sqrt(v)*r;g.fillStyle='rgba(255,228,125,.55)';g.fillRect(x+z*Math.cos(q),y+z*Math.sin(q),1+k*2,1+k)}}\nif(u>0){g.globalAlpha=(1-smooth((u-0.12)/1.1)) *smooth(u/.14);glow(0,0,202,[[0,'#fffdea'],[.21,'#ffb447'],[.6,'#f83c003d'],[1,'#ee220000']]);g.globalAlpha=(1-smooth(u/2.1))*smooth(u/.2);g.strokeStyle='#ffb45c';g.lineWidth=2;g.beginPath();g.arc(0,0,205*(1-Math.exp(-u*1.7)),0,7);g.stroke();\nfor(let [a,v,k,j] of dust){let w=1-Math.exp(-u*2),q=a+u*(1.5-v),r=w*(40+v*191);g.globalAlpha=smooth(u/.3)*(1-smooth((u-5)/4))*(.5+.45*Math.sin(q+j));g.strokeStyle=j>.5?'#ffe89a':'#ff6317';g.lineWidth=.5+j;g.beginPath();g.ellipse(0,0,r,r*(1-smooth(u/2)*(.63+k*.24)),0,q,q+.04+k*.13);g.stroke()}}\ng.restore();g.globalAlpha=1}\nfunction frame(n){if(!on||!visible||document.hidden)return;if(n-last>=32){t=(t+(last?Math.min(70,n-last):0)/1000)%15;draw();last=n}id=requestAnimationFrame(frame)}\nfunction sync(){cancelAnimationFrame(id);last=0;b.textContent=on?'Ⅱ  Pause motion':'▶  Play motion';if(on)id=requestAnimationFrame(frame)}\nb.onclick=()=>{on=!on;sync()};reduce.onchange=()=>{on=!reduce.matches;if(!on){t=10;draw()}sync()};new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(c);document.addEventListener('visibilitychange',sync);if(!on)t=10;draw();sync()})();;\n(()=>{\nconst $=s=>document.querySelector(s),reduce=matchMedia('(prefers-reduced-motion: reduce)'),motion=$('#motion'),box=$('#lattice'),phase=$('#phase')\nlet active=()=>!motion.textContent.includes('Play'),layer=0,solid=true,render=()=>{}\nfunction reveal(el){if(active()&&window.gsap)gsap.fromTo(el,{opacity:.5,y:10},{opacity:1,y:0,duration:.45,overwrite:true})}\nconst copy=[$('#explain').textContent,'System 1 estimates what to check next. A small model might flag an unfamiliar request and suggest retrieving more evidence.','System 2 weighs conflicting explanations. A language model can propose a new test, then send its claim back for verification.']\ndocument.querySelectorAll('#layers button').forEach((b,i,all)=>b.onclick=()=>{layer=i;all.forEach(a=>a.setAttribute('aria-pressed',a===b));$('#explain').textContent=copy[i];reveal($('#explain'));render()})\nphase.onclick=()=>{solid=!solid;phase.setAttribute('aria-pressed',solid);phase.textContent=solid?'Release particles ↗':'Form crystal ↙';render()}\nlet dots=document.querySelectorAll('#chart a')\nfunction select(a){dots.forEach(d=>d.setAttribute('aria-current',d===a));$('#paper small').textContent=a.dataset.id;$('#paper h3').textContent=a.title;$('#paper p').textContent=a.dataset.result;$('#paper a').href=a.href;reveal($('#paper'))}\ndots.forEach(a=>a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();select(a)})\nselect(dots[0])\nif(active()&&window.gsap){gsap.from('.hero h1',{y:22,opacity:.35,duration:1,ease:'power3.out'});let observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){reveal(e.target);observer.unobserve(e.target)}}));document.querySelectorAll('section h2').forEach(h=>observer.observe(h))}\nfunction fallback(){box.innerHTML='<svg viewBox=\"0 0 300 260\" style=\"height:100%\" aria-hidden=\"true\"><g fill=\"#ff77241a\" stroke=\"#ffbd67\"><path d=\"M150 20 245 95 215 195 150 245 80 195 55 95Z M150 20 80 195 245 95 55 95 215 195Z M55 95 150 245 245 95M80 195H215\"/></g></svg>';phase.hidden=true}\nif(!window.THREE)return fallback()\nconst T=THREE,scene=new T.Scene(),camera=new T.PerspectiveCamera(43,1,.1,50)\nlet renderer\ntry{renderer=new T.WebGLRenderer({alpha:true,antialias:true})}catch{return fallback()}\ncamera.position.z=5.8\nrenderer.setPixelRatio(Math.min(devicePixelRatio,1.6));box.replaceChildren(renderer.domElement)\nlet group=new T.Group();scene.add(group)\nconst geo=new T.IcosahedronGeometry(1.55,0),mesh=new T.LineSegments(new T.EdgesGeometry(geo),new T.LineBasicMaterial({color:0xffc879,transparent:true}))\ngroup.add(mesh)\nconst shell=new T.Mesh(geo,new T.MeshNormalMaterial({transparent:true,opacity:.1,flatShading:true,depthWrite:false}));group.add(shell)\nconst core=new T.Mesh(new T.OctahedronGeometry(.64),new T.MeshBasicMaterial({color:0xff983d,wireframe:true,transparent:true}));group.add(core)\nconst N=1600,pts=new Float32Array(N*3),free=pts.slice(),target=pts.slice(),vertices=geo.attributes.position\nfor(let i=0;i<N;i++){let k=i%20*3,r=Math.random(),q=Math.random()**3\nfor(let j=0;j<3;j++){let idx=i*3+j;free[idx]=(Math.random()-.5)*4.2;target[idx]=(1-q)*((1-r)*vertices.array[k*3+j]+r*vertices.array[k*3+3+j])+q*vertices.array[k*3+6+j]}}\nconst shape=new T.BufferGeometry();shape.setAttribute('position',new T.BufferAttribute(pts,3));let dust=new T.Points(shape,new T.PointsMaterial({size:.032,color:0xffbf69,transparent:true,opacity:.87,blending:T.AdditiveBlending}));dust.frustumCulled=false;group.add(dust)\nlet state={f:1,x:.27,y:0},angle=0,last=0,visible=false,id\nfunction paint(){for(let k=0;k<pts.length;k++)pts[k]=free[k]+state.f*(target[k]-free[k]);shape.attributes.position.needsUpdate=true;shell.material.opacity=.095*state.f;core.material.opacity=.85*state.f;core.rotation.y=-angle*2+state.x;mesh.material.opacity=.83*state.f;group.rotation.set(state.x,angle+state.y,.18);renderer.render(scene,camera)}\nfunction animate(props){if(active()&&window.gsap)gsap.to(state,{...props,duration:.85,ease:'power2.out',overwrite:'auto',onUpdate:paint});else{Object.assign(state,props);paint()}}\nrender=()=>{dust.material.color.set([0xffab54,0xff6644,0xffdfac][layer]);animate({f:solid?1:0,x:.27+layer*.57,y:layer*1.2})}\nbox.onpointermove=e=>{if(active()&&e.pointerType==='mouse'){let r=box.getBoundingClientRect();animate({x:(e.clientY-r.top)/r.height-.3,y:(e.clientX-r.left)/r.width*1.5})}}\nfunction tick(t){if(t-last>33){angle+=Math.min(55,t-last)*.00022;last=t;paint()}id=requestAnimationFrame(tick)}\nfunction sync(){cancelAnimationFrame(id);if(!active()){window.gsap?.killTweensOf(state);render()}else if(visible&&!document.hidden)id=requestAnimationFrame(tick)}\nnew ResizeObserver(()=>{camera.aspect=box.clientWidth/box.clientHeight;camera.updateProjectionMatrix();renderer.setSize(box.clientWidth,box.clientHeight,false);paint()}).observe(box)\nnew IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()}).observe(box)\nnew MutationObserver(sync).observe(motion,{childList:true});document.addEventListener('visibilitychange',sync);paint()\n})()","application/javascript"];
 if(path==='/robots.txt')return ['User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml','text/plain']
@@ -182,7 +275,7 @@ for(let s of studies)if(s.raw)out=out.replace(s.raw,s.raw.replace(s.link,'<a hre
 else{
 let s=studies.find(x=>x.path===path);if(!s)return ['Page not found','text/plain',404]
 let [name,d,why,test]=s.info;title=name+' · '+s.id+' | Shetaut Netjer';desc=d
-out=siteHtml.slice(0,siteHtml.indexOf('<main'))+'<main class="wrap paper"><small>'+s.id+' / '+name+'</small><h1>'+s.q+'</h1><p>'+s.p+'</p>'+s.link+'<hr><h2>Why it matters</h2><p>'+why+'</p>'+(s.id==='TINY-AYA-18'?detectorNote:'')+'<h2>Proposed follow-up</h2><p>'+test+'</p>'+(s.id==='PILOT-ARCHIVE'?updates+recentReports+reconciledReports:'')+'<hr><a href="#studies">← All findings</a></main>'+html.slice(html.indexOf('<footer'),html.indexOf('<script defer'))+'</body></html>'
+out=siteHtml.slice(0,siteHtml.indexOf('<main'))+'<main class="wrap paper"><small>'+s.id+' / '+name+'</small><h1>'+s.q+'</h1><p>'+s.p+'</p>'+s.link+'<hr><h2>Why it matters</h2><p>'+why+'</p>'+(s.id==='TINY-AYA-18'?detectorNote:'')+'<h2>Proposed follow-up</h2><p>'+test+'</p>'+(s.id==='PILOT-ARCHIVE'?currentResearch+updates+recentReports+reconciledReports:'')+'<hr><a href="#studies">← All findings</a></main>'+html.slice(html.indexOf('<footer'),html.indexOf('<script defer'))+'</body></html>'
 out=out.replaceAll('href="#','href="/#')}
 return [out.replace('<!--meta-->',`<title>${title}</title><meta name="description" content="${desc}"><link rel="canonical" href="${base+path}"><link rel="icon" href="/icon.svg"><meta property="og:type" content="${path==='/'?'website':'article'}"><meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:url" content="${base+path}"><meta property="og:site_name" content="Shetaut Netjer"><meta name="twitter:card" content="summary">`),'text/html']}
 export default {fetch(r){let [body,type,status=200]=page(new URL(r.url).pathname);return new Response(r.method==='HEAD'?null:body,{status,headers:{'content-type':type+';charset=utf-8','content-security-policy':"default-src 'none'; script-src 'self' https://cdn.jsdelivr.net; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'",'referrer-policy':'no-referrer'}})}}

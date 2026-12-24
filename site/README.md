@@ -21,3 +21,7 @@ Five approved study pages and eight follow-on reports link exact merged report r
 ## Accuracy and resilience review · 24 December 2026 UTC
 
 Clarify denominators, utility and detector attribution, and evaluated-node vs operation count without changing any experimental result. Pin previously mutable study evidence links to the audited source revision. Guard unavailable 2D canvas initialization so the architecture, atlas previews and static/WebGL crystal path still initialize; exercise the null-context negative control in offline CI. No analytics, CSP or other infrastructure settings are changed.
+
+## Reconciliation · 24 December 2026 UTC
+
+Five additional study routes link pinned aggregate reports at 36b0219ec84219d27c512cf2dc2615493b109c67. The new section also links all three previously merged AYA-EVOLVE reports; 14 original atlas entries, 23 earlier routes, evidence controls and alpha.1 release remain. Local and live tests require the new visible cards, pinned evidence and 29 sitemap entries. No infrastructure, runtime model or analytics changes.

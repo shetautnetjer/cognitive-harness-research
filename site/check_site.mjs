@@ -172,6 +172,24 @@ if(!live) {
   assert.throws(()=>validateRecent(home.body.replace(latestReports[0].copy,'')));
   assert.throws(()=>validateRecent(archive.body.replace(latestReports[7].url,'https://example.invalid/report')));
 }
+const currentPaths = ["/research/ptah-18-25", "/research/ptah-26-29", "/research/aya-evolve-04", "/research/mem-05-07", "/research/mem-08-10"];
+const priorEvolveLinks = [{"id": "AYA-EVOLVE-01", "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2ce94e0879209b5700e3b2a9fc71a69eba85471e/findings/AYA-EVOLVE-01.md", "label": "Replacement lost 22 catches that coverage retained."}, {"id": "AYA-EVOLVE-02", "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2ce94e0879209b5700e3b2a9fc71a69eba85471e/findings/AYA-EVOLVE-02.md", "label": "A second learned check added seven catches; matched coverage added eight."}, {"id": "AYA-EVOLVE-03", "url": "https://github.com/shetautnetjer/cognitive-harness-research/blob/2ce94e0879209b5700e3b2a9fc71a69eba85471e/findings/AYA-EVOLVE-03.md", "label": "Boros and matched coverage each added 20 catches on 95 calls."}];
+function validateCurrent(body) {
+  const visible=removeNonContent(body);
+  const section=visible.match(/<section id="current-research"[^>]*>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(section,'current research section');
+  assert.ok(section.includes('Merged source, private experiments and draft changes remain distinct.'));
+  for(const path of currentPaths) assert.ok(section.includes('href="'+path+'"'),path+' current research link');
+  for(const r of priorEvolveLinks) assert.ok(section.includes('href="'+r.url+'"><small>'+r.id+'</small><span>'+r.label+'</span>'),r.id+' pinned report');
+  assert.ok(section.includes('94c480c3e51a437881c97c24888e61e266dc192b')&&section.includes('Earlier experimental alpha.1 download'));
+}
+validateCurrent(home.body);
+validateCurrent(archive.body);
+if(!live) {
+  assert.throws(()=>validateCurrent(home.body.replace('href="'+currentPaths[0]+'"','href="/"')));
+  assert.throws(()=>validateCurrent(archive.body.replace(priorEvolveLinks[0].url,'https://example.invalid/report')));
+}
+
 const expected=['/',...manifest.map(x=>x.path)].map(p=>origin+p).sort();
 const actual=[...sitemap.body.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]).sort();
 assert.deepEqual(actual,expected,'sitemap coverage and uniqueness');
