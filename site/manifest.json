@@ -159,5 +159,40 @@
     "heading": "Can a learned policy beat a simple search rule?",
     "summary": "Boros and a simple uncertainty rule each answered 29 of 30 binary questions correctly and deferred one. A separate memory condition reused two facts and reached the same score.",
     "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/a1f4e3cdfc6456d08a8a01eff506e22deab6b1ba/findings/2026-12-23-revising-evidence.md#cog-08"
+  },
+  {
+    "id": "PTAH-18–25",
+    "path": "/research/ptah-18-25",
+    "heading": "When is incremental checking worthwhile?",
+    "summary": "On 5,761 protected records, one changed fault took 8.919 ms incrementally versus 17.150 ms with a fresh index and 40.770 ms with scalar replay. A full replacement favored the fresh index.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-18-25.md"
+  },
+  {
+    "id": "PTAH-26–29",
+    "path": "/research/ptah-26-29",
+    "heading": "When should a coding agent fan out?",
+    "summary": "In four controlled C++ client overlays, the standard approach passed 48/96 hidden checks; coverage plus Boros passed 96/96 using 53,184 reported tokens. The split team also passed 96/96 and used 105,533 tokens.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-26-29.md"
+  },
+  {
+    "id": "AYA-EVOLVE-04",
+    "path": "/research/aya-evolve-04",
+    "heading": "Can code generate checks the fixed menu misses?",
+    "summary": "Guided generation added 25 confirmed catches on 197 calls, including 21 invisible to the fixed menu. At 99 calls the fixed menu won 13 to 10. The candidate failed its positive threshold.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/AYA-EVOLVE-04.md"
+  },
+  {
+    "id": "MEM-05–07",
+    "path": "/research/mem-05-07",
+    "heading": "Can better evidence beat another model call?",
+    "summary": "On 18 controlled C++ model/package attempts, the initial patches solved 7. A trained probe specialist and a deterministic boundary strategy each reached 18/18. Learned routing reached 16/18.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-05-07.md"
+  },
+  {
+    "id": "MEM-08–10",
+    "path": "/research/mem-08-10",
+    "heading": "Can a factory verify work that agents agree is done?",
+    "summary": "Two isolated repair cycles each matched 65,536 finite integrated inputs. A deliberately weakened condition passed both component suites yet failed 6,350 combined outcomes. The factory withheld acceptance and restored the controlled mutation.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-08-10-FACTORY.md"
   }
 ]
