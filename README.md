@@ -108,6 +108,7 @@ These bounded reports reconcile completed experiments without retelling private 
 - [Tiny Aya 13-MV–16](findings/TINY-AYA-13-MV-16.md) · computation, delayed value and reopening hypotheses.
 - [Ptah 15–17](findings/PTAH-15-17.md) · complete evidence, bounded multicore and incremental checks; [released alpha](https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.1).
 - [Software factory qualification](findings/FACTORY-RESEARCH-01.md) · packaging, composition, independent negative controls and measured local optimization.
+- [Revising evidence](findings/2026-12-23-revising-evidence.md) · Tiny Aya 17–18, EVOLVE-ULTRA-04, COG-08 and PTAH-08; fresh observations, directional transfer and retained negative findings.
 
 
 - [Cognitive development pilot archive](findings/2026-12-22-cognitive-development-pilots.md) — AL, BSL, B-SPEC, NeDO and Tiny Aya 01–05 checkpoint summaries; scope and negative results retained. These archived notes are not new website articles or independent replications.
