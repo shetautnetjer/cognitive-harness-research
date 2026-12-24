@@ -25,3 +25,7 @@ Clarify denominators, utility and detector attribution, and evaluated-node vs op
 ## Reconciliation · 24 December 2026 UTC
 
 Five additional study routes link pinned aggregate reports at 36b0219ec84219d27c512cf2dc2615493b109c67. The new section also links all three previously merged AYA-EVOLVE reports; 14 original atlas entries, 23 earlier routes, evidence controls and alpha.1 release remain. Local and live tests require the new visible cards, pinned evidence and 29 sitemap entries. No infrastructure, runtime model or analytics changes.
+
+## Get Ptah developer page · 24 December 2026 UTC
+
+Owner approved promoting the dedicated developer page to the public domain without replacing the research library. The canonical route is /engineering/ptah/; the slashless route resolves the same content. The existing 28 study/archive pages, 14 atlas entries, evidence links and motion controls remain. Release documentation is pinned to d621e97b63da8227f6ed6edd4db15de430df6ed0; the later reviewed source snapshot 94c480c3e51a437881c97c24888e61e266dc192b is distinguished from the downloadable binary. The package and checksum were downloaded and checked, current and stale CLI examples exercised, and the installed C++20 example compiled and run. The original license remains unchanged. No new release, private preview access change or infrastructure configuration change.
