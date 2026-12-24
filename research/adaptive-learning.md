@@ -38,7 +38,7 @@ Both test configurations use the same SDK. The 25 manifest entries matched. Pass
 
 [Boros memory retention](https://shetautnetjer.org/research/bsl-07) · When can we discard event order?
 
-Five memory policies made 43,200 decisions over 60 synthetic archives. All 10,800 decisions on familiar questions agreed with replay. The original 74 counters abstained on every novel question.
+Five memory policies made 43,200 decisions across 60 synthetic archives, 48 questions per archive and three repeated prices. All 10,800 familiar-question decisions agreed with replay. The original 74 counters abstained on every novel question.
 
 For eight-bit inputs and binary labels, counting each input and label pair preserves the error total for any deterministic binary rule on those inputs. The counts cannot tell us when an error occurred. All archives were kept.
 

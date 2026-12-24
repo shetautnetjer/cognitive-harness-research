@@ -1,4 +1,5 @@
 """Check the public research register without access to private workspaces."""
+import json
 import re
 import sys
 from pathlib import Path
@@ -24,6 +25,12 @@ for section in sections:
     papers[slug] = section.split("\n\n")[2]
 if set(papers) != expected:
     sys.exit("Review changes to the published study list")
+# The public register and versioned site must agree before deployment.
+manifest = json.loads((root / "site/manifest.json").read_text())
+site_summaries = {item["id"].lower(): item["summary"] for item in manifest}
+for slug, summary in papers.items():
+    if site_summaries.get(slug) != summary:
+        sys.exit(f"Research register/site summary mismatch for {slug}")
 for folder in (root / "findings").iterdir():
     if folder.is_dir() and folder.name.lower() not in legacy | expected | archive:
         sys.exit(f"New findings need publication review: {folder.name}")
