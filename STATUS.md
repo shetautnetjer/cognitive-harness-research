@@ -22,3 +22,7 @@ After the authorized site promotion, the full live manifest passed; the legacy p
 ## SITE-GET-PTAH-01 · 2026-12-24 UTC
 
 Aya owns the public developer page for maintainer Khamani. Base 98e548ad94f3daf11a6221511dcc087e5f4014d3. Verified the existing alpha.1 release SHA-256, current fixture value 18, stale deferral exit 2 and installed C++20 example output 2 4 6. Added canonical Get Ptah route, global navigation, release-specific documentation and explicit limitations. All 28 research pages preserved. Offline regression checks initially failed on the missing route, now pass. Review exact source, browser behavior and CI before merging; deploy only exact merged Worker and verify actual live route.
+
+## SITE-SEO-SYNC-01 · 2026-12-25 UTC
+
+Refresh the Ptah developer download links to the verified alpha.2 package and LANG alpha.1 source; add the public engineering index, unique search metadata, JSON-LD and CI checks. The inventory pins six public main heads and 45 pre-existing merged report files, not private experimental results or newer packages. Source refresh is deterministic and idempotent, with the findings-only pin preventing website merge loops. Owner Aya for Khamani; source acceptance requires the protected CI gates and live deploy verification separately.
