@@ -7,6 +7,12 @@ const snapshot=JSON.parse(await readFile(new URL('./public-source.json',import.m
 const live=process.argv.includes('--live');
 async function get(p){const req=new Request(origin+p,{signal:AbortSignal.timeout(20000),headers:{'User-Agent':'ShetautResearchCI/1.0'}});const res=live?await fetch(req):await worker.fetch(req);return {status:res.status,body:await res.text()}}
 const routes=['/','/engineering/','/engineering/ptah/',...manifest.map(x=>x.path)];
+function validateStructured(b,p){
+ const blocks=[...b.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+ assert.equal(blocks.length,1,p+' exactly one JSON-LD block');
+ const obj=JSON.parse(blocks[0][1]);assert.equal(obj.url,origin+p);assert.equal(obj['@context'],'https://schema.org');
+ assert.equal(obj['@type'],p==='/'?'WebSite':p.startsWith('/research/')?'Article':'WebPage');
+}
 const titles=new Set(), descriptions=new Set();
 for (const p of routes){
  const r=await get(p);assert.equal(r.status,200,p+' indexable');
@@ -14,7 +20,7 @@ for (const p of routes){
  assert.equal(t?.length,1,p+' unique title tag');assert.equal(d?.length,1,p+' unique description tag');
  assert.ok(!titles.has(t[0]),p+' duplicate title');titles.add(t[0]);assert.ok(!descriptions.has(d[0]),p+' duplicate description');descriptions.add(d[0]);
  assert.equal((b.match(/rel="canonical"/g)||[]).length,1);assert.ok(b.includes('rel="canonical" href="'+origin+p+'"'));
- const ld=b.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);assert.ok(ld,p+' JSON-LD');const obj=JSON.parse(ld[1]);assert.equal(obj.url,origin+p);assert.equal(obj['@context'],'https://schema.org');
+ validateStructured(b,p);
 }
 const engineering=(await get('/engineering/')).body;
 for(const r of snapshot.repositories){assert.ok(engineering.includes('https://github.com/shetautnetjer/'+r.name+'/tree/'+r.sha),r.name+' exact main source');}
@@ -24,5 +30,6 @@ const sitemap=(await get('/sitemap.xml')).body;
 for (const p of routes) assert.ok(sitemap.includes('<loc>'+origin+p+'</loc>'));
 assert.ok(sitemap.includes('<loc>'+origin+'/engineering/</loc><lastmod>'+snapshot.updated+'</lastmod>'));
 const home=(await get('/')).body;assert.ok(home.includes('href="/engineering/"'));
+if(!live)assert.throws(()=>validateStructured(home+'<script type="application/ld+json">{"url":"https://example.invalid"}</script>','/'));
 assert.equal((await get('/missing-path')).status,404);
 console.log('SEO: '+routes.length+' distinct canonical pages, JSON-LD, public source and report links validated.');

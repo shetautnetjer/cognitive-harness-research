@@ -16,17 +16,22 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: 0
       - run: python3 -I research/check_publication.py
       - name: Check versioned website routes and visible content
         run: |
           python3 -I site/sync_public.py
+          python3 -B -I site/test_sync_public.py
           node site/check_site.mjs
           node site/check_seo.mjs
       - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python3 -I research/check_publication.py --live
       - if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        name: Verify live website against the full manifest
+        name: Verify live website against the full manifest and GitHub main
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          python3 -I site/sync_public.py --check-fresh
           node site/check_site.mjs --live
           node site/check_seo.mjs --live
 
