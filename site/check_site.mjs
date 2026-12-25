@@ -93,15 +93,16 @@ function validatePtah(body) {
   const content=removeNonContent(body);
   const block=content.split('<section id=code>')[1]?.split('</section>')[0];
   assert.ok(block,'code section');
-  const release='https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.1';
-  assert.ok(block.includes('href="'+release+'">Ptah v0.1.0-alpha.1 ↗'),'primary Ptah release card');
+  const release='https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.2';
+  assert.ok(block.includes('href="https://github.com/shetautnetjer/LANG/releases/tag/v0.1.0-alpha.1">LANG v0.1.0-alpha.1 ↗'),'paired LANG CPU source card');
+  assert.ok(block.includes('href="'+release+'">Ptah v0.1.0-alpha.2 ↗'),'primary Ptah release card');
   assert.ok(block.includes('Linux x86-64') && block.includes('verified value 18') && block.includes('stale evidence returns no value'),'release demo and platform');
   assert.ok(block.includes('https://github.com/shetautnetjer/cognitive-sdk/tree/f46536614e3ca285a7c58807fb5163f95c7f38ee') && block.includes('historical unmerged SDK draft'),'historical SDK draft and exact revision');
   assert.ok(block.includes('experimental prerelease') && block.includes('not a production security boundary'),'scope limits');
 }
 validatePtah(home.body);
 if(!live) {
-  assert.throws(()=>validatePtah(home.body.replace('Ptah v0.1.0-alpha.1 ↗','Old SDK draft')));
+  assert.throws(()=>validatePtah(home.body.replace('Ptah v0.1.0-alpha.2 ↗','Old SDK draft')));
   assert.throws(()=>validatePtah(home.body.replace('historical unmerged SDK draft','current language')));
 }
 const archive=await get('/research/cognitive-development-pilots');
@@ -192,15 +193,20 @@ if(!live) {
 
 const ptahRoute='/engineering/ptah/';
 const developer=await get(ptahRoute);
-const releaseUrl='https://github.com/shetautnetjer/ptah/releases/download/v0.1.0-alpha.1/';
+const releaseUrl='https://github.com/shetautnetjer/ptah/releases/download/v0.1.0-alpha.2/';
+const releasedRevision='49b46c22e40bbf5b3db8c068e8fadf86eaccf746';
 function validateDeveloper(res) {
   assert.equal(res.status,200,'Get Ptah route');
   const body=removeNonContent(res.body);
   assert.ok(body.includes('rel="canonical" href="'+origin+ptahRoute+'"'));
   assert.ok(!/noindex/i.test(res.headers.get('x-robots-tag')||''));
   assert.ok(body.includes('<h1>Get Ptah</h1>'));
-  for(const name of ['ptah-0.1.0-Linux.tar.gz','SHA256SUMS.txt']) assert.ok(body.includes('href="'+releaseUrl+name+'"'),name);
-  for(const text of ['Linux x86-64','GLIBC_2.34','GLIBCXX_3.4.32','sha256sum -c SHA256SUMS.txt','./bin/ptah --check share/ptah/examples/budget.ptah','./bin/ptah --run share/ptah/examples/budget.ptah share/ptah/examples/current.snapshot --contract share/ptah/examples/host.contract','./bin/ptah --run share/ptah/examples/budget.ptah share/ptah/examples/stale.snapshot --contract share/ptah/examples/host.contract','value 18','null','exit 2','find_package(Ptah REQUIRED)','Ptah::core Ptah::parallel','MITNC-1.0','not a production security boundary','not included in alpha.1','d621e97b63da8227f6ed6edd4db15de430df6ed0','94c480c3e51a437881c97c24888e61e266dc192b']) assert.ok(body.includes(text),text);
+  for(const name of ['ptah-0.1.0-alpha.2-Linux-x86_64.tar.gz','SHA256SUMS.txt']) assert.ok(body.includes('href="'+releaseUrl+name+'"'),name);
+  assert.ok(body.includes('href="https://github.com/shetautnetjer/ptah/releases/tag/v0.1.0-alpha.2">Release notes'));
+  for(const path of ['docs/ptah-language.md','docs/parallel.md','docs/incremental.md','docs/inventories.md','LICENSE']) assert.ok(body.includes('href="https://github.com/shetautnetjer/ptah/blob/'+releasedRevision+'/'+path+'"'),path+' release revision');
+  assert.ok(body.includes('href="https://github.com/shetautnetjer/LANG/releases/tag/v0.1.0-alpha.1">LANG source release and setup'));
+  assert.ok(!body.includes('releases/download/v0.1.0-alpha.1/'),'no stale primary developer assets');
+  for(const text of ['Ubuntu 24.04 Linux x86-64','libgit2.so.1.7','did not load there','tar -xzf ptah-0.1.0-alpha.2-Linux-x86_64.tar.gz','cd ptah-0.1.0-Linux','sha256sum -c SHA256SUMS.txt','./bin/ptah --check share/ptah/examples/budget.ptah','./bin/ptah --run share/ptah/examples/budget.ptah share/ptah/examples/current.snapshot --contract share/ptah/examples/host.contract','./bin/ptah --run share/ptah/examples/budget.ptah share/ptah/examples/stale.snapshot --contract share/ptah/examples/host.contract','value 18','null','exit 2','find_package(Ptah REQUIRED)','Ptah::core Ptah::parallel','MITNC-1.0','not a production security boundary','not included in alpha.1','d621e97b63da8227f6ed6edd4db15de430df6ed0',releasedRevision,'not a prebuilt binary','Separate archive and checksum']) assert.ok(body.includes(text),text);
 }
 validateDeveloper(developer);
 validateDeveloper(await get('/engineering/ptah'));
@@ -208,8 +214,10 @@ assert.ok(navigable.includes('href="'+ptahRoute+'">Get Ptah</a>'),'homepage Get 
 if(!live) {
   assert.throws(()=>validateDeveloper({...developer,body:developer.body.replace(releaseUrl+'SHA256SUMS.txt','https://example.invalid/checksum')}));
   assert.throws(()=>validateDeveloper({...developer,body:developer.body.replace('not included in alpha.1','included in alpha.1')}));
+  assert.throws(()=>validateDeveloper({...developer,body:developer.body.replace(releasedRevision+'/docs/parallel.md','d621e97b63da8227f6ed6edd4db15de430df6ed0/docs/parallel.md')}));
+  assert.throws(()=>validateDeveloper({...developer,body:developer.body.replace('tar -xzf ptah-0.1.0-alpha.2-Linux-x86_64.tar.gz','tar -xzf ptah-0.1.0-Linux.tar.gz')}));
 }
-const expected=['/',ptahRoute,...manifest.map(x=>x.path)].map(p=>origin+p).sort();
+const expected=['/','/engineering/',ptahRoute,...manifest.map(x=>x.path)].map(p=>origin+p).sort();
 const actual=[...sitemap.body.matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]).sort();
 assert.deepEqual(actual,expected,'sitemap coverage and uniqueness');
 for(let i=0;i<manifest.length;i+=4) {
