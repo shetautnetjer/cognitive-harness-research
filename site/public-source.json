@@ -1,0 +1,79 @@
+{
+  "repositories": [
+    {
+      "name": "ptah",
+      "sha": "54e5058be73e7a4284036b1c9c962ca900908c4e"
+    },
+    {
+      "name": "LANG",
+      "sha": "f98ea3f0357dee30aa57897fe5eea29f185e289c"
+    },
+    {
+      "name": "cognitive-sdk",
+      "sha": "ad8b5dfaf91cf4e6c9c03273f8386a75371c76e0"
+    },
+    {
+      "name": "cognitive-harness",
+      "sha": "7a2165f128a3c156fd78a5716722d623b8027fda"
+    },
+    {
+      "name": "Swan",
+      "sha": "a6f355a6c79f559286a1a2d3e84f694d8a15e680"
+    },
+    {
+      "name": "spread-wings",
+      "sha": "78510a06f47ffd3e54dbf19885a472b7660e85fd"
+    }
+  ],
+  "reports": {
+    "sha": "36b0219ec84219d27c512cf2dc2615493b109c67",
+    "paths": [
+      "findings/2026-12-16-local-experiments.md",
+      "findings/2026-12-20-retention-recursion-memory.md",
+      "findings/2026-12-22-cognitive-development-pilots.md",
+      "findings/2026-12-23-revising-evidence.md",
+      "findings/AYA-EVOLVE-01.md",
+      "findings/AYA-EVOLVE-02.md",
+      "findings/AYA-EVOLVE-03.md",
+      "findings/AYA-EVOLVE-04.md",
+      "findings/BSL-09-boros-search.md",
+      "findings/BSL-09-ultra-adaptation.md",
+      "findings/COG-CODEX-01.md",
+      "findings/COG-CODEX-02.md",
+      "findings/COG-CODEX-03.md",
+      "findings/COG-CODEX-04.md",
+      "findings/EVOLVE-ULTRA-01.md",
+      "findings/EVOLVE-ULTRA-02-03.md",
+      "findings/FACTORY-RESEARCH-01.md",
+      "findings/MEM-03-04.md",
+      "findings/MEM-05-07.md",
+      "findings/MEM-08-10-FACTORY.md",
+      "findings/MEM-CURATE-01.md",
+      "findings/PTAH-02.md",
+      "findings/PTAH-03.md",
+      "findings/PTAH-05.md",
+      "findings/PTAH-06.md",
+      "findings/PTAH-07.md",
+      "findings/PTAH-08.md",
+      "findings/PTAH-09.md",
+      "findings/PTAH-10.md",
+      "findings/PTAH-11.md",
+      "findings/PTAH-12.md",
+      "findings/PTAH-13.md",
+      "findings/PTAH-14.md",
+      "findings/PTAH-15-17.md",
+      "findings/PTAH-18-25.md",
+      "findings/PTAH-26-29.md",
+      "findings/QOC-01.md",
+      "findings/TINY-AYA-10.md",
+      "findings/TINY-AYA-11.md",
+      "findings/TINY-AYA-12.md",
+      "findings/TINY-AYA-13-MV-16.md",
+      "findings/TINY-AYA-13.md",
+      "findings/TOPO-01.md",
+      "findings/ULTRA-SEM-01.md",
+      "findings/ULTRA-SEM-BOROS-01.md"
+    ]
+  },
+  "updated": "2026-12-25"
+}
