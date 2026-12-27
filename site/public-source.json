@@ -2,19 +2,19 @@
   "repositories": [
     {
       "name": "ptah",
-      "sha": "54e5058be73e7a4284036b1c9c962ca900908c4e"
+      "sha": "c406db00596327b6cb2e427fb0551e77cf662331"
     },
     {
       "name": "LANG",
-      "sha": "f98ea3f0357dee30aa57897fe5eea29f185e289c"
+      "sha": "2fb49307042e46f55e3d6a52819be47a719fb397"
     },
     {
       "name": "cognitive-sdk",
-      "sha": "ad8b5dfaf91cf4e6c9c03273f8386a75371c76e0"
+      "sha": "945979ea62515861883ba5fb7d825488b5bfa9bd"
     },
     {
       "name": "cognitive-harness",
-      "sha": "7a2165f128a3c156fd78a5716722d623b8027fda"
+      "sha": "960e2ff654c931b4c1cf7146cbb197afd43b4ad9"
     },
     {
       "name": "Swan",
@@ -75,5 +75,5 @@
       "findings/ULTRA-SEM-BOROS-01.md"
     ]
   },
-  "updated": "2026-12-25"
+  "updated": "2026-12-27"
 }
