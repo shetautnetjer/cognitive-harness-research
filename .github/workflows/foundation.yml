@@ -14,21 +14,20 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 2
-      - name: Check project records and flag contract changes
-        shell: bash
-        run: |
-          for file in AGENTS.md PROJECT.md STATUS.md DECISIONS.md; do
-            if [[ ! -f "$file" || -L "$file" ]] || ! grep -q '[^[:space:]]' "$file"; then
-              echo "::error file=$file::Expected a nonempty regular record"
-              exit 1
-            fi
-          done
-          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
-            paths=$(git diff --name-only HEAD^1 HEAD)
-            if grep -Eq '^(src/|rust/|schema/|docs/|research/|findings/)' <<< "$paths" && ! grep -qx DECISIONS.md <<< "$paths"; then
-              echo "::warning::Check compatibility and explain why DECISIONS.md is unchanged."
-            fi
-          fi
+          path: project
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: shetautnetjer/cognitive-sdk
+          ref: 945979ea62515861883ba5fb7d825488b5bfa9bd
+          persist-credentials: false
+          fetch-depth: 1
+          path: foundation-policy
+      - name: Check project records and exact PR freshness
+        working-directory: project
+        run: python3 -I ../foundation-policy/scripts/foundation_freshness.py --profile research
+      - name: Exercise independent Foundation git fixtures
+        working-directory: project
+        run: python3 -I ../foundation-policy/scripts/test_foundation_freshness.py
 
   foundation-clean-merge:
     name: foundation-clean-merge
