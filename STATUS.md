@@ -1,5 +1,11 @@
 # Status
 
+## Current reviewed publication state · 2026-12-27 UTC
+
+At the 2026-12-27 review, protected main was [b28a1662](https://github.com/shetautnetjer/cognitive-harness-research/commit/b28a1662ee20e6065d38ed4cb7c51a487a4bfcab), promoted from edge by [PR #40](https://github.com/shetautnetjer/cognitive-harness-research/pull/40). All four post-main jobs passed ([Project Foundation](https://github.com/shetautnetjer/cognitive-harness-research/actions/runs/51816990884), [research publication](https://github.com/shetautnetjer/cognitive-harness-research/actions/runs/51816990913)). Production Worker version adaef9db-ed82-43a4-af67-03c85b6ba17d was deployed at 100% and annotated with that exact revision; the public engineering index contained six repository pins and 45 existing Markdown report links. The live Get Ptah page distinguishes the public alpha.2 Ubuntu package and LANG alpha.1 CPU source release from newer Git source. Fourteen foundational atlas entries and 28 study/archive routes remain; 31 canonical pages passed the website checks. These are publication and source-integrity checks, not independent reproduction of the underlying research or search-indexing guarantees.
+
+Current maintenance: keep the public source inventory synchronized after approved merges and use source-available terminology consistent with the unchanged MITNC-1.0 license. Review any new report, numerical claim or release independently before publication. Preserve the earlier dated records below as historical evidence; no private records or experiments are published by this update.
+
 ## AYA-FOUNDATION-01 · 2026-12-22
 Aya prepared a review branch from 1cb18f9. Check the four root records and the Actions run for the branch tip. Record checks cover presence only. The maintainer owns acceptance. Review native coverage separately before merging.
 
