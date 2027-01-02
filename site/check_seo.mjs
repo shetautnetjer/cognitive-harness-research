@@ -28,7 +28,29 @@ for(const f of snapshot.reports.paths){assert.ok(engineering.includes('https://g
 assert.ok(engineering.includes('Source revisions are not packaged releases'));
 const sitemap=(await get('/sitemap.xml')).body;
 for (const p of routes) assert.ok(sitemap.includes('<loc>'+origin+p+'</loc>'));
-assert.ok(sitemap.includes('<loc>'+origin+'/engineering/</loc><lastmod>'+snapshot.updated+'</lastmod>'));
+const editorialMeta=JSON.parse(await readFile(new URL('./editorial-meta.json',import.meta.url),'utf8'));
+const editorialReports=JSON.parse(await readFile(new URL('./editorial-reports.json',import.meta.url),'utf8'));
+// Dates describe actual versioned content edits in UTC, never a prediction of future deployment.
+function validatedDate(value){
+ assert.match(value,/^\d{4}-\d{2}-\d{2}$/,'ISO UTC calendar date');
+ const parsed=new Date(value+'T00:00:00Z');
+ assert.ok(Number.isFinite(parsed.valueOf()) && parsed.toISOString().slice(0,10)===value,'valid UTC date');
+ assert.ok(value<=new Date().toISOString().slice(0,10),'no future lastmod');
+ return value;
+}
+const editorialDate=validatedDate(editorialMeta.updated), sourceDate=validatedDate(snapshot.updated);
+const engineeringDate=[sourceDate,editorialDate].sort().at(-1);
+function assertLastmod(path,date){assert.ok(sitemap.includes('<url><loc>'+origin+path+'</loc><lastmod>'+date+'</lastmod></url>'),path+' versioned content date');}
+assertLastmod('/',editorialDate);
+assertLastmod('/engineering/',engineeringDate);
+for(const report of editorialReports)assertLastmod(report.path,editorialDate);
+if(!live){
+ assert.throws(()=>validatedDate('2027-02-30'));
+ assert.throws(()=>validatedDate('9999-12-31'));
+}
+assert.ok(engineering.includes('https://github.com/shetautnetjer/tla-cpp/tree/4f5ce5921104225238b2c3cd9e2cdaf49bd29ea1'));
+assert.ok(engineering.includes('Public MIT experimental prototype'));
+assert.ok(engineering.includes('not a proof of arbitrary C++ programs or a packaged release'));
 const home=(await get('/')).body;assert.ok(home.includes('href="/engineering/"'));
 if(!live)assert.throws(()=>validateStructured(home+'<script type="application/ld+json">{"url":"https://example.invalid"}</script>','/'));
 assert.equal((await get('/missing-path')).status,404);
