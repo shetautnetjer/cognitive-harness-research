@@ -6,6 +6,34 @@ import worker from './worker.mjs';
 const origin='https://shetautnetjer.org';
 const manifest=JSON.parse(await readFile(new URL('./manifest.json',import.meta.url),'utf8'));
 const live=process.argv.includes('--live');
+const editorial=JSON.parse(await readFile(new URL('./editorial-reports.json',import.meta.url),'utf8'));
+const publicIndex=JSON.parse(await readFile(new URL('./public-source.json',import.meta.url),'utf8'));
+const embedded=JSON.parse((await readFile(new URL('./worker.mjs',import.meta.url),'utf8')).match(/^const editorialReports = (.+);$/m)[1]);
+assert.deepEqual(embedded,editorial,'standalone Worker data matches editorial record');
+const editorialMeta=JSON.parse(await readFile(new URL('./editorial-meta.json',import.meta.url),'utf8'));
+const embeddedMeta=JSON.parse((await readFile(new URL('./worker.mjs',import.meta.url),'utf8')).match(/^const editorialMeta = (.+);$/m)[1]);
+assert.deepEqual(embeddedMeta,editorialMeta,'standalone Worker metadata matches editorial source');
+// Only the 28 existing study IDs from protected main 7545311e00e66dd2e7984c8a6b3f05ddc447a3b4 predate the editorial record.
+// New study pages must have a corresponding reviewed editorial entry, not merely a route and manifest item.
+const legacyStudyIds = ["JT-04","EP-01","ADI-SWE-001","MEM-01","MEM-02","JT-06","JT-07","GEO-01","MOR-01","B-SPEC-05","PTAH-01","BSL-07","COG-06","TINY-AYA-06","TOPO-01","TINY-AYA-10","PILOT-ARCHIVE","COG-CODEX-02","TINY-AYA-18","TINY-AYA-17","EVOLVE-ULTRA-04","PTAH-08","COG-08","PTAH-18–25","PTAH-26–29","AYA-EVOLVE-04","MEM-05–07","MEM-08–10"];
+function validateEditorialCoverage(manifestEntries, editorialEntries){
+  const expected=[...legacyStudyIds,...editorialEntries.map(r=>r.id)];
+  assert.equal(new Set(expected).size,expected.length,'legacy and editorial IDs are unique and disjoint');
+  assert.deepEqual(manifestEntries.map(r=>r.id).sort(),expected.sort(),'manifest IDs match explicit legacy studies plus reviewed editorial records');
+}
+validateEditorialCoverage(manifest,editorial);
+if(!live){
+  assert.throws(()=>validateEditorialCoverage([...manifest,{id:'UNREVIEWED-STUDY'}],editorial),/manifest IDs match/);
+  assert.throws(()=>validateEditorialCoverage(manifest,editorial.slice(1)),/manifest IDs match/);
+  assert.throws(()=>validateEditorialCoverage(manifest,[...editorial,{id:legacyStudyIds[0]}]),/unique and disjoint/);
+}
+for (const r of editorial) {
+  const match=r.evidence.match(/^https:\/\/github\.com\/shetautnetjer\/cognitive-harness-research\/blob\/[0-9a-f]{40}\/(findings\/[A-Za-z0-9-]+\.md)$/);
+  assert.ok(match && publicIndex.reports.paths.includes(match[1]),r.id+' indexed public source');
+  assert.deepEqual(manifest.find(m=>m.id===r.id),{id:r.id,path:r.path,heading:r.q,summary:r.p,evidence:r.evidence});
+  assert.equal(r.info.length,4);assert.ok(r.info.every(x=>x.length>0));
+}
+
 const userAgent='ShetautResearchCI/1.0 (+https://shetautnetjer.org)';
 async function get(path) {
   const req=new Request(origin+path,{headers:{'User-Agent':userAgent},signal:AbortSignal.timeout(20000)});
