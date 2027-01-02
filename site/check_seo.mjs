@@ -28,7 +28,11 @@ for(const f of snapshot.reports.paths){assert.ok(engineering.includes('https://g
 assert.ok(engineering.includes('Source revisions are not packaged releases'));
 const sitemap=(await get('/sitemap.xml')).body;
 for (const p of routes) assert.ok(sitemap.includes('<loc>'+origin+p+'</loc>'));
-assert.ok(sitemap.includes('<loc>'+origin+'/engineering/</loc><lastmod>'+snapshot.updated+'</lastmod>'));
+const editorialDate='2027-01-02';
+assert.ok(sitemap.includes('<loc>'+origin+'/engineering/</loc><lastmod>'+[snapshot.updated,editorialDate].sort().at(-1)+'</lastmod>'));
+assert.ok(engineering.includes('https://github.com/shetautnetjer/tla-cpp/tree/4f5ce5921104225238b2c3cd9e2cdaf49bd29ea1'));
+assert.ok(engineering.includes('Public MIT experimental prototype'));
+assert.ok(engineering.includes('not a proof of arbitrary C++ programs or a packaged release'));
 const home=(await get('/')).body;assert.ok(home.includes('href="/engineering/"'));
 if(!live)assert.throws(()=>validateStructured(home+'<script type="application/ld+json">{"url":"https://example.invalid"}</script>','/'));
 assert.equal((await get('/missing-path')).status,404);

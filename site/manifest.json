@@ -194,5 +194,236 @@
     "heading": "Can a factory verify work that agents agree is done?",
     "summary": "Two isolated repair cycles each matched 65,536 finite integrated inputs. A deliberately weakened condition passed both component suites yet failed 6,350 combined outcomes. The factory withheld acceptance and restored the controlled mutation.",
     "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-08-10-FACTORY.md"
+  },
+  {
+    "id": "MEM-03-04",
+    "path": "/research/mem-03-04",
+    "heading": "Can agents discover the right memory category?",
+    "summary": "The masked Hindsight comparison found 39 of 53 routes, with six false skill activations. In another synthetic test, Boros shortlisted three candidates with the same 28/32 topic and 16/32 wording scores as the full catalog; neither router is deployed.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-03-04.md"
+  },
+  {
+    "id": "MEM-CURATE-01",
+    "path": "/research/mem-curate-01",
+    "heading": "When should an agent reopen its original memory?",
+    "summary": "On 1,200 synthetic claims, Boros at a budget of 300 reviews had simulated net loss 780 versus 840 for a hand rule. Full raw replay scored 360 at the assumed review price; rare valid records can be harmed by anomaly-based suppression.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/MEM-CURATE-01.md"
+  },
+  {
+    "id": "COG-CODEX-01",
+    "path": "/research/cog-codex-01",
+    "heading": "Does a cognitive stack improve live coding?",
+    "summary": "Four configurations completed all four paired repairs after two turns. The full stack used 2,182 more reported tokens than native Codex; a first patch passing all primary checks still failed two additional cases. No performance advantage was demonstrated.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/COG-CODEX-01.md"
+  },
+  {
+    "id": "COG-CODEX-03",
+    "path": "/research/cog-codex-03",
+    "heading": "Which downstream diagnostic is worth choosing?",
+    "summary": "On 202 controlled edits, deterministic coverage caught 57 of 81 behavior changes and a frozen Boros tie-breaker caught 59 with the same number of candidate calls. The two-catch margin came from one repository; all six diagnostics still missed 19.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/COG-CODEX-03.md"
+  },
+  {
+    "id": "COG-CODEX-04",
+    "path": "/research/cog-codex-04",
+    "heading": "Can a reasoning model invent a useful observation?",
+    "summary": "On six selected controlled edits, a deterministic transformation revealed one behavior difference and fresh Codex proposals revealed four. The comparison matched candidate test counts, not cost or time; this is exploratory rather than a generalization benchmark.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/COG-CODEX-04.md"
+  },
+  {
+    "id": "AYA-EVOLVE-01",
+    "path": "/research/aya-evolve-01",
+    "heading": "Should a learned policy replace a working baseline?",
+    "summary": "On 75 controlled behavior changes, a learned policy caught 26 and deterministic coverage caught 47. The learned replacement lost 22 catches made by coverage, so approval was withheld and the earlier registry restored.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/AYA-EVOLVE-01.md"
+  },
+  {
+    "id": "TINY-AYA-13-MV-16",
+    "path": "/research/tiny-aya-13-mv-16",
+    "heading": "When is another reasoning pass worthwhile?",
+    "summary": "On 1,440 synthetic decisions, selective allocation got 1,079 right with 656 extra reasoning passes versus 1,070 with 2,284 for the earlier baseline; pass allocation was simulated, not actual token or compute cost. Other variants sometimes favored simpler policies; no weights or production policy were promoted.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/TINY-AYA-13-MV-16.md"
+  },
+  {
+    "id": "FACTORY-RESEARCH-01",
+    "path": "/research/factory-research-01",
+    "heading": "Do green checks establish that the shipped artifact works?",
+    "summary": "A separate candidate matched all 840 benchmark pairs and improved median timing 1.38×. Installed package composition also exposed failures despite isolated tests passing. The timing study was synthetic and the candidate was not yet released at the report date.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/FACTORY-RESEARCH-01.md"
+  },
+  {
+    "id": "2026-12-16-LOCAL-EXPERIMENTS",
+    "path": "/research/2026-12-16-local-experiments",
+    "heading": "When does native computation improve an agent workflow?",
+    "summary": "Python and C++20 passed the same eight synthetic scenarios. In-guest medians were 131.335 and 1.112 ms; full host wall ratios were much smaller. The initial allocation pilot saved calls but failed two cases, so efficiency did not establish non-regression.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/2026-12-16-local-experiments.md"
+  },
+  {
+    "id": "AYA-EVOLVE-02",
+    "path": "/research/aya-evolve-02",
+    "heading": "When does a second check justify its cost?",
+    "summary": "An exploratory policy added seven confirmed catches in 51 calls, versus eight for coverage on the same cases. Revising a sensitive scoring label after evaluation yielded seven each; the result does not establish learned superiority.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/AYA-EVOLVE-02.md"
+  },
+  {
+    "id": "AYA-EVOLVE-03",
+    "path": "/research/aya-evolve-03",
+    "heading": "Can a learned policy find what existing tests missed?",
+    "summary": "Across controlled edits from nine Python projects, extra tests caught 20 changes missed by six diagnostics. Deterministic coverage matched all 20 catches at the same 95 calls, and some cases escaped all proposed tests.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/AYA-EVOLVE-03.md"
+  },
+  {
+    "id": "BSL-09-BOROS-SEARCH",
+    "path": "/research/bsl-09-boros-search",
+    "heading": "Can learned search choose a cheaper adapter?",
+    "summary": "On the fresh synthetic search split Boros found feasible candidates on 12/12 additional trials after a shared 24-candidate baseline versus 5/12 for simple hand ordering. All finalists scored 96/96 on the test; this is candidate discovery efficiency, not an accuracy gain.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/BSL-09-boros-search.md"
+  },
+  {
+    "id": "BSL-09-ULTRA-ADAPTATION",
+    "path": "/research/bsl-09-ultra-adaptation",
+    "heading": "Can separate graph adapters retain prior skills?",
+    "summary": "Continuing a shared ULTRA adapter on a new constructed graph motif lost all 48 formerly correct answers on two earlier families. Preserving the earlier adapter and routing to a separate one scored 72/72, as did a cheaper exact rule. Real graph transfer was untested.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/BSL-09-ultra-adaptation.md"
+  },
+  {
+    "id": "EVOLVE-ULTRA-01",
+    "path": "/research/evolve-ultra-01",
+    "heading": "Does validation improvement survive a different project?",
+    "summary": "A selected ULTRA adapter improved from 13/33 to 22/33 on validation but declined from 23/28 to 13/28 on the first held-out repository set. Raw adaptation was rejected; extracted syntactic edges are not a general dependency oracle.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/EVOLVE-ULTRA-01.md"
+  },
+  {
+    "id": "EVOLVE-ULTRA-02-03",
+    "path": "/research/evolve-ultra-02-03",
+    "heading": "Can learned knowledge survive real relationship changes?",
+    "summary": "Guarded transfer gained 65 correct predictions but lost 14 previously correct ones. Later retirement identified 57 of 84 removed links while leaving 113 valid links inactive. Both candidates were rejected.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/EVOLVE-ULTRA-02-03.md"
+  },
+  {
+    "id": "QOC-01",
+    "path": "/research/qoc-01",
+    "heading": "When should a checked decision read more evidence?",
+    "summary": "On 1,024 shifted synthetic worlds, the trained table scored 10.8066 mean simulated net utility versus 10.3975 for the adaptive graph. The fitted table was equivalent to a simple conditional rule; adaptive made more gross-optimal decisions but used more reads.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/QOC-01.md"
+  },
+  {
+    "id": "TINY-AYA-11",
+    "path": "/research/tiny-aya-11",
+    "heading": "Can specialist growth preserve earlier observations?",
+    "summary": "On 2,592 masked-view retrieval decisions over synthetic arrays, depth-one growth scored 2,271 versus 1,990 for frozen genesis. A preallocated bank scored 2,267 and adaptive recursion scored 2,273. Earlier labels were preserved on return in growth arms; inactive experts were frozen.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/TINY-AYA-11.md"
+  },
+  {
+    "id": "TINY-AYA-12",
+    "path": "/research/tiny-aya-12",
+    "heading": "Can corrective feedback improve a small controller?",
+    "summary": "Corrective feedback produced 1,070 correct answers and 229 errors on 1,440 synthetic decisions, versus 1,001 and 289 for outcome-only learning. It used more extra passes, and its net utility was below the simpler margin rule at the assumed cost.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/TINY-AYA-12.md"
+  },
+  {
+    "id": "TINY-AYA-13",
+    "path": "/research/tiny-aya-13",
+    "heading": "Can gated capacity growth preserve checkpoint behavior?",
+    "summary": "A calibration-gated branch scored 925 of 1,152 new-domain cases versus 838 frozen, without losing previous correct decisions on the old set. Authored domain windows enabled routing, and candidate weights were not activated. No general continual-learning guarantee follows.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/TINY-AYA-13.md"
+  },
+  {
+    "id": "ULTRA-SEM-01",
+    "path": "/research/ultra-sem-01",
+    "heading": "Can meaning and structure jointly identify relationships?",
+    "summary": "On 16 authored scenarios deliberately sharing topology, semantic cosine scored six and supplied eligibility plus cosine scored ten, while frozen graph scores tied. Eligibility was authored, not learned; cosine is a source of hypotheses, not proof of truth.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/ULTRA-SEM-01.md"
+  },
+  {
+    "id": "ULTRA-SEM-BOROS-01",
+    "path": "/research/ultra-sem-boros-01",
+    "heading": "Do different relationships need different reasoning routes?",
+    "summary": "On a fresh 160-scenario synthetic test, contextual Boros got 134 correct outcomes, including 32 valid deferrals, and deferred 26 avoidably, with no wrong answers. Hand and random searches selected identical answers; exhaustive development choice scored 142 correct with 11 wrong. No activation was qualified.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/ULTRA-SEM-BOROS-01.md"
+  },
+  {
+    "id": "PTAH-02",
+    "path": "/research/ptah-02",
+    "heading": "When is an evidence index faster than a scan?",
+    "summary": "Across 36,736 synthetic claim comparisons, indexed and scalar evidence verification matched exactly. The 4,096-claim workload ran 17.206 ms scalar versus 4.176 ms indexed. Distribution favors distinct keys; GPU transfers reversed a resident-kernel speedup in another predicate test.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-02.md"
+  },
+  {
+    "id": "PTAH-03",
+    "path": "/research/ptah-03",
+    "heading": "How can a verifier keep dependent records current?",
+    "summary": "Three integration tests on synthetic records passed, including stale decisions after edits, restart recovery and duplicate-delivery handling. Concurrent controlled readers rejected outdated evidence; the prototype does not establish exactly-once arbitrary effects or general distributed consistency.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-03.md"
+  },
+  {
+    "id": "PTAH-05",
+    "path": "/research/ptah-05",
+    "heading": "Does a concise evidence language reduce agent output?",
+    "summary": "Ptah, Python builder, C++ builder and JSON each passed 72/72 authored cases and 36/36 seeded repair cases. Combined Ptah output used 901 tokens versus 1,460, 1,495 and 1,387. Same lowered semantics and unequal cached input limit broader claims.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-05.md"
+  },
+  {
+    "id": "PTAH-06",
+    "path": "/research/ptah-06",
+    "heading": "When is CPU or CUDA the better verification backend?",
+    "summary": "On 84 held-out timing workloads for a bounded predicate, Boros totaled 7.113 ms versus 7.101 ms for a simple measured lookup and 7.091 ms for a hindsight oracle. The measured prediction overhead outweighed the marginal routing gain; no full-verifier GPU claim.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-06.md"
+  },
+  {
+    "id": "PTAH-07",
+    "path": "/research/ptah-07",
+    "heading": "When does a native checker need a symbolic solver?",
+    "summary": "On 216 checked bounded-arithmetic obligations, native evaluation resolved 204 and Z3 handled 12 deferrals. Every final verdict matched the full solver; Lean and Rattle covered distinct mathematical and pure-function obligations rather than general C++ correctness.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-07.md"
+  },
+  {
+    "id": "PTAH-09",
+    "path": "/research/ptah-09",
+    "heading": "Can a compiled contract be replayed on new snapshots?",
+    "summary": "Independent CPU and CUDA comparisons agreed across 786,432 synthetic graph/snapshot comparisons across repeated input sets. On one large clean graph, compiled replay was about 20.9% faster with deduplication; smaller graphs sometimes ran slower, and GPU timing excluded parts of end-to-end latency.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-09.md"
+  },
+  {
+    "id": "PTAH-10",
+    "path": "/research/ptah-10",
+    "heading": "How much does ordered multicore replay help?",
+    "summary": "An 18-workload native comparison preserved every ordered output. For a large clean graph, serial took 31.547 ms versus 1.628 ms with OpenMP, while the smallest workload favored serial. These are bounded batches, not a general concurrency proof.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-10.md"
+  },
+  {
+    "id": "PTAH-11",
+    "path": "/research/ptah-11",
+    "heading": "How do native languages compare on the same bounded task?",
+    "summary": "On 1,048,576 packed observations, Blood buffered and optimized C++ bulk both matched every output, with 9.077 and 9.670 ms median end-to-end timings. A separate bounded function proof is not equivalent to sampled runtime checking; no inherent language superiority established.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-11.md"
+  },
+  {
+    "id": "PTAH-12",
+    "path": "/research/ptah-12",
+    "heading": "Can modern C++ builds preserve verification receipts?",
+    "summary": "GCC C++23 passed seven test groups and C++20 six, with byte-identical receipts for the same evidence. An owned four-function fixture also matched 32,768 native executions across two compilers. This is bounded consistency, not general machine-code equivalence.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-12.md"
+  },
+  {
+    "id": "PTAH-13",
+    "path": "/research/ptah-13",
+    "heading": "What does a revision-bound debugger observation establish?",
+    "summary": "On an owned fixture, debugger observations matched 20/20 independent checks, 20 wrong predictions were refuted and 10 older-revision observations deferred. A retained counterexample shows that an observation digest alone cannot establish capture truth.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-13.md"
+  },
+  {
+    "id": "PTAH-14",
+    "path": "/research/ptah-14",
+    "heading": "Can authenticated witnesses agree on a bounded result?",
+    "summary": "On controlled fixtures, 32 correct signed results verified, 32 wrong claims were refuted and 64 repeated challenges deferred. Independent signer trust still matters; signatures identify messages but do not establish that an observation is true.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-14.md"
+  },
+  {
+    "id": "PTAH-15-17",
+    "path": "/research/ptah-15-17",
+    "heading": "When can incremental verification reuse earlier evidence?",
+    "summary": "In the Ptah fixed-graph benchmark, changing one root among 2,048 claims reevaluated four claims. Median full and warm times were 5.76 and 2.35 ms. Earlier learned inventory-routing trials did not establish general superiority; completeness still depends on host-owned inventories.",
+    "evidence": "https://github.com/shetautnetjer/cognitive-harness-research/blob/36b0219ec84219d27c512cf2dc2615493b109c67/findings/PTAH-15-17.md"
   }
 ]

@@ -6,6 +6,17 @@ import worker from './worker.mjs';
 const origin='https://shetautnetjer.org';
 const manifest=JSON.parse(await readFile(new URL('./manifest.json',import.meta.url),'utf8'));
 const live=process.argv.includes('--live');
+const editorial=JSON.parse(await readFile(new URL('./editorial-reports.json',import.meta.url),'utf8'));
+const publicIndex=JSON.parse(await readFile(new URL('./public-source.json',import.meta.url),'utf8'));
+const embedded=JSON.parse((await readFile(new URL('./worker.mjs',import.meta.url),'utf8')).match(/^const editorialReports = (.+);$/m)[1]);
+assert.deepEqual(embedded,editorial,'standalone Worker data matches editorial record');
+for (const r of editorial) {
+  const match=r.evidence.match(/^https:\/\/github\.com\/shetautnetjer\/cognitive-harness-research\/blob\/[0-9a-f]{40}\/(findings\/[A-Za-z0-9-]+\.md)$/);
+  assert.ok(match && publicIndex.reports.paths.includes(match[1]),r.id+' indexed public source');
+  assert.deepEqual(manifest.find(m=>m.id===r.id),{id:r.id,path:r.path,heading:r.q,summary:r.p,evidence:r.evidence});
+  assert.equal(r.info.length,4);assert.ok(r.info.every(x=>x.length>0));
+}
+
 const userAgent='ShetautResearchCI/1.0 (+https://shetautnetjer.org)';
 async function get(path) {
   const req=new Request(origin+path,{headers:{'User-Agent':userAgent},signal:AbortSignal.timeout(20000)});
