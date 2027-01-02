@@ -45,3 +45,5 @@ Unique title/description, canonical URL, social metadata, JSON-LD type, sitemap 
 ## Public editorial expansion · 2 January 2027 UTC
 
 Adds 33 dedicated reading pages for previously indexed public reports, with distinct summaries, limitations and proposed follow-ups. All evidence links pin the already-public report revision; no new private results, releases or production claims. TLA-cpp is a separate link-only MIT experimental prototype at its public main revision, not a seventh automatic source-inventory pin. The standalone Worker embeds the reviewed `editorial-reports.json` content; CI checks parity, visible homepage links, canonical URLs, metadata and sitemap coverage. The public source inventory remains unchanged.
+
+The versioned `editorial-meta.json` record carries the actual UTC content-edit date for these 33 entries. CI verifies the embedded Worker record and checks canonical sitemap dates against the dated source rather than hardcoding a second test date. The source inventory and editorial dates remain distinct; dates beyond the current UTC day are rejected.

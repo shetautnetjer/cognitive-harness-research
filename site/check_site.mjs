@@ -10,6 +10,9 @@ const editorial=JSON.parse(await readFile(new URL('./editorial-reports.json',imp
 const publicIndex=JSON.parse(await readFile(new URL('./public-source.json',import.meta.url),'utf8'));
 const embedded=JSON.parse((await readFile(new URL('./worker.mjs',import.meta.url),'utf8')).match(/^const editorialReports = (.+);$/m)[1]);
 assert.deepEqual(embedded,editorial,'standalone Worker data matches editorial record');
+const editorialMeta=JSON.parse(await readFile(new URL('./editorial-meta.json',import.meta.url),'utf8'));
+const embeddedMeta=JSON.parse((await readFile(new URL('./worker.mjs',import.meta.url),'utf8')).match(/^const editorialMeta = (.+);$/m)[1]);
+assert.deepEqual(embeddedMeta,editorialMeta,'standalone Worker metadata matches editorial source');
 for (const r of editorial) {
   const match=r.evidence.match(/^https:\/\/github\.com\/shetautnetjer\/cognitive-harness-research\/blob\/[0-9a-f]{40}\/(findings\/[A-Za-z0-9-]+\.md)$/);
   assert.ok(match && publicIndex.reports.paths.includes(match[1]),r.id+' indexed public source');
